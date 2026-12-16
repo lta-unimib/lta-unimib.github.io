@@ -35,8 +35,6 @@ publications:
   links:
   - label: ICSE program
     url: https://conf.researchr.org/details/icse-2026/icse-2026-research-track/22/Predicting-Failures-in-Smart-Human-Centric-EcoSystems
-  - label: SE 2026 abstract
-    url: https://doi.org/10.18420/se2026-34
 - year: 2026
   title: 'SE Journals in 2036: Looking Back at the Future We Need to Have'
   authors: Tim Menzies, Paris Avgeriou, Robert Feldt, Mauro Pezzè, Abhik Roychoudhury, Miroslaw Staron, Sebastian Uchitel, Thomas Zimmermann
