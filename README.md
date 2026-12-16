@@ -36,3 +36,9 @@ change `data/*.yaml` and go through a pull request, so the smoke tests run befor
 - `build.py`: site generator
 - `tests/smoke_test.py`: smoke tests
 - `.github/workflows/site.yml`: CI and deployment
+
+## Photos on the People page
+
+Put a square photo (at least 200×200 px) in `assets/people/` named after the person,
+lowercase with hyphens and no accents: for example `assets/people/mauro-pezze.jpg`
+(`.jpg`, `.png` or `.webp`). The build uses it automatically; people without a photo keep the initials.

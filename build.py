@@ -104,6 +104,23 @@ def links_html(links, sep=""):
     return sep.join(f'<a href="{escape(l["url"])}">{escape(l["label"])}</a>' for l in links)
 
 
+PHOTO_DIR = ROOT / "assets" / "people"
+
+
+def slug(name):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    return "-".join(s.split())
+
+
+def avatar(name):
+    """Photo from assets/people/<slug>.(jpg|png|webp) if present, otherwise initials."""
+    for ext in ("jpg", "jpeg", "png", "webp"):
+        if (PHOTO_DIR / f"{slug(name)}.{ext}").exists():
+            return f'<img class="avatar photo" src="assets/people/{slug(name)}.{ext}" alt="" loading="lazy" width="56" height="56">'
+    return f'<span class="avatar" aria-hidden="true">{initials(name)}</span>'
+
+
 def initials(name):
     parts = name.split()
     return (parts[0][0] + parts[-1][0]).upper()
@@ -163,7 +180,7 @@ def build_people(people):
     for group in people["groups"]:
         body += f'<div class="people-group"><h2>{escape(group["name"])}</h2><div class="person-grid">'
         body += "".join(
-            f'<a class="person" href="{escape(m["url"])}" target="_blank" rel="noopener"><span class="avatar" aria-hidden="true">{initials(m["name"])}</span>'
+            f'<a class="person" href="{escape(m["url"])}" target="_blank" rel="noopener">{avatar(m["name"])}'
             f'<span><strong>{escape(m["name"])}</strong><span class="person-link">Personal page ↗</span></span></a>'
             for m in group["members"])
         body += "</div></div>"
