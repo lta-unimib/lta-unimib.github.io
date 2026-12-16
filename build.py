@@ -412,6 +412,9 @@ REDIRECTS = {
 }
 
 
+STATIC_DIRS = ["gauss/files"]
+
+
 def write_redirects(out):
     for path, target in REDIRECTS.items():
         f = out / path
@@ -449,6 +452,8 @@ def main():
     for f in sorted((ROOT / "data" / "sites").glob("*.yaml")):
         build_project_site(load("sites/" + f.name), out)
     write_redirects(out)
+    for d in STATIC_DIRS:  # files kept in the repository and served as they are
+        shutil.copytree(ROOT / d, out / d, dirs_exist_ok=True)
 
 
 if __name__ == "__main__":
