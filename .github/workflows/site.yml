@@ -6,7 +6,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: "17 6 3 * *"   # monthly: rebuild and probe external links
+    - cron: "17 6 3 * *"   # monthly: rebuild and probe all external links
 
 permissions:
   contents: read
@@ -44,7 +44,7 @@ jobs:
 
       - name: Smoke tests
         run: |
-          ARGS="--site _site"
+          ARGS="--site _site --check-dois"
           [ -f baseline.yaml ] && ARGS="$ARGS --baseline baseline.yaml"
           [ "${{ github.event_name }}" = "schedule" ] && ARGS="$ARGS --check-external"
           python3 tests/smoke_test.py $ARGS

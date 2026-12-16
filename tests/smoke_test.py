@@ -210,6 +210,30 @@ def check_projects_and_tools(parsed):
                 check(t["name"] in text, f"tools.html: tool not rendered: {t['name']}")
 
 
+def check_dois(parsed):
+    """Every doi.org link must resolve: a 404 from the DOI resolver means the DOI does not exist."""
+    dois = sorted({l for _, p in parsed.values() for l in p.links if l.startswith("https://doi.org/")})
+    for url in dois:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "lta-site-smoke-test"})
+        opener = urllib.request.build_opener(_NoRedirect)
+        try:
+            opener.open(req, timeout=15)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                failures.append(f"DOI does not exist (doi.org returned 404): {url}")
+            elif e.code not in (301, 302, 303, 307, 308):
+                warnings.append(f"DOI resolver returned {e.code}: {url}")
+        except Exception as e:  # noqa: BLE001
+            warnings.append(f"DOI resolver unreachable ({type(e).__name__}): {url}")
+    return len(dois)
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Only ask doi.org whether the DOI exists; do not follow it to the publisher."""
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
 def check_external(parsed):
     urls = sorted({l for _, p in parsed.values() for l in p.links if l.startswith("http")})
     for url in urls:
@@ -231,6 +255,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site", default="_site", help="generated site directory (default: _site)")
     parser.add_argument("--baseline", help="previous data/publications.yaml, to detect lost publications")
+    parser.add_argument("--check-dois", action="store_true", help="check that every doi.org link resolves (fails on 404)")
     parser.add_argument("--check-external", action="store_true", help="also probe external links (warnings only)")
     args = parser.parse_args()
     site = ROOT / args.site
@@ -242,9 +267,10 @@ def main():
     check_projects_and_tools(parsed)
     check_news(parsed)
     check_project_sites_and_old_urls(site)
+    n_doi = check_dois(parsed) if args.check_dois else 0
     n_ext = check_external(parsed) if args.check_external else 0
 
-    print(f"Checked {len(parsed)} pages, {n_pubs} publications" + (f", {n_ext} external links" if n_ext else ""))
+    print(f"Checked {len(parsed)} pages, {n_pubs} publications" + (f", {n_doi} DOIs" if n_doi else "") + (f", {n_ext} external links" if n_ext else ""))
     for w in warnings:
         print(f"WARNING: {w}")
     for f in failures:
