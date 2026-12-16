@@ -168,9 +168,7 @@ def build_people(people):
             for m in group["members"])
         body += "</div></div>"
     body += '<div class="people-group"><h2>Past members and collaborators</h2><ul class="past-list">'
-    body += "".join(
-        f'<li>{escape(p["name"])}' + (f'<span class="now">{escape(p["now"])}</span>' if p.get("now") else "") + "</li>"
-        for p in people["past"])
+    body += "".join(f"<li>{escape(n)}</li>" for n in people["past"])
     body += "</ul></div></div></section>"
     return body
 
