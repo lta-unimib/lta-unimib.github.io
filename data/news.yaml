@@ -35,6 +35,11 @@ items:
   title: ACM SIGSOFT Distinguished Service Award to Mauro Pezzè
   text: Mauro Pezzè received the 2025 ACM SIGSOFT Distinguished Service Award "for service to the software engineering community for three decades, and specifically for his recent contributions to TOSEM as Editor-in-Chief".
   link: https://www2.sigsoft.org/awards/distinguishedservice
+- date: 2024-04-16
+  kind: Award
+  title: Best Short Paper Award at SESoS 2024
+  text: '"Towards Model-Driven Dashboard Generation for Systems-of-Systems" by Maria Teresa Rossi, Alessandro Tundo, and Leonardo Mariani received the Best Short Paper Award at the 12th ACM/IEEE International Workshop on Software Engineering for Systems-of-Systems and Software Ecosystems (SESoS 2024), co-located with ICSE 2024 in Lisbon.'
+  link: https://conf.researchr.org/home/sesos-2024
 - date: 2024-04-15
   kind: Award
   title: Runner-up Paper Award at AST 2024
