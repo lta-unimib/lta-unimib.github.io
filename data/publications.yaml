@@ -1,4 +1,3 @@
-# Publications (source: BOA, arXiv, publishers). Use full author names; venue may be empty.
 boa_profiles:
 - name: Mauro Pezzè
   id: 105134
@@ -502,3 +501,199 @@ publications:
     url: https://doi.org/10.1145/3643916.3644409
   - label: arXiv
     url: https://arxiv.org/abs/2402.08431
+- year: 2023
+  title: 'Prevent: An Unsupervised Approach to Predict Software Failures in Production'
+  authors: Giovanni Denaro, Rahim Heydarov, Ali Mohebbi, Mauro Pezzè
+  venue: IEEE Transactions on Software Engineering, 49(12), pp. 5139–5153
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TSE.2023.3327583
+- year: 2023
+  title: 'Editorial: Announcing Six TOSEM Issues per Year'
+  authors: Mauro Pezzè
+  venue: ACM Transactions on Software Engineering and Methodology, 32(1), pp. 1–2
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3583569
+- year: 2023
+  title: 'ExVivoMicroTest: ExVivo Testing of Microservices'
+  authors: Luca Gazzola, Maayan Goldstein, Leonardo Mariani, Marco Mobilio, Itai Segall, Alessandro Tundo, Luca Ussi
+  venue: 'Journal of Software: Evolution and Process, 35(4)'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1002/smr.2452
+- year: 2023
+  title: Automated Probe Life-Cycle Management for Monitoring-as-a-Service
+  authors: Alessandro Tundo, Marco Mobilio, Oliviero Riganelli, Leonardo Mariani
+  venue: IEEE Transactions on Services Computing, 16(2), pp. 969–982
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TSC.2022.3180500
+- year: 2023
+  title: Automatically Generating Test Cases for Safety-Critical Software via Symbolic Execution
+  authors: Elson Kurian, Daniela Briola, Pietro Braione, Giovanni Denaro
+  venue: Journal of Systems and Software, 199
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.jss.2023.111629
+- year: 2023
+  title: An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge
+  authors: Alessandro Tundo, Marco Mobilio, Shashikant Ilager, Ivona Brandić, Ezio Bartocci, Leonardo Mariani
+  venue: 38th IEEE/ACM International Conference on Automated Software Engineering (ASE), pp. 281–293
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ASE56229.2023.00046
+- year: 2023
+  title: Automated Test Case Generation for Safety-Critical Software in Scade
+  authors: Elson Kurian, Pietro Braione, Daniela Briola, Dario D’Avino, Matteo Modonato, Giovanni Denaro
+  venue: '45th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), pp. 483–494'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSE-SEIP58684.2023.00049
+- year: 2023
+  title: GUI Testing to the Power of Parallel Q-Learning
+  authors: Marco Mobilio, Diego Clerissi, Giovanni Denaro, Leonardo Mariani
+  venue: '45th IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion), pp. 55–59'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSE-Companion58688.2023.00024
+- year: 2023
+  title: Property-Based Mutation Testing
+  authors: Ezio Bartocci, Leonardo Mariani, Dejan Ničković, Drishti Yadav
+  venue: 16th IEEE International Conference on Software Testing, Verification and Validation (ICST), pp. 222–233
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICST57152.2023.00029
+- year: 2023
+  title: Supporting Early-Safety Analysis of IoT Systems by Exploiting Testing Techniques
+  authors: Diego Clerissi, Juri Di Rocco, Davide Di Ruscio, Claudio Di Sipio, Felicien Ihirwe, Leonardo Mariani, Daniela Micucci, Maria Teresa Rossi, Riccardo Rubei
+  venue: ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C), pp. 520–529
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/MODELS-C59198.2023.00089
+- year: 2023
+  title: Mastering Reference Architectures with Modeling Assistants
+  authors: Amleto Di Salle, Ludovico Iovino, Leonardo Mariani
+  venue: ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C), pp. 705–709
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/MODELS-C59198.2023.00113
+- year: 2023
+  title: 'Exploiting Ethereum after “The Merge”: The Interplay between PoS and MEV Strategies'
+  authors: Davide Mancino, Alberto Leporati, Marco Viviani, Giovanni Denaro
+  venue: Italian Conference on CyberSecurity (ITASEC), CEUR Workshop Proceedings, Vol. 3488
+  links:
+  - label: PDF
+    url: https://ceur-ws.org/Vol-3488/paper24.pdf
+- year: 2023
+  title: Failure Analysis in CPS Simulink Models
+  authors: Leonardo Mariani
+  venue: Keynote, Lecture Notes in Computer Science
+  links:
+  - label: BOA
+    url: https://boa.unimib.it/handle/10281/454281
+- year: 2022
+  title: 'TkT: Automatic Inference of Timed and Extended Pushdown Automata'
+  authors: Fabrizio Pastore, Daniela Micucci, Michell Guzman, Leonardo Mariani
+  venue: IEEE Transactions on Software Engineering, 48(2), pp. 617–636
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TSE.2020.2998527
+- year: 2022
+  title: A Survey of Field-based Testing Techniques
+  authors: Antonia Bertolino, Pietro Braione, Guglielmo De Angelis, Luca Gazzola, Fitsum Kifetew, Leonardo Mariani, Matteo Orrù, Mauro Pezzè, Roberto Pietrantuono, Stefano Russo, Paolo Tonella
+  venue: ACM Computing Surveys, 54(5), pp. 1–39
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3447240
+- year: 2022
+  title: A Comprehensive Study of Code-Removal Patches in Automated Program Repair
+  authors: Davide Ginelli, Matias Martinez, Leonardo Mariani, Martin Monperrus
+  venue: Empirical Software Engineering, 27(4)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/s10664-021-10100-7
+- year: 2022
+  title: 'Editorial: A Retrospective and Prospective Reflection'
+  authors: Mauro Pezzè
+  venue: ACM Transactions on Software Engineering and Methodology, 31(2), pp. 1–2
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3523278
+- year: 2022
+  title: 'About the Special Issue on “Distributed Complex Systems: Governance, Engineering, and Maintenance”'
+  authors: Pietro Braione, Daniela Briola, Guglielmo De Angelis, Francesco Gallo, Francesco Poggi, Giovanni Quattrocchi
+  venue: 'Journal of Software: Evolution and Process, 34(10)'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1002/smr.2459
+- year: 2022
+  title: 'Call Me Maybe: Using NLP to Automatically Generate Unit Test Cases Respecting Temporal Constraints'
+  authors: Arianna Blasi, Alessandra Gorla, Michael D. Ernst, Mauro Pezzè
+  venue: 37th IEEE/ACM International Conference on Automated Software Engineering (ASE), pp. 1–11
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3551349.3556961
+- year: 2022
+  title: 'FIM: Fault Injection and Mutation for Simulink'
+  authors: Ezio Bartocci, Leonardo Mariani, Dejan Ničković, Drishti Yadav
+  venue: 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), pp. 1716–1720
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3540250.3558932
+- year: 2022
+  title: Automatic Generation of Smoke Test Suites for Kubernetes
+  authors: Cecilio Cannavacciuolo, Leonardo Mariani
+  venue: 31st ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), pp. 769–772
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3533767.3543298
+- year: 2022
+  title: Search-based Testing for Accurate Fault Localization in CPS
+  authors: Ezio Bartocci, Leonardo Mariani, Dejan Ničković, Drishti Yadav
+  venue: 33rd IEEE International Symposium on Software Reliability Engineering (ISSRE), pp. 145–156
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ISSRE55969.2022.00024
+- year: 2022
+  title: 'Proactive Libraries: Enforcing Correct Behaviors in Android Apps'
+  authors: Oliviero Riganelli, Ionut Daniel Fagadau, Daniela Micucci, Leonardo Mariani
+  venue: '44th IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion), pp. 159–163'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSE-Companion55297.2022.9793763
+- year: 2022
+  title: Towards Self-Adaptive Peer-to-Peer Monitoring for Fog Environments
+  authors: Vera Colombo, Alessandro Tundo, Michele Ciavotta, Leonardo Mariani
+  venue: 17th Symposium on Software Engineering for Adaptive and Self-Managing Systems (SEAMS), pp. 156–166
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3524844.3528055
+- year: 2022
+  title: The Ineffectiveness of Domain-Specific Word Embedding Models for GUI Test Reuse
+  authors: Farideh Khalili, Ali Mohebbi, Valerio Terragni, Mauro Pezzè, Leonardo Mariani, Abbas Heydarnoori
+  venue: 30th IEEE/ACM International Conference on Program Comprehension (ICPC), pp. 560–564
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3524610.3527873
+- year: 2022
+  title: Testing Software in Production Environments with Data from the Field
+  authors: Luca Gazzola, Leonardo Mariani, Matteo Orrù, Mauro Pezzè, Martin Tappler
+  venue: 15th IEEE International Conference on Software Testing, Verification and Validation (ICST), pp. 58–69
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICST53961.2022.00017
+- year: 2022
+  title: Smoke Testing of Cloud Systems
+  authors: Cecilio Cannavacciuolo, Leonardo Mariani
+  venue: 15th IEEE International Conference on Software Testing, Verification and Validation (ICST), pp. 47–57
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICST53961.2022.00016
+- year: 2022
+  title: Non-functional Testing of Runtime Enforcers in Android
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: Leveraging Applications of Formal Methods, Verification and Validation (ISoLA), Lecture Notes in Computer Science, pp. 320–334
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-031-19849-6_19
