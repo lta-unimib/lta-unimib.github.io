@@ -217,12 +217,13 @@ def build_people(people):
     for group in people["groups"]:
         body += f'<div class="people-group"><h2>{escape(group["name"])}</h2><div class="person-grid">'
         for m in group["members"]:
-            info = f'<span><strong>{escape(m["name"])}</strong>'
+            links = []
             if m.get("url"):
-                body += (f'<a class="person" href="{escape(m["url"])}" target="_blank" rel="noopener">{avatar(m["name"])}'
-                         f'{info}<span class="person-link">Personal page ↗</span></span></a>')
-            else:
-                body += f'<div class="person">{avatar(m["name"])}{info}</span></div>'
+                links.append(f'<a href="{escape(m["url"])}" target="_blank" rel="noopener">Personal page</a>')
+            if m.get("orcid"):
+                links.append(f'<a href="https://orcid.org/{escape(m["orcid"])}" target="_blank" rel="noopener">ORCID</a>')
+            body += (f'<div class="person">{avatar(m["name"])}<span><strong>{escape(m["name"])}</strong>'
+                     f'<span class="person-link">{" · ".join(links)}</span></span></div>')
         body += "</div></div>"
     body += '<div class="people-group"><h2>Past members and collaborators</h2><ul class="past-list">'
     body += "".join(f"<li>{escape(n)}</li>" for n in people["past"])

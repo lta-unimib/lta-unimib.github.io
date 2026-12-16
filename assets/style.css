@@ -184,6 +184,8 @@ a.person { text-decoration: none; color: inherit; transition: border-color .15s,
 a.person:hover { border-color: #c9d3ea; background: var(--bg-soft); transform: translateY(-2px); }
 a.person:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .person-link { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.person-link a { color: var(--muted); text-decoration: none; white-space: nowrap; }
+.person-link a:hover { color: var(--blue); text-decoration: underline; }
 a.person:hover .person-link { color: var(--blue); }
 
 /* Project sites */

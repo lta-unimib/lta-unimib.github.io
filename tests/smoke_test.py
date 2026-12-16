@@ -118,6 +118,8 @@ def check_people(parsed):
         check(len(group["members"]) > 0, f"people.yaml: group {group['name']} is empty")
         for m in group["members"]:
             check(m["name"] in text, f"people.html: member missing: {m['name']}")
+            if m.get("orcid"):
+                check(re.match(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$", m["orcid"]) is not None, f"people.yaml: bad ORCID for {m['name']}")
             if m.get("url"):
                 check(m["url"].startswith("https://"), f"people.yaml: {m['name']} has a non-https url {m['url']}")
 
