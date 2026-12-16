@@ -118,7 +118,8 @@ def check_people(parsed):
         check(len(group["members"]) > 0, f"people.yaml: group {group['name']} is empty")
         for m in group["members"]:
             check(m["name"] in text, f"people.html: member missing: {m['name']}")
-            check(m["url"].startswith("https://"), f"people.yaml: {m['name']} has a non-https url {m['url']}")
+            if m.get("url"):
+                check(m["url"].startswith("https://"), f"people.yaml: {m['name']} has a non-https url {m['url']}")
 
 
 def check_publications(parsed, baseline):

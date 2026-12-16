@@ -179,10 +179,13 @@ def build_people(people):
     body += '<section><div class="container">'
     for group in people["groups"]:
         body += f'<div class="people-group"><h2>{escape(group["name"])}</h2><div class="person-grid">'
-        body += "".join(
-            f'<a class="person" href="{escape(m["url"])}" target="_blank" rel="noopener">{avatar(m["name"])}'
-            f'<span><strong>{escape(m["name"])}</strong><span class="person-link">Personal page ↗</span></span></a>'
-            for m in group["members"])
+        for m in group["members"]:
+            info = f'<span><strong>{escape(m["name"])}</strong>'
+            if m.get("url"):
+                body += (f'<a class="person" href="{escape(m["url"])}" target="_blank" rel="noopener">{avatar(m["name"])}'
+                         f'{info}<span class="person-link">Personal page ↗</span></span></a>')
+            else:
+                body += f'<div class="person">{avatar(m["name"])}{info}</span></div>'
         body += "</div></div>"
     body += '<div class="people-group"><h2>Past members and collaborators</h2><ul class="past-list">'
     body += "".join(f"<li>{escape(n)}</li>" for n in people["past"])
