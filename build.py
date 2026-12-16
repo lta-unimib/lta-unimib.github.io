@@ -31,13 +31,16 @@ NAV = [("index.html", "Home"), ("people.html", "People"), ("projects.html", "Pro
 CUR = ' aria-current="page"'
 
 
-def page(filename, title, description, body):
+def page(filename, title, description, body, nav_items=None, prefix="", brand=None, full_title=None):
+    """Full HTML page. Project sites pass their own nav_items, a prefix ("../") for shared assets and a brand."""
     nav = "".join(
         f'<li><a href="{href}"{CUR if href == filename else ""}>{label}</a></li>'
-        for href, label in NAV)
-    full_title = "LTA – Laboratory of Software Testing and Analysis" if filename == "index.html" \
-        else f"{title} – LTA, University of Milano-Bicocca"
-    return f"""<!DOCTYPE html>
+        for href, label in (nav_items or NAV))
+    if full_title is None:
+        full_title = "LTA – Laboratory of Software Testing and Analysis" if filename == "index.html" \
+            else f"{title} – LTA, University of Milano-Bicocca"
+    brand_strong, brand_sub = brand or ("LTA", "Laboratory of Software Testing and Analysis")
+    html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -59,7 +62,7 @@ def page(filename, title, description, body):
   <div class="container">
     <a class="brand" href="index.html">
       <img src="assets/logo-mark.svg" alt="">
-      <span class="brand-text"><strong>LTA</strong><span>Laboratory of Software Testing and Analysis</span></span>
+      <span class="brand-text"><strong>{escape(brand_strong)}</strong><span>{escape(brand_sub)}</span></span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle">
     <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
@@ -72,7 +75,7 @@ def page(filename, title, description, body):
 <footer class="site-footer">
   <div class="container">
     <div>
-      <a class="brand" href="index.html">
+      <a class="brand" href="{prefix}index.html">
         <img src="assets/logo-mark-white.svg" alt="">
         <span class="brand-text"><strong>LTA</strong><span>Laboratory of Software Testing and Analysis</span></span>
       </a>
@@ -93,6 +96,9 @@ def page(filename, title, description, body):
 </body>
 </html>
 """
+    if prefix:
+        html = html.replace('href="assets/', f'href="{prefix}assets/').replace('src="assets/', f'src="{prefix}assets/')
+    return html
 
 
 def page_hero(title, intro):
@@ -291,6 +297,133 @@ def build_publications(data):
     return body
 
 
+def build_project_site(site, out):
+    """A small archive website for a research project, served at /<slug>/."""
+    slug, short = site["slug"], site["short"]
+    nav_items = [(p["file"], p["label"]) for p in site["pages"]] + [("../projects.html", "LTA ↗")]
+    brand = (short, "A project of LTA, University of Milano-Bicocca")
+    d = out / slug
+    d.mkdir(parents=True, exist_ok=True)
+
+    def hero(title, intro_html):
+        return (f'<div class="page-hero"><div class="container"><p class="eyebrow project-eyebrow">{escape(site["tagline"])}</p>'
+                f'<h1>{escape(title)}</h1><p>{intro_html}</p></div></div>')
+
+    def para(p):
+        if isinstance(p, dict):
+            return "<ul>" + "".join(f"<li>{escape(x)}</li>" for x in p["list"]) + "</ul>"
+        return f"<p>{escape(p)}</p>"
+
+    def pages():
+        facts = "".join(f'<li><b>{escape(f["label"])}:</b> {escape(f["value"])}</li>' for f in site["facts"])
+        links = links_html(site.get("links", []), " · ")
+        body = hero(site["title"], "Project website, archived by the Laboratory of Software Testing and Analysis (LTA).")
+        body += '<section><div class="container prose">' + "".join(para(p) for p in site["overview"])
+        if site.get("areas"):
+            body += f'<p>{escape(site["areas_intro"])}</p></div><div class="container"><div class="grid grid-3">'
+            body += "".join(f'<div class="card"><h3>{escape(a["title"])}</h3><p>{escape(a["text"])}</p></div>' for a in site["areas"])
+            body += '</div></div><div class="container prose">'
+        body += f'<h2>Project facts</h2><ul class="facts-list">{facts}</ul>'
+        if links:
+            body += f'<p class="links">{links}</p>'
+        body += "</div></section>"
+        yield "index.html", short, body
+
+        if "people" in site:
+            def plist(xs):
+                return "".join(f'<li><strong>{escape(p["name"])}</strong><span>{escape(p["role"])}</span></li>' for p in xs)
+            body = hero("People", "Researchers who worked on the project.")
+            body += f'<section><div class="container"><h2>Members</h2><ul class="role-list">{plist(site["people"]["members"])}</ul>'
+            body += f'<h2 style="margin-top:40px">Former members</h2><ul class="role-list">{plist(site["people"]["former"])}</ul></div></section>'
+            yield "people.html", "People", body
+
+        if "partners" in site:
+            body = hero("Partners", "The research units of the project.")
+            body += '<section><div class="container"><ul class="role-list">' + "".join(
+                f"<li><strong>{escape(p)}</strong></li>" for p in site["partners"]) + "</ul></div></section>"
+            yield "partners.html", "Partners", body
+
+        pubs = site.get("publications")
+        if isinstance(pubs, list):
+            body = hero("Publications", "Publications produced within the project.")
+            body += '<section><div class="container">'
+            for year in sorted({p["year"] for p in pubs}, reverse=True):
+                body += f'<div class="year"><h2>{year}</h2><ul class="pub">'
+                for p in (p for p in pubs if p["year"] == year):
+                    body += (f'<li><span class="title">{escape(p["title"])}</span><span class="authors">{escape(p["authors"])}</span>'
+                             f'<span class="venue">{escape(p["venue"])}</span>, {year}. <span class="links">{links_html(p["links"])}</span></li>')
+                body += "</ul></div>"
+            body += "</div></section>"
+            yield "publications.html", "Publications", body
+        elif isinstance(pubs, dict):
+            body = hero("Publications", "Papers produced within the project by the partners, and background papers of each research unit.")
+            body += '<section><div class="container"><h2>Project papers</h2><ul class="pub plain">'
+            body += "".join(f"<li>{escape(x)}</li>" for x in pubs["project"]) + "</ul>"
+            body += '<h2 style="margin-top:48px">Background papers</h2>'
+            for g in pubs["background"]:
+                body += f'<h3 style="margin-top:28px">{escape(g["group"])}</h3><ul class="pub plain">'
+                body += "".join(f"<li>{escape(x)}</li>" for x in g["items"]) + "</ul>"
+            body += "</div></section>"
+            yield "publications.html", "Publications", body
+
+        if "meetings" in site:
+            body = hero("Meetings", "Project meetings, agendas, and presentations.")
+            body += '<section><div class="container">'
+            for m in site["meetings"]:
+                body += f'<article class="item"><div class="item-meta"><span class="period">{escape(m["where"])}</span></div><div><h3>{escape(m["title"])}</h3>'
+                if m.get("files"):
+                    body += f'<p class="links">{links_html(m["files"])}</p>'
+                for s in m.get("sessions", []):
+                    body += f'<p style="margin:14px 0 4px"><b>{escape(s["name"])}</b></p><ul class="talks">'
+                    body += "".join(f'<li><a href="{escape(x["url"])}">{escape(x["label"])}</a></li>' for x in s["talks"]) + "</ul>"
+                body += "</div></article>"
+            body += "</div></section>"
+            yield "meetings.html", "Meetings", body
+
+        if "software" in site:
+            body = hero("Software", "Tools and prototypes released by the project partners.")
+            body += '<section><div class="container"><div class="grid grid-2">'
+            body += "".join(f'<div class="card"><h3>{escape(s["name"])}</h3><p>{escape(s["text"])}</p>'
+                            f'<p class="links" style="margin-top:12px"><a href="{escape(s["url"])}">Code</a></p></div>' for s in site["software"])
+            body += "</div></div></section>"
+            yield "software.html", "Software", body
+
+    for filename, title, body in pages():
+        full = f'{short} – {title}' if filename != "index.html" else site["title"]
+        html = page(filename, title, f'{site["title"]}. A research project of LTA, University of Milano-Bicocca.', body,
+                    nav_items=nav_items, prefix="../", brand=brand, full_title=full)
+        (d / filename).write_text(html, encoding="utf-8")
+        print("wrote", f"{out.name}/{slug}/{filename}")
+
+
+# Old WordPress addresses (lta.disco.unimib.it) that must keep working once the domain points to this site.
+REDIRECTS = {
+    "Learn/index.html": "../learn/index.html",
+    "learn/people-2/index.html": "../people.html",
+    "learn/publications/index.html": "../publications.html",
+    "gauss/partners/index.html": "../partners.html",
+    "gauss/publications/index.html": "../publications.html",
+    "gauss/meetings/index.html": "../meetings.html",
+    "gauss/software/index.html": "../software.html",
+    "people/index.html": "../people.html",
+    "projects/index.html": "../projects.html",
+    "tools/index.html": "../tools.html",
+    "publications/index.html": "../publications.html",
+}
+
+
+def write_redirects(out):
+    for path, target in REDIRECTS.items():
+        f = out / path
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
+<meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{target}">
+<meta name="robots" content="noindex"></head>
+<body><p>This page has moved: <a href="{target}">continue</a>.</p></body></html>
+""", encoding="utf-8")
+
+
 PAGES = [
     ("index.html", "Home", "The Laboratory of Software Testing and Analysis (LTA) at the University of Milano-Bicocca studies software testing, program analysis, and AI for software engineering.", "home.yaml", build_home),
     ("people.html", "People", "Faculty, researchers, and students of the LTA lab at the University of Milano-Bicocca.", "people.yaml", build_people),
@@ -313,6 +446,9 @@ def main():
         html = page(filename, title, description, builder(load(datafile)))
         (out / filename).write_text(html, encoding="utf-8")
         print("wrote", out.name + "/" + filename)
+    for f in sorted((ROOT / "data" / "sites").glob("*.yaml")):
+        build_project_site(load("sites/" + f.name), out)
+    write_redirects(out)
 
 
 if __name__ == "__main__":

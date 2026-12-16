@@ -141,7 +141,7 @@
     value: Leonardo Mariani
   links:
   - label: Project website
-    url: https://lta.disco.unimib.it/gauss/
+    url: gauss/index.html
   ongoing: false
 - title: LEARN – Learning From Failing and Passing Executions At the Speed of Internet (ERC Consolidator Grant)
   period: 2015–2019
@@ -152,6 +152,8 @@
   - label: Principal Investigator
     value: Leonardo Mariani
   links:
+  - label: Project website
+    url: learn/index.html
   - label: CORDIS
     url: https://cordis.europa.eu/project/id/646867
   ongoing: false

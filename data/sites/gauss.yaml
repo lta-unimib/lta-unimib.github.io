@@ -1,0 +1,265 @@
+# GAUSS project website (served at /gauss/). Content migrated from https://lta.disco.unimib.it/gauss/
+slug: gauss
+short: GAUSS
+title: "GAUSS: Governing Adaptive and Unplanned Systems of Systems"
+tagline: PRIN 2015 · 2017–2020 · Coordinated by the University of Milano-Bicocca
+facts:
+- label: Funding
+  value: PRIN 2015 (MIUR, grant 2015KWREMX)
+- label: Coordinator
+  value: University of Milano-Bicocca (Leonardo Mariani)
+- label: Period
+  value: 2017–2020
+- label: Partners
+  value: 9 Italian universities and research centres
+links: []
+overview:
+- "Smart living environments require appropriate software infrastructures able to integrate independent subsystems and support their seamless cooperation: for example, cities abound with private and independent surveillance systems, which miss the opportunity to provide wider coverage of the city due to their inability to cooperate opportunistically."
+- "Each subsystem must both exist as an independent entity and become part of wider systems when needed. This vision radically changes the notion of “integrated” system:"
+- list:
+  - Subsystems offer limited interaction capabilities and little possibility to be controlled.
+  - Although the number of subsystems available at runtime might be huge, their cooperation can be ad-hoc and only needed in specific cases or conditions.
+  - Often there is no prior, complete knowledge of the subsystems, thus their presence and capabilities must be inferred dynamically when the need for cooperation arises.
+- Recent solutions for the integration of these large-scale Systems of Systems (SoS) are domain and technology specific, aimed to solve particular problems or focused on systems heterogeneity, rather than aimed to manage these systems in different contexts and conditions.
+- The GAUSS project will deliver the methodological enablers required to identify, integrate, and manage “emergent” SoS (eSoS). These require dynamic and opportunistic engineering due to their intrinsically variable nature tied to their scale and heterogeneity. GAUSS will release a set of integrated technologies to address these engineering problems of eSoS at runtime, when specific execution contexts may invalidate design-time solutions. GAUSS will govern eSoS by enriching initial lightweight designs with concrete and contextualised aspects obtained from the runtime context.
+areas_intro: "GAUSS will contribute in three areas:"
+areas:
+- title: Models
+  text: GAUSS will extensively exploit models of functional and nonfunctional requirements, of the context and of the governance policies, to successfully integrate independently designed subsystems. GAUSS will define lightweight design methods and techniques to infer these models at runtime from systems not designed to obey to GAUSS requirements.
+- title: Runtime analysis
+  text: "GAUSS will address the dynamic evolution of the system architecture and integration logic by combining: architecture synthesis techniques based on parameterized integration, coordination and adaptation patterns; techniques that automatically extract accurate behavior models from streams of continuous observations; online V&V procedures that continuously assess the fitness-for-purpose and dependability of eSoS."
+- title: Automatic governance
+  text: "GAUSS will raise the level of confidence that people and society place on eSoS by: defining adaptation rules compatible with governance policies and context to avoid negative interferences and unstable behaviors; reconfiguring and optimizing inefficient and critical eSoS subsystems; providing self-protection mechanisms to avoid failures."
+pages:
+- {file: index.html, label: Project}
+- {file: partners.html, label: Partners}
+- {file: publications.html, label: Publications}
+- {file: meetings.html, label: Meetings}
+- {file: software.html, label: Software}
+partners:
+- University of Milano-Bicocca (UniMiB, Project Coordinator)
+- University of Naples “Federico II” (UniNa)
+- National Research Council of Italy (CNR)
+- Free University of Bozen-Bolzano (UniBz)
+- University of Bologna (UniBo)
+- University of L’Aquila (UniAq)
+- University of Sannio, Benevento (UniSa)
+- Politecnico di Milano (PoliMi)
+- Fondazione Bruno Kessler (FBK)
+software:
+- {name: 2C-FastBC, url: "https://github.com/ASSD-UniSannio/2C-FastBC", text: "A clustering-based algorithm for the approximate calculation of betweenness centrality in weighted and directed graphs that significantly improves the Brandes algorithm according to the desired level of approximation."}
+- {name: "A3-E – Awareness, Acquisition, Allocation, and Engagement", url: "https://github.com/deib-polimi/A3-E-DSM-local-edge", text: "A unified framework for the lifecycle management of applications that run continuously. A3-E leverages the FaaS paradigm and allows for run-time selection of different components according to different requirements."}
+- {name: Candy Cream, url: "https://sowhat.iit.cnr.it:8443/can-work/candy-cream", text: "A software system capable of generating an attack that takes advantage of the Android ADB Debug Port Remote Access vulnerability of an Android-based infotainment system to send ad hoc frames to an Instrument Cluster on the CAN bus."}
+- {name: Covrel+, url: "http://labsedc.isti.cnr.it/covrel/", text: "An adaptive software testing technique for allocation, selection and generation of tests, based on the combined use of the operational profile and coverage information, with the aim of measuring the reliability of the software."}
+- {name: DevOpRET, url: "https://github.com/dessertlab/DevOpsTesting.git", text: "A black-box testing technique for continuous software reliability testing in DevOps environments."}
+- {name: DynaSpark, url: "https://github.com/deib-polimi/dynaSpark", text: "An extended version of Spark for application runtime control. DynaSpark manages the efficient allocation of resources dynamically to respect execution times without wasting resources."}
+- {name: EMART, url: "https://github.com/dessertlab/EMART.git", text: "Implements an in vivo testing method for estimating the reliability of a microservice application running in the field. EMART uses adaptive sampling and exploits data obtained through microservice monitoring."}
+- {name: Groucho, url: "https://github.com/IASI-SAKS/groucho", text: "Open source software that implements the Java in vivo testing methods developed during the project."}
+- {name: Proactive Libraries, url: "https://gitlab.com/learnERC/proactivelibrary", text: "Libraries that can both automatically detect policy violations and correct the execution. The software includes tools for the automatic generation of library code."}
+- {name: RT-CI, url: "https://github.com/icse20/RT-CI.git", text: "A collection of regression testing techniques for continuous integration environments."}
+- {name: "SEEPEP – Symbolic Execution-driven Extraction of Parallel Execution Plans", url: "https://github.com/deib-polimi/dynaSpark/tree/symb", text: "Uses symbolic execution and search-based test generation to automatically extract possible Spark application execution paths and manage resource allocation based on the actual path followed."}
+- {name: SemanticEngine, url: "https://github.com/cars-team/semanticengine", text: "A REST-based semantic engine that supports the construction of reactive and context-aware applications."}
+- {name: Varys, url: "https://gitlab.com/learnERC/esec-fse-tool-demo", text: "A tool for monitoring-as-a-service in the cloud. The operator formulates a monitoring objective declaratively and Varys automatically deploys the probes that collect the indicated metrics."}
+- {name: synchronizer, url: "https://github.com/woland7/synchronizer", text: "A tool for the synchronization of microservices: it solves the problem of functional dependencies between microservices that are deployed and executed independently."}
+- {name: VATE, url: "https://github.com/invivo-testing/icst2020", text: "A framework for controlling the execution of in vivo tests for Android based on the new configurations discovered in the field. VATE prevents the same configurations from being tested multiple times and expands the testing objectives when unexpected configurations are discovered."}
+meetings:
+- title: 7th meeting
+  where: Brunico, January 27–28, 2020
+  files: [{label: Agenda, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/Meeting-PRIN-GAUSS-Brunico-27-28-gennaio-2020-Agenda.pdf"}]
+- title: 6th meeting
+  where: Benevento, September 9–10, 2019
+  files: [{label: Agenda, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/agenda_benevento.pdf"}]
+- title: 5th meeting
+  where: L’Aquila, February 7–8, 2019
+  files: [{label: Agenda, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/agenda_laquila.pdf"}]
+- title: 4th meeting
+  where: Naples, September 13–14, 2018
+  files: [{label: Agenda, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/Agenda.pdf"}]
+- title: 3rd meeting
+  where: Trento, February 12–13, 2018
+  files: [{label: Agenda, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/Agenda_v2.pdf"}]
+- title: 2nd meeting
+  where: Pisa, September 21–22, 2017
+  files:
+  - {label: Collaborations, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/Collaborations.pdf"}
+  - {label: Case studies, url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2020/07/case-studies.pdf"}
+- title: Kickoff meeting
+  where: Milano, February 22–23, 2017
+  sessions:
+  - name: Models
+    talks:
+    - {label: "UniSa – Governing Adaptive and Unplanned Systems of Systems", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UniSannio_GAUSS-Kickoff.pdf"}
+    - {label: "UniNa – Automatic generation of (dynamic) formal models", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UNINA_GAUSS_kickoff_V.Vittorini.pdf"}
+    - {label: "UniBz – Re-constructing System Behaviour from Log Mining", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UNIBZ_GAUSS_20170222.pdf"}
+  - name: Runtime Analysis
+    talks:
+    - {label: "PoliMi – A Fine-Grained Autonomic Management Solution for Multi-Layered Systems", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/Polimi_ecoware.pdf"}
+    - {label: "PoliMi – Complex Event Processing", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/Polimi_ComplexEventProcessing.pdf"}
+    - {label: "UniBo – Semantic Run-time Models for Self-adaptive Systems", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UniBo_GAUSS-project-Kick-off-Meeting.pdf"}
+    - {label: "UniAq – Automatic Synthesis of Adaptable and Evolving Choreographies", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UNIAQ_Marco-Autili-GAUSS-KICKOFF-2017.pdf"}
+    - {label: "UniMiB – Failure Prediction and Fault Localization in Cloud Environment", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UniMiB_Failure-Prediction-and-Fault-Localization-in-Cloud-Environment.pdf"}
+  - name: Case Studies
+    talks:
+    - {label: "UniAq – Possible Use Cases in the Smart Mobility and Tourism Domain", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UNIAQ_Massimo-Tivoli-Possible-Use-Cases.pdf"}
+    - {label: "UniNa – Vessel Traffic Management Systems", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UNINA_VTS.pdf"}
+    - {label: "CNR – Security-by-Design in Vehicular SoS", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/CNR_SecurityGauss-CS1.pdf"}
+  - name: Governance
+    talks:
+    - {label: "PoliMi – Evolution in Dynamic Software Product Lines", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/Polimi_DSPL.pdf"}
+  - name: Testing
+    talks:
+    - {label: "UniMiB – Testing In The Field", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/UniMiB_TestingInTheField.pdf"}
+    - {label: "CNR, UniNa – Adaptive Testing", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/CNR-UniNa-AdaptiveTesting.pdf"}
+    - {label: "FBK – Model Based Test Generation for Web Apps", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/FBK_model-based-web-testing.pdf"}
+    - {label: "FBK – Test Generation as a Many-objective Optimization Problem", url: "https://lta.disco.unimib.it/wp-content/uploads/sites/18/2017/04/FBK_MOSA.pdf"}
+publications:
+  project:
+  - "M. Cinque, C. Esposito, S. Russo, O. Tamburis. Blockchain-empowered decentralised trust management for the Internet of Vehicles security. Computers & Electrical Engineering, vol. 86, 2020."
+  - "A. Aquino, G. Denaro, M. Pezzè. Reusing Solutions Modulo Theories. IEEE Transactions on Software Engineering. doi: 10.1109/TSE.2019.2898199."
+  - "A. Aquino, P. Braione, G. Denaro, P. Salza. Facilitating Program Performance Profiling via Evolutionary Symbolic Execution. Software Testing, Verification and Reliability, 30:e1719, 2020. doi: 10.1002/stvr.1719."
+  - "O. Cornejo, D. Briola, D. Micucci, L. Mariani. In-the-field monitoring of functional calls: Is it feasible? Journal of Systems and Software, 2020."
+  - "L. Mariani, M. Pezzè, O. Riganelli, R. Xin. Predicting failures in multi-tier distributed systems. Journal of Systems and Software, vol. 161, 2020."
+  - "A. De Iasio, E. Zimeo. A Framework for Microservices Synchronization. Software: Practice and Experience, 2020."
+  - "R. Pietrantuono, S. Russo, A. Guerriero. Testing microservice architectures for operational reliability. Software Testing, Verification and Reliability, 30:e1725, 2020. doi: 10.1002/stvr.1725."
+  - "A. Avritzer, V. Ferme, A. Janes, B. Russo, A. van Hoorn, H. Schulz, D. Menasché, V. Rufino. Scalability Assessment of Microservice Architecture Deployment Configurations: A Domain-based Approach Leveraging Operational Profiles and Load Tests. Journal of Systems and Software, vol. 165, 2020."
+  - "E. Giallonardo, F. Poggi, D. Rossi, E. Zimeo. Semantics-driven Programming of Self-adaptive Reactive Systems. International Journal of Software Engineering and Knowledge Engineering, 2020."
+  - "L. Baresi, M. M. Bersani, F. Marconi, et al. Using formal verification to evaluate the execution time of Spark applications. Formal Aspects of Computing, 32, 33–70, 2020. doi: 10.1007/s00165-020-00505-4."
+  - "R. Pietrantuono, S. Russo. A survey on software aging and rejuvenation in the cloud. Software Quality Journal, 28, 7–38, 2020. doi: 10.1007/s11219-019-09448-3."
+  - "A. Bertolino, G. De Angelis, B. Miranda, P. Tonella. Run Java Applications and Test Them In-Vivo Meantime. 13th IEEE International Conference on Software Testing, Verification and Validation, Tool Track (ICST-Tool), 2020."
+  - "M. Ceccato, D. Corradini, L. Gazzola, F. Kifetew, L. Mariani, M. Orrù, P. Tonella. A Framework for In-Vivo Testing of Mobile Applications. International Conference on Software Testing, Verification and Validation (ICST), 2020."
+  - "D. Rossi. Consistency and Availability in Microservice Architectures. International Conference on Web Information Systems and Technologies, 2020."
+  - "A. Bertolino, B. Miranda, A. Guerriero, R. Pietrantuono, S. Russo. Learning-to-Rank vs Ranking-to-Learn: Strategies for Regression Testing in Continuous Integration. International Conference on Software Engineering (ICSE), 2020."
+  - "O. Cornejo, D. Briola, D. Micucci, L. Mariani. CBR: Controlled Burst Recording. International Conference on Software Testing, Verification and Validation (ICST), 2020."
+  - "L. Baresi, M. Garriga. Microservices: The Evolution and Extinction of Web Services? In: A. Bucchiarone et al. (eds), Microservices, 2020."
+  - "M. A. Olivero, A. Bertolino, F. J. Domínguez-Mayo, M. J. Escalona, I. Matteucci. Digital persona portrayal: Identifying pluridentity vulnerabilities in digital life. Journal of Information Security and Applications, vol. 52, 2019."
+  - "L. Gazzola, D. Micucci, L. Mariani. Automatic Software Repair: A Survey. IEEE Transactions on Software Engineering, 45(1), 34–67, 2019. doi: 10.1109/TSE.2017.2755013."
+  - "O. Riganelli, D. Micucci, L. Mariani. Controlling Interactions with Libraries in Android Apps Through Runtime Enforcement. ACM Transactions on Autonomous and Adaptive Systems, 14(2), Article 8, 2019. doi: 10.1145/3368087."
+  - "G. Tretola, E. Zimeo. Reactive behavioural adaptation of service compositions. Journal of Software: Evolution and Process, 31:e2201, 2019. doi: 10.1002/smr.2201."
+  - "M. Pettinato, J. P. Gil, P. Galeas, B. Russo. Log mining to re-construct system behavior: An exploratory study on a large telescope system. Information and Software Technology, 114:121–136, 2019."
+  - "F. Poggi, D. Rossi, P. Ciancarini. Integrating semantic run-time models for adaptive software systems. Journal of Web Engineering, 18(1):1–42, 2019."
+  - "A. Furno, N. E. El Faouzi, R. Sharma, E. Zimeo. Fast Approximated Betweenness Centrality of Directed and Weighted Graphs. International Conference on Complex Networks and their Applications, 2019."
+  - "M. Autili, A. Di Salle, F. Gallo, C. Pompilio, M. Tivoli. A Choreography-Based and Collaborative Road Mobility System for L’Aquila City. Future Internet, 11(6), 132, 2019."
+  - "L. Baresi, G. Denaro, G. Quattrocchi. Symbolic execution-driven extraction of the parallel execution plans of Spark applications. 27th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), 2019."
+  - "D. Cotroneo, L. De Simone, P. Liguori, R. Natella, N. Bidokhti. Enhancing Failure Propagation Analysis in Cloud Computing Systems. IEEE 30th International Symposium on Software Reliability Engineering (ISSRE), 2019."
+  - "E. Giallonardo, F. Poggi, D. Rossi, E. Zimeo. Context-aware Reactive Systems based on Runtime Semantic Models. 31st International Conference on Software Engineering and Knowledge Engineering (SEKE), 2019."
+  - "A. De Iasio, A. Furno, L. Goglia, E. Zimeo. A Microservices Platform for Monitoring and Analysis of IoT Traffic Data in Smart Cities. IEEE International Conference on Big Data, 2019."
+  - "C. Daniel, A. Furno, E. Zimeo. Cluster-based Computation of Exact Betweenness Centrality in Large Undirected Graphs. IEEE International Conference on Big Data, 2019."
+  - "O. Riganelli, M. Mobilio, D. Micucci, L. Mariani. A benchmark of data loss bugs for Android apps. 16th International Conference on Mining Software Repositories (MSR), 2019."
+  - "D. Cotroneo, L. De Simone, P. Liguori, R. Natella, N. Bidokhti. How bad can a bug get? An empirical analysis of software failures in the OpenStack cloud computing platform. 27th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), 2019."
+  - "M. Autili, F. Gallo, C. Pompilio, M. Tivoli. Synthesis of Collaborative Systems for Smart Cities. Italian Conference on ICT for Smart Cities and Communities, 2019."
+  - "D. Cotroneo, L. De Simone, A. K. Iannillo, R. Natella, S. Rosiello, N. Bidokhti. Analyzing the Context of Bug-Fixing Changes in the OpenStack Cloud Computing Platform. IEEE 30th International Symposium on Software Reliability Engineering (ISSRE), 2019."
+  - "M. Autili, A. Di Salle, F. Gallo, C. Pompilio, M. Tivoli. Aiding the realization of service-oriented distributed systems. 34th ACM/SIGAPP Symposium on Applied Computing (SAC), 2019."
+  - "M. Autili, A. Di Salle, F. Gallo, C. Pompilio, M. Tivoli. CHOReVOLUTION: Automating the Realization of Highly-Collaborative Distributed Applications. International Conference on Coordination Languages and Models, 2019."
+  - "D. Pizzolotto, R. Fellin, M. Ceccato. OBLIVE: Seamless Code Obfuscation for Java Programs and Android Apps. IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER), 2019."
+  - "G. Costantino, F. Martinelli, I. Matteucci, P. Santi. A Privacy-Preserving Infrastructure for Driver’s Reputation Aware Automotive Services. International Workshop on Socio-technical Aspects in Security, 2019."
+  - "G. Costantino, I. Matteucci. CANDY CREAM – Hacking Infotainment Android Systems to Command Instrument Cluster via Can Data Frame. IEEE International Conference on Computational Science and Engineering (CSE) and IEEE International Conference on Embedded and Ubiquitous Computing (EUC), 2019."
+  - "G. Bella, P. Biondi, G. Costantino, I. Matteucci. TOUCAN: A proTocol tO secUre Controller Area Network. ACM Workshop on Automotive Cybersecurity, 2019."
+  - "A. Bertolino, P. Inverardi. Changing Software in a Changing World: How to Test in Presence of Variability, Adaptation and Evolution? In: M. ter Beek, A. Fantechi, L. Semini (eds), From Software Engineering to Formal Methods and Tools, and Back, 2019."
+  - "M. A. Olivero, A. Bertolino, F. J. Domínguez-Mayo, M. J. Escalona, I. Matteucci. Addressing Security Properties in Systems of Systems: Challenges and Ideas. International Workshop on Software Engineering for Resilient Systems, 2019."
+  - "G. Costantino, I. Matteucci. Demo: CANDY CREAM. International Conference on Computer Safety, Reliability, and Security (SAFECOMP), 2019."
+  - "A. Bertolino, G. De Angelis, F. Lonetti. Governing Regression Testing in Systems of Systems. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "M. Ceccato, L. Gazzola, F. Kifetew, L. Mariani, M. Orrù, P. Tonella. Toward In-Vivo Testing of Mobile Applications. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "E. Giallonardo, F. Poggi, D. Rossi, E. Zimeo. Resilient Reactive Systems Based on Runtime Semantic Models. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "A. Guerriero, R. Mirandola, R. Pietrantuono, S. Russo. A Hybrid Framework for Web Services Reliability and Performance Assessment. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "A. De Iasio, E. Zimeo. Avoiding Faults due to Dangling Dependencies by Synchronization in Microservices Applications. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "M. Mobilio, M. Orrù, O. Riganelli, A. Tundo, L. Mariani. Anomaly Detection As-a-Service. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "L. Baresi, G. Denaro, G. Quattrocchi. Big-Data Applications as Self-Adaptive Systems of Systems. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "M. Autili, F. Gallo, P. Inverardi, C. Pompilio, M. Tivoli. Introducing Trust in Service-Oriented Distributed Systems through Blockchain. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "A. Janes, B. Russo. Automatic performance monitoring and regression testing during the transition from monolith to microservices. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "A. Riboni, L. Guglielmo, M. Orrù, P. Braione, G. Denaro. Design for Testability of ERMTS Applications. International Workshop on Governing Adaptive and Unplanned Systems of Systems, 2019."
+  - "M. A. Olivero, A. Bertolino, F. J. D. Mayo, M. J. Escalona, I. Matteucci. Security Assessment of Systems of Systems. IEEE/ACM 7th International Workshop on Software Engineering for Systems-of-Systems (SESoS) and 13th Workshop on Distributed Software Development, Software Ecosystems and Systems-of-Systems (WDES), 2019."
+  - "R. Pietrantuono, A. Bertolino, G. De Angelis, B. Miranda, S. Russo. Towards continuous software reliability testing in DevOps. IEEE/ACM 14th International Workshop on Automation of Software Test (AST), 2019."
+  - "G. Denaro, L. Guglielmo, L. Mariani, O. Riganelli. GUI Testing in Production: Challenges and Opportunities. Conference Companion of the 3rd International Conference on Art, Science, and Engineering of Programming (Programming), 2019."
+  - "F. Kifetew, X. Devroey, U. Rueda. Java unit testing tool competition: seventh round. 12th International Workshop on Search-Based Software Testing (SBST), 2019."
+  - "U. Rueda, F. Kifetew, X. Devroey. Towards automated test case generation maturity. 12th International Workshop on Search-Based Software Testing (SBST), 2019."
+  - "A. Avritzer, D. S. Menasché, V. Rufino, B. Russo, A. Janes, V. Ferme, A. van Hoorn, H. Schulz. PPTAM: Production and Performance Testing Based Application Monitoring. Companion of the ACM/SPEC International Conference on Performance Engineering (ICPE ’19), 2019."
+  - "D. Cotroneo, L. De Simone, R. Natella, R. Pietrantuono, S. Russo. A Configurable Software Aging Detection and Rejuvenation Agent for Android. IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW), 2019."
+  - "L. Baresi, A. Leva, G. Quattrocchi. Fine-grained Dynamic Resource Allocation for Big-Data Applications. IEEE Transactions on Software Engineering. doi: 10.1109/TSE.2019.2931537."
+  - "L. Baresi, D. F. Mendonça, M. Garriga, S. Guinea, G. Quattrocchi. A Unified Model for the Mobile-Edge-Cloud Continuum. ACM Transactions on Internet Technology, 19(2), Article 29, 2019. doi: 10.1145/3226644."
+  - "A. Bertolino, B. Miranda, R. Pietrantuono, S. Russo. Adaptive Test Case Allocation, Selection and Generation using Coverage Spectrum and Operational Profile. IEEE Transactions on Software Engineering. doi: 10.1109/TSE.2019.2906187."
+  - "A. Bertolino, B. Miranda, R. Pietrantuono, S. Russo. Hybrid is better: Why and how test coverage and software reliability can benefit each other. International Conference on Web Information Systems and Technologies (WEBIST), 2018."
+  - "A. Panichella, F. M. Kifetew, P. Tonella. Incremental Control Dependency Frontier Exploration for Many-Criteria Test Case Generation. International Symposium on Search Based Software Engineering (SSBSE), 2018."
+  - "L. Baresi, G. Quattrocchi. Towards Vertically Scalable Spark Applications. Euro-Par 2018: Parallel Processing Workshops, 2018."
+  - "V. Cortellessa, A. Di Marco, D. Di Pompeo, F. Gallo, S. Pace, L. Pomante, W. Tiberti. Energy-Driven Reconfiguration of Applications for Wireless Sensor Networks. Companion of the 2018 ACM/SPEC International Conference on Performance Engineering, 2018."
+  - "O. Riganelli, D. Micucci, L. Mariani. Increasing the Reusability of Enforcers with Lifecycle Events. International Symposium on Leveraging Applications of Formal Methods (ISoLA), 2018."
+  - "R. Pietrantuono, S. Russo. Robotics Software Engineering and Certification: Issues and Challenges. IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW), 2018."
+  - "A. Shatnawi, M. Orrù, M. Mobilio, O. Riganelli, L. Mariani. CloudHealth: A Model-Driven Approach to Watch the Health of Cloud Services. 1st International Workshop on Software Health (SoHeal), 2018."
+  - "L. Mariani, C. Monni, M. Pezzè, O. Riganelli, R. Xin. Localizing Faults in Cloud Systems. IEEE 11th International Conference on Software Testing, Verification and Validation (ICST), 2018."
+  - "M. Autili, A. Di Salle, F. Gallo, C. Pompilio, M. Tivoli. Model-driven adaptation of service choreographies. 33rd Annual ACM Symposium on Applied Computing (SAC ’18), 2018."
+  - "F. Marconi, G. Quattrocchi, L. Baresi, M. M. Bersani, M. Rossi. On the Timed Analysis of Big-Data Applications. NASA Formal Methods Symposium, 2018."
+  - "M. Autili, A. Di Salle, F. Gallo, C. Pompilio, M. Tivoli. On the model-driven synthesis of evolvable service choreographies. 12th European Conference on Software Architecture: Companion Proceedings (ECSA ’18), 2018."
+  - "G. Costantino, F. Martinelli, I. Matteucci, F. Mercaldo. Improving Vehicle Safety Through a Fog Collaborative Infrastructure. IEEE International Conference on Smart Computing (SMARTCOMP), pp. 446–451, 2018. doi: 10.1109/SMARTCOMP.2018.00044."
+  - "D. Pizzolotto, M. Ceccato. Obfuscating Java Programs by Translating Selected Portions of Bytecode to Native Libraries. IEEE 18th International Working Conference on Source Code Analysis and Manipulation (SCAM), pp. 40–49, 2018. doi: 10.1109/SCAM.2018.00012."
+  - "A. Avritzer, V. Ferme, A. Janes, B. Russo, H. Schulz, A. van Hoorn. A Quantitative Approach for the Assessment of Microservice Architecture Deployment Alternatives by Automated Performance Testing. European Conference on Software Architecture (ECSA), 2018."
+  - "R. Schlick, M. Felderer, I. Majzik, R. Nardone, A. Raschke, C. Snook, V. Vittorini. A Proposal of an Example and Experiments Repository to Foster Industrial Adoption of Formal Methods. International Symposium on Leveraging Applications of Formal Methods (ISoLA), 2018."
+  - "R. Pietrantuono, S. Russo, A. Guerriero. Run-Time Reliability Estimation of Microservice Architectures. IEEE 29th International Symposium on Software Reliability Engineering (ISSRE), 2018."
+  - "A. Janes, M. Mairegger, B. Russo. Code_call_lens: raising the developer awareness of critical code. 33rd ACM/IEEE International Conference on Automated Software Engineering (ASE), 2018."
+  - "A. Castiello, G. Fucci, A. Furno, E. Zimeo. Scalability Analysis of Cluster-based Betweenness Computation in Large Weighted Graphs. IEEE International Conference on Big Data, 2018."
+  - "D. Rossi. Microservices: The Chain of Calls and the Radar of Freedom. WEBIST, 2018."
+  - "F. Lonetti, E. Marchetti. On-line tracing of XACML-based policy coverage criteria. IET Software, 2018."
+  - "F. Lonetti, E. Marchetti. Issues and Challenges of Access Control in the Cloud. 14th International Conference on Web Information Systems and Technologies (WEBIST), 2018."
+  - "D. Rossi, F. Poggi, P. Ciancarini. Dynamic high-level requirements in self-adaptive systems. 33rd Annual ACM Symposium on Applied Computing (SAC ’18), 2018."
+  - "B. García et al. A Proposal to Orchestrate Test Cases. 11th International Conference on the Quality of Information and Communications Technology (QUATIC), pp. 38–46, 2018. doi: 10.1109/QUATIC.2018.00016."
+  - "A. Bertolino, S. Daoudagh, F. Lonetti, E. Marchetti. An automated model-based test oracle for access control systems. 13th International Workshop on Automation of Software Test (AST), pp. 2–8, 2018."
+  - "G. Costantino, F. Martinelli, I. Matteucci, A. Bertolino, A. Calabrò, E. Marchetti. CARS: Context Aware Reputation Systems to Evaluate Vehicles’ Behaviour. 26th Euromicro International Conference on Parallel, Distributed and Network-based Processing (PDP), pp. 446–453, 2018. doi: 10.1109/PDP2018.2018.00078."
+  - "R. Pietrantuono, S. Russo. Search-based Optimization for the Testing Resource Allocation Problem: Research Trends and Opportunities. ACM/IEEE 11th International Workshop on Search-Based Software Testing (SBST ’18), pp. 6–12, 2018."
+  - "G. Carrozza, R. Pietrantuono, S. Russo. A Software Quality Framework for Large-Scale Mission-Critical Systems Engineering. Information and Software Technology, vol. 102, pp. 100–116, 2018."
+  - "M. Ficco, R. Pietrantuono, S. Russo. Aging-related Performance Anomalies in the Apache Storm Stream Processing System. Future Generation Computer Systems, vol. 86, pp. 975–994, 2018."
+  - "M. Ficco, R. Pietrantuono, S. Russo. Hybrid Simulation and Test of Vessel Traffic Systems on the Cloud. IEEE Access, vol. 6, 2018."
+  - "M. Cinque, C. Esposito, S. Russo. Trust Management in Fog/Edge Computing by means of Blockchain Technologies. IEEE Symposium on Recent Advances on Blockchain and Its Applications, co-located with IEEE Blockchain-2018, 2018."
+  - "R. Pietrantuono, S. Russo. Probabilistic sampling-based testing for accelerated reliability assessment. 18th IEEE International Conference on Software Quality, Reliability, and Security (QRS), 2018. Best Paper Award."
+  - "A. Furno, N. E. El Faouzi, R. Sharma, V. Cammarota, E. Zimeo. A Graph-based Framework for Real-time Vulnerability Assessment of Road Networks. IEEE SmartComp, 2018."
+  - "A. Calabrò, F. Lonetti, E. Marchetti. Monitoring of access control policy for predictive refinement and maintenance. 10th Software Quality Days (SWQD), 2018."
+  - "P. Barsocchi, A. Calabrò, F. Lonetti, E. Marchetti, F. Palumbo. Leveraging Smart Environments for runtime resources management. 10th Software Quality Days (SWQD), 2018."
+  - "V. de Oliveira Neves, A. Bertolino, G. De Angelis, L. Garcés. Do We Need New Strategies for Testing Systems-of-Systems? 6th International Workshop on Software Engineering for Systems-of-Systems (SESoS), 2018."
+  - "B. F. Demissie, M. Ceccato, L. K. Shar. Anflo: Detecting anomalous sensitive information flows in Android apps. ACM/IEEE 5th International Conference on Mobile Software Engineering and Systems (MOBILESoft), pp. 24–34, 2018."
+  - "D. Gadler, M. Mairegger, A. Janes, B. Russo. Mining Logs to Model the Use of a System. ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM), pp. 334–343, 2017. doi: 10.1109/ESEM.2017.47."
+  - "J. Morán, A. Bertolino, C. de la Riva, J. Tuya. Towards Ex Vivo Testing of MapReduce Applications. IEEE International Conference on Software Quality, Reliability and Security (QRS), pp. 73–80, 2017. doi: 10.1109/QRS.2017.17."
+  - "G. Costantino, F. Martinelli, I. Matteucci. Reputation Systems to Mitigate DoS Attack in Vehicular Network. Critical Information Infrastructures Security (CRITIS), 2017."
+  - "A. Bertolino, B. Miranda, R. Pietrantuono, S. Russo. Adaptive Coverage and Operational Profile-Based Testing for Reliability Improvement. 39th International Conference on Software Engineering (ICSE), pp. 541–551, 2017."
+  - "A. Pecchia, S. Russo, S. Sarkar. Assessing Invariant Mining Techniques for Cloud-based Utility Computing Systems. IEEE Transactions on Services Computing, 2017. doi: 10.1109/TSC.2017.2679715."
+  - "M. Cinque, D. Cotroneo, A. Pecchia, R. Pietrantuono, S. Russo. Debugging-workflow-aware software reliability growth analysis. Software Testing, Verification & Reliability, 27(7), 2017."
+  - "A. Furno, N. E. El Faouzi, R. Sharma, E. Zimeo. Reducing Pivots of Approximated Betweenness Computation by Hierarchically Clustering Complex Networks. International Conference on Complex Networks and Their Applications, 2017."
+  - "A. Calabrò, F. Lonetti, E. Marchetti. Access Control Policy Coverage Assessment Through Monitoring. TELERISE 2017 – SAFECOMP 2017 Workshops, pp. 373–383, 2017."
+  - "O. Riganelli, D. Micucci, L. Mariani. Policy Enforcement with Proactive Libraries. 12th International Symposium on Software Engineering for Adaptive and Self-Managing Systems (SEAMS), 2017."
+  - "L. Gazzola, L. Mariani, F. Pastore, M. Pezzè. An Exploratory Study of Field Failures. International Symposium on Software Reliability Engineering (ISSRE), 2017."
+  - "L. Gazzola. Field Testing of Software Applications. 39th International Conference on Software Engineering Companion (ICSE Companion), 2017."
+  - "O. Riganelli, D. Micucci, L. Mariani, Y. Falcone. Verifying Policy Enforcers. 17th International Conference on Runtime Verification (RV), 2017."
+  - "D. Cianciulli, G. Canfora, E. Zimeo. Beacon-based context-aware architecture for crowd sensing public transportation scheduling and user habits. International Workshop on Smart Cities Systems Engineering (SCE), 2017."
+  - "O. Cornejo, D. Briola, D. Micucci, L. Mariani. Fragmented Monitoring. International Workshop on Pre- and Post-Deployment Verification Techniques (PrePost), 2017."
+  background:
+  - group: University of Naples “Federico II”
+    items:
+    - "D. Cotroneo, R. Pietrantuono, S. Russo. RELAI testing: a technique to assess and improve software reliability. IEEE Transactions on Software Engineering, 42(5), 452–475, 2016."
+    - "A. Bovenzi, F. Brancati, S. Russo, A. Bondavalli. An OS-level Framework for Anomaly Detection in Complex Software Systems. IEEE Transactions on Dependable and Secure Computing, vol. 12, pp. 366–372, 2015."
+    - "G. Carrozza, R. Pietrantuono, S. Russo. Defect analysis in mission-critical software systems: a detailed investigation. Journal of Software: Evolution and Process, 27(1), 22–49, 2015."
+  - group: Free University of Bozen-Bolzano
+    items:
+    - "B. Russo, G. Succi, W. Pedrycz. Mining system logs to learn error predictors: a case study of a telemetry system. Empirical Software Engineering, 20(4), 879–927, 2015."
+    - "S. Astromskis, A. Janes, M. Mairegger. A process mining approach to measure how users interact with software: an industrial case study. International Conference on Software and System Process (ICSSP ’15), pp. 137–141, 2015."
+    - "G. Bavota, B. Russo. A large-scale empirical study on self-admitted technical debt. 13th International Conference on Mining Software Repositories (MSR ’16), pp. 315–326, 2016."
+  - group: University of Bologna
+    items:
+    - "F. Poggi, D. Rossi, P. Ciancarini, L. Bompani. An application of semantic technologies to self adaptations. IEEE 2nd International Forum on Research and Technologies for Society and Industry (RTSI), 2016."
+    - "F. Poggi, D. Rossi, P. Ciancarini, L. Bompani. Semantic Run-Time Models for Self-Adaptive Systems: A Case Study. 25th IEEE International Conference on Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE), pp. 50–55, 2016."
+  - group: University of Sannio, Benevento
+    items:
+    - "A. Furno, E. Zimeo. Context-aware Composition of Semantic Web Services. Mobile Networks and Applications, 19(2), 235–248, 2014."
+    - "A. Furno, E. Zimeo. Self-scaling cooperative discovery of service compositions in unstructured P2P networks. Journal of Parallel and Distributed Computing, 74(10), 2994–3025, 2014."
+    - "L. Bevilacqua, A. Furno, V. Scotto di Carlo, E. Zimeo. Automatic Generation of Concrete Composition in Adaptive Contexts. Mediterranean Journal of Computers and Networks, vol. 8, 2012."
+    - "G. Canfora, G. Tretola, E. Zimeo. Autonomic Workflow and Business Process Modelling for Networked Enterprises. In: Methodologies and Technologies for Networked Enterprises, pp. 115–142, Springer, 2012."
+    - "M. Polese, G. Tretola, E. Zimeo. Self-adaptive management of Web processes. 12th IEEE International Symposium on Web Systems Evolution (WSE ’10), pp. 33–42, 2010."
+  - group: Politecnico di Milano
+    items:
+    - "L. Baresi, S. Guinea, A. Leva, G. Quattrocchi. A discrete-time feedback controller for containerized cloud applications. ACM SIGSOFT International Symposium on the Foundations of Software Engineering (FSE ’16), pp. 217–228, 2016."
+    - "A. Molzam Sharifloo, A. Metzger, C. Quinton, L. Baresi, K. Pohl. Learning and evolution in dynamic software product lines. 11th International Symposium on Software Engineering for Adaptive and Self-Managing Systems (SEAMS ’16), pp. 158–164, 2016."
+    - "L. Baresi, C. Quinton. Dynamically Evolving the Structural Variability of Dynamic Software Product Lines. 10th International Symposium on Software Engineering for Adaptive and Self-Managing Systems (SEAMS ’15), pp. 57–63, 2015."
+    - "G. Cugola, A. Margara. TESLA: a Formally Defined Event Specification Language. 4th ACM International Conference on Distributed Event-Based Systems (DEBS ’10), pp. 50–61, 2010."
+    - "G. Cugola, A. Margara. Processing Flows of Information: From Data Stream to Complex Event Processing. ACM Computing Surveys, 44(3), 2012."
+    - "G. Cugola, A. Margara. Complex Event Processing with T-REX. Journal of Systems and Software, 85(8), 1709–1728, 2012."
+    - "G. Cugola, A. Margara. The Complex Event Processing Paradigm. In: Data Management in Pervasive Systems, pp. 113–133, Springer, 2015."
+  - group: Fondazione Bruno Kessler
+    items:
+    - "P. Tonella, R. Tiella, D. C. Nguyen. Interpolated n-grams for model based testing. 36th International Conference on Software Engineering (ICSE ’14), pp. 562–572, 2014."
+    - "A. Panichella, F. M. Kifetew, P. Tonella. Automated Test Case Generation as a Many-Objective Optimisation Problem with Dynamic Selection of the Targets. IEEE Transactions on Software Engineering, 2017."
+    - "A. Panichella, F. M. Kifetew, P. Tonella. Reformulating Branch Coverage as a Many-Objective Optimization Problem. 8th International Conference on Software Testing, Verification and Validation (ICST ’15), 2015."

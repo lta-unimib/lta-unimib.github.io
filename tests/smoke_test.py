@@ -171,6 +171,28 @@ def check_news(parsed):
             check(n["title"] in text, f"news.html: item not rendered: {n['title'][:60]}")
 
 
+PROJECT_SITES = {"learn": ["index.html", "people.html", "publications.html"],
+                 "gauss": ["index.html", "partners.html", "publications.html", "meetings.html", "software.html"]}
+OLD_URLS = ["learn/index.html", "Learn/index.html", "gauss/index.html", "gauss/publications/index.html",
+            "people/index.html", "projects/index.html", "tools/index.html", "publications/index.html"]
+
+
+def check_project_sites_and_old_urls(site):
+    for slug, pages in PROJECT_SITES.items():
+        for name in pages:
+            path = site / slug / name
+            if not check(path.exists(), f"missing project page: {slug}/{name}"):
+                continue
+            p = LinkParser()
+            p.feed(path.read_text(encoding="utf-8"))
+            for link in p.links:
+                if re.match(r"^(https?:|mailto:|#)", link):
+                    continue
+                check((path.parent / link.split("#")[0]).resolve().exists(), f"{slug}/{name}: broken internal link {link}")
+    for u in OLD_URLS:
+        check((site / u).exists(), f"old address no longer served: /{u}")
+
+
 def check_projects_and_tools(parsed):
     projects = load("projects.yaml")
     check(any(p["ongoing"] for p in projects), "projects.yaml: no ongoing project")
@@ -217,6 +239,7 @@ def main():
     n_pubs = check_publications(parsed, args.baseline)
     check_projects_and_tools(parsed)
     check_news(parsed)
+    check_project_sites_and_old_urls(site)
     n_ext = check_external(parsed) if args.check_external else 0
 
     print(f"Checked {len(parsed)} pages, {n_pubs} publications" + (f", {n_ext} external links" if n_ext else ""))

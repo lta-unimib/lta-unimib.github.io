@@ -1,0 +1,187 @@
+# LEARN project website (served at /learn/). Content migrated from https://lta.disco.unimib.it/learn/
+slug: learn
+short: LEARN
+title: "LEARN: Learning From Failing and Passing Executions At the Speed of Internet"
+tagline: ERC Consolidator Grant · 2015–2019 · University of Milano-Bicocca
+facts:
+- label: Funding
+  value: European Research Council, ERC-2014-CoG (grant 646867)
+- label: Principal Investigator
+  value: Leonardo Mariani
+- label: Host institution
+  value: University of Milano-Bicocca, DISCo, LTA
+- label: Period
+  value: 2015–2019
+links:
+- label: CORDIS
+  url: https://cordis.europa.eu/project/id/646867
+- label: Software on GitLab (learnERC)
+  url: https://gitlab.com/learnERC
+overview:
+- Modern software systems must be extremely flexible and easily adaptable to different user needs and environments. Such flexibility requirements are so important that it is indeed common practice to develop applications that can be updated, modified and adapted in the field, directly by the end-users. However, this flexibility also introduces relevant quality issues. Almost all computer users have had the unpleasant experience to watch their favorite applications fail and crash frequently after an update. These problems are so common that is sufficient browsing the Web to find millions of reports about failures observed after updates and incompatibilities caused by the interaction of a newly installed component with the existing components. Even worse, each of these problems affected a population of thousands of users.
+- The impact of problems introduced by end-users (e.g., the installation of a new plug-in) can be dramatic because end-users can easily modify applications, like developers do, but end-users have neither the knowledge nor the skill of developers, and they cannot debug and fix the problems that they unintentionally introduce. It is thus necessary to timely develop novel solutions that can increase the reliability of the modern systems, which can be extended and adapted by end-users, with the capability to automatically address problems that are unknown at development-time.
+pages:
+- {file: index.html, label: Project}
+- {file: people.html, label: People}
+- {file: publications.html, label: Publications}
+people:
+  members:
+  - {name: Leonardo Mariani, role: Principal Investigator}
+  - {name: Oliviero Riganelli, role: Assistant Professor}
+  - {name: Daniela Briola, role: Assistant Professor}
+  - {name: Pietro Braione, role: Assistant Professor}
+  - {name: Davide Ginelli, role: Ph.D. Student}
+  - {name: Michell Guzman, role: Postdoc}
+  - {name: Alessandro Tundo, role: Junior Researcher}
+  former:
+  - {name: Fabrizio Pastore, role: Assistant Professor}
+  - {name: Anas Shatnawi, role: Postdoc}
+  - {name: Saikat Saha, role: Ph.D. Student}
+  - {name: Luca Gazzola, role: Ph.D. Student}
+  - {name: Oscar Cornejo, role: Ph.D. Student}
+publications:
+- year: 2019
+  title: Predicting Failures in Multi-Tier Distributed Systems
+  authors: Leonardo Mariani, Mauro Pezzè, Oliviero Riganelli, Rui Xin
+  venue: Journal of Systems and Software
+  links: [{label: arXiv, url: "https://arxiv.org/abs/1911.09561"}]
+- year: 2019
+  title: Controlling Interactions with Libraries in Android Apps Through Runtime Enforcement
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: ACM Transactions on Autonomous and Adaptive Systems (TAAS)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3368087"}, {label: arXiv, url: "https://arxiv.org/abs/1911.09357"}]
+- year: 2019
+  title: "FILO: FIx-LOcus Recommendation for Problems Caused by Android Framework Upgrade"
+  authors: Marco Mobilio, Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: IEEE International Symposium on Software Reliability Engineering (ISSRE)
+  links: [{label: arXiv, url: "https://arxiv.org/abs/1911.09388"}]
+- year: 2019
+  title: Field Monitoring With Delayed Saving
+  authors: Oscar Cornejo, Davide Ginelli, Daniela Briola, Daniela Micucci, Leonardo Mariani
+  venue: IEEE Access, vol. 7
+  links: [{label: DOI, url: "https://doi.org/10.1109/ACCESS.2019.2925855"}]
+- year: 2019
+  title: "From Source Code to Test Cases: A Comprehensive Benchmark for Resource Leak Detection in Android Apps"
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: Software Practice and Experience, 49(3)
+  links: [{label: DOI, url: "https://doi.org/10.1002/spe.2672"}]
+- year: 2019
+  title: "GUI Testing in Production: Challenges and Opportunities"
+  authors: Giovanni Denaro, Luca Guglielmo, Leonardo Mariani, Oliviero Riganelli
+  venue: Companion of the 3rd International Conference on Art, Science, and Engineering of Programming (Programming '19)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3328433.3328452"}]
+- year: 2019
+  title: "VARYS: An Agnostic Model-Driven Monitoring-as-a-Service Framework for the Cloud"
+  authors: Alessandro Tundo, Marco Mobilio, Matteo Orrù, Oliviero Riganelli, Michell Guzmán, Leonardo Mariani
+  venue: 27th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3338906.3341185"}]
+- year: 2019
+  title: A Benchmark of Data Loss Bugs for Android Apps
+  authors: Oliviero Riganelli, Marco Mobilio, Daniela Micucci, Leonardo Mariani
+  venue: IEEE/ACM 16th International Conference on Mining Software Repositories (MSR)
+  links: [{label: DOI, url: "https://doi.org/10.1109/MSR.2019.00087"}, {label: arXiv, url: "https://arxiv.org/abs/1905.11040"}]
+- year: 2019
+  title: Failure-Driven Program Repair
+  authors: Davide Ginelli
+  venue: 27th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3338906.3341464"}]
+- year: 2019
+  title: A Platform for P2P Agent-Based Collaborative Applications
+  authors: Daniela Briola, Daniela Micucci, Leonardo Mariani
+  venue: Software Practice and Experience, 49(3)
+  links: [{label: DOI, url: "https://doi.org/10.1002/spe.2657"}]
+- year: 2019
+  title: "Automatic Software Repair: A Survey"
+  authors: Luca Gazzola, Daniela Micucci, Leonardo Mariani
+  venue: IEEE Transactions on Software Engineering, 45(1) (also presented in the ICSE Journal-First track)
+  links: [{label: DOI, url: "https://doi.org/10.1109/TSE.2017.2755013"}]
+- year: 2018
+  title: Increasing the Reusability of Enforcers with Lifecycle Events
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: 8th International Symposium on Leveraging Applications of Formal Methods, Verification and Validation (ISoLA), LNCS 11247
+  links: [{label: DOI, url: "https://doi.org/10.1007/978-3-030-03427-6_7"}, {label: arXiv, url: "https://arxiv.org/abs/1810.04893"}]
+- year: 2018
+  title: "Augusto: Exploiting Popular Functionalities for the Generation of Semantic GUI Tests with Oracles"
+  authors: Leonardo Mariani, Mauro Pezzè, Daniele Zuddas
+  venue: 40th International Conference on Software Engineering (ICSE)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3180155.3180162"}]
+- year: 2018
+  title: Random or Evolutionary Search for Object-Oriented Test Suite Generation?
+  authors: Sina Shamshiri, José Miguel Rojas, Luca Gazzola, Gordon Fraser, Phil McMinn, Leonardo Mariani, Andrea Arcuri
+  venue: Software Testing, Verification and Reliability, 28(4)
+  links: [{label: DOI, url: "https://doi.org/10.1002/stvr.1660"}]
+- year: 2018
+  title: Localizing Faults in Cloud Systems
+  authors: Leonardo Mariani, Cristina Monni, Mauro Pezzè, Oliviero Riganelli, Rui Xin
+  venue: IEEE 11th International Conference on Software Testing, Verification and Validation (ICST)
+  links: [{label: DOI, url: "https://doi.org/10.1109/ICST.2018.00034"}, {label: arXiv, url: "https://arxiv.org/abs/1803.00356"}]
+- year: 2018
+  title: "CloudHealth: A Model-Driven Approach to Watch the Health of Cloud Services"
+  authors: Anas Shatnawi, Matteo Orrù, Marco Mobilio, Oliviero Riganelli, Leonardo Mariani
+  venue: 1st International Workshop on Software Health (SoHeal '18)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3194124.3194130"}, {label: arXiv, url: "https://arxiv.org/abs/1803.05233"}]
+- year: 2017
+  title: An Exploratory Study of Field Failures
+  authors: Luca Gazzola, Leonardo Mariani, Fabrizio Pastore, Mauro Pezzè
+  venue: IEEE 28th International Symposium on Software Reliability Engineering (ISSRE)
+  links: [{label: DOI, url: "https://doi.org/10.1109/ISSRE.2017.10"}, {label: arXiv, url: "https://arxiv.org/abs/1708.09494"}]
+- year: 2017
+  title: Fragmented Monitoring
+  authors: Oscar Cornejo, Daniela Briola, Daniela Micucci, Leonardo Mariani
+  venue: PrePost 2017, Electronic Proceedings in Theoretical Computer Science, vol. 254, pp. 57–68
+  links: [{label: DOI, url: "https://doi.org/10.4204/EPTCS.254.5"}, {label: arXiv, url: "https://arxiv.org/abs/1708.07232"}]
+- year: 2017
+  title: "VART: A Tool for the Automatic Detection of Regression Faults"
+  authors: Fabrizio Pastore, Leonardo Mariani
+  venue: 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3106237.3122819"}, {label: arXiv, url: "https://arxiv.org/abs/1708.02052"}]
+- year: 2017
+  title: "BDCI: Behavioral Driven Conflict Identification"
+  authors: Fabrizio Pastore, Leonardo Mariani, Daniela Micucci
+  venue: 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE)
+  links: [{label: DOI, url: "https://doi.org/10.1145/3106237.3106296"}, {label: arXiv, url: "https://arxiv.org/abs/1708.01650"}]
+- year: 2017
+  title: Verifying Policy Enforcers
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani, Yliès Falcone
+  venue: International Conference on Runtime Verification (RV)
+  links: [{label: DOI, url: "https://doi.org/10.1007/978-3-319-67531-2_15"}, {label: arXiv, url: "https://arxiv.org/abs/1707.07473"}]
+- year: 2017
+  title: "Timed k-Tail: Automatic Inference of Timed Automata"
+  authors: Fabrizio Pastore, Daniela Micucci, Leonardo Mariani
+  venue: IEEE International Conference on Software Testing, Verification and Validation (ICST)
+  links: [{label: DOI, url: "https://doi.org/10.1109/ICST.2017.43"}, {label: arXiv, url: "https://arxiv.org/abs/1705.08399"}]
+- year: 2017
+  title: "Dynamic Analysis of Regression Problems in Industrial Systems: Challenges and Solutions"
+  authors: Fabrizio Pastore, Leonardo Mariani
+  venue: International Symposium on Leveraging Applications of Formal Methods (ISoLA)
+  links: [{label: DOI, url: "https://doi.org/10.1007/978-3-319-47169-3_30"}, {label: arXiv, url: "https://arxiv.org/abs/1705.08418"}]
+- year: 2017
+  title: Field Testing of Software Applications
+  authors: Luca Gazzola
+  venue: 39th International Conference on Software Engineering (ICSE), Doctoral Symposium
+  links: [{label: DOI, url: "https://doi.org/10.1109/ICSE-C.2017.30"}, {label: arXiv, url: "https://arxiv.org/abs/1705.07359"}]
+- year: 2017
+  title: Flexible In-The-Field Monitoring
+  authors: Oscar Cornejo
+  venue: 39th International Conference on Software Engineering (ICSE), Doctoral Symposium
+  links: [{label: DOI, url: "https://doi.org/10.1109/ICSE-C.2017.37"}, {label: arXiv, url: "https://arxiv.org/abs/1705.07358"}]
+- year: 2017
+  title: "GK-Tail+: An Efficient Approach to Learn Software Models"
+  authors: Leonardo Mariani, Mauro Pezzè, Mauro Santoro
+  venue: IEEE Transactions on Software Engineering, 43(8)
+  links: [{label: DOI, url: "https://doi.org/10.1109/TSE.2016.2623623"}]
+- year: 2017
+  title: In the Field Monitoring of Interactive Application
+  authors: Oscar Cornejo, Daniela Briola, Daniela Micucci, Leonardo Mariani
+  venue: IEEE/ACM 39th International Conference on Software Engineering, New Ideas and Emerging Results (ICSE-NIER)
+  links: [{label: DOI, url: "https://doi.org/10.1109/ICSE-NIER.2017.19"}, {label: arXiv, url: "https://arxiv.org/abs/1705.06511"}]
+- year: 2017
+  title: Policy Enforcement with Proactive Libraries
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: IEEE/ACM 12th International Symposium on Software Engineering for Adaptive and Self-Managing Systems (SEAMS)
+  links: [{label: DOI, url: "https://doi.org/10.1109/SEAMS.2017.9"}, {label: arXiv, url: "https://arxiv.org/abs/1703.08005"}]
+- year: 2016
+  title: Healing Data Loss Problems in Android Apps
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW)
+  links: [{label: DOI, url: "https://doi.org/10.1109/ISSREW.2016.50"}, {label: arXiv, url: "https://arxiv.org/abs/1701.05467"}]
