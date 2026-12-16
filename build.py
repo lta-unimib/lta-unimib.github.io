@@ -243,7 +243,7 @@ f.addEventListener('input', () => {
 
 
 def build_publications(data):
-    body = page_hero("Publications", 'Publications of LTA members from the last five years. Complete lists are available on <a href="https://boa.unimib.it/">BOA</a>, the institutional repository of the University of Milano-Bicocca.')
+    body = page_hero("Publications", 'Publications of LTA members from the last five years. Complete lists are available on <a href="#boa">BOA</a>, the institutional repository of the University of Milano-Bicocca.')
     body += '<section><div class="container"><div class="filter"><input type="search" id="pub-filter" placeholder="Filter by author, title, or venue" aria-label="Filter publications"></div>'
     years = sorted({p["year"] for p in data["publications"]}, reverse=True)
     for year in years:
@@ -256,7 +256,7 @@ def build_publications(data):
     profiles = " · ".join(
         f'<a href="https://boa.unimib.it/cris/rp/details.htm?lt=ugovIDAB&amp;lv={b["id"]}">{escape(b["name"])}</a>'
         for b in data["boa_profiles"])
-    body += f'<p class="section-intro">Publication lists on BOA: {profiles}</p></div></section>{FILTER_JS}'
+    body += f'<p class="section-intro" id="boa">Publication lists on BOA: {profiles}</p></div></section>{FILTER_JS}'
     return body
 
 
