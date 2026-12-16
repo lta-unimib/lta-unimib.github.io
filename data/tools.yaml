@@ -69,6 +69,14 @@ sections:
     - label: GitHub
       url: https://github.com/pietrobraione/gasp
 legacy:
+- name: ARC-B
+  description: Static/dynamic test case generation that augments existing test suites with tests for the code they leave uncovered. Developed in the PINCETTE project.
+- name: DeltaTest
+  description: Extension of ARC-B that uses program slicing to identify the code impacted by a change and generates tests that target software upgrades. Developed in the PINCETTE project.
+- name: G-RankTest
+  description: Generation and prioritization of regression test cases for controller applications, such as LabVIEW software. Developed in the PINCETTE project.
+- name: VART
+  description: Verification-aided regression testing, which combines dynamic analysis and model checking to reveal regression faults missed by regression test suites. Developed in the PINCETTE project.
 - name: AutoBlackTest
   description: System-level test generation for GUI applications based on reinforcement learning.
 - name: LINK
