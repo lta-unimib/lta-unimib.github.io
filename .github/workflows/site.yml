@@ -1,0 +1,70 @@
+name: Build, test and deploy the LTA website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 3 * *"   # monthly: rebuild and probe external links
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Build the site
+        run: python3 build.py --out _site
+
+      - name: Get the previous publication list (baseline)
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            BASE="origin/${{ github.base_ref }}"
+          else
+            BASE="HEAD~1"
+          fi
+          git show "$BASE:data/publications.yaml" > baseline.yaml 2>/dev/null || rm -f baseline.yaml
+
+      - name: Smoke tests
+        run: |
+          ARGS="--site _site"
+          [ -f baseline.yaml ] && ARGS="$ARGS --baseline baseline.yaml"
+          [ "${{ github.event_name }}" = "schedule" ] && ARGS="$ARGS --check-external"
+          python3 tests/smoke_test.py $ARGS
+
+      - name: Upload the site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

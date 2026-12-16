@@ -1,0 +1,504 @@
+# Publications (source: BOA, arXiv, publishers). Use full author names; venue may be empty.
+boa_profiles:
+- name: Mauro Pezzè
+  id: 105134
+- name: Leonardo Mariani
+  id: 105348
+- name: Giovanni Denaro
+  id: 105399
+- name: Oliviero Riganelli
+  id: 107656
+- name: Pietro Braione
+  id: 106530
+- name: Luca Guglielmo
+  id: 121445
+- name: Diego Clerissi
+  id: 262325
+- name: Elson Kurian
+  id: 270919
+- name: Benedetta Donato
+  id: 347597
+- name: Jacopo Maltagliati
+  id: 261587
+- name: Elena Masserini
+  id: 287691
+- name: Francesco Morano
+  id: 249625
+- name: Enea Raffaele Ilario Papaleo
+  id: 285208
+- name: Francesco Refolli
+  id: 302132
+publications:
+- year: 2026
+  title: Predicting Failures in Smart Human-Centric Ecosystems
+  authors: Niccolò Puccinelli, Davide Molinelli, Noura El Moussa, Matteo Ciniselli, Mauro Pezzè
+  venue: 48th IEEE/ACM International Conference on Software Engineering (ICSE)
+  links:
+  - label: ICSE program
+    url: https://conf.researchr.org/details/icse-2026/icse-2026-research-track/22/Predicting-Failures-in-Smart-Human-Centric-EcoSystems
+  - label: SE 2026 abstract
+    url: https://doi.org/10.18420/se2026-34
+- year: 2026
+  title: 'SE Journals in 2036: Looking Back at the Future We Need to Have'
+  authors: Tim Menzies, Paris Avgeriou, Robert Feldt, Mauro Pezzè, Abhik Roychoudhury, Miroslaw Staron, Sebastian Uchitel, Thomas Zimmermann
+  venue: '48th IEEE/ACM International Conference on Software Engineering: Future of Software Engineering (ICSE-FoSE), pp. 70–75'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3793657.3793874
+- year: 2026
+  title: A Journal for the Second Quarter of the Century
+  authors: Mauro Pezzè
+  venue: IEEE Transactions on Software Engineering, 52(1), pp. 1–2
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TSE.2025.3645834
+- year: 2026
+  title: Impact of Refactoring Architectural Smells on Quality, Security, and Performance Metrics
+  authors: Francesca Arcelli Fontana, Mattia Milanese, Francesco Refolli, Catia Trubiani
+  venue: 23rd IEEE International Conference on Software Architecture (ICSA), pp. 213–220
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSA66085.2026.00027
+- year: 2026
+  title: 'WizRD: A Personalized Wayfinding Platform for Enhanced Urban Navigation'
+  authors: Jacopo Maltagliati, Alberto Leporati, Daniela Micucci
+  venue: Computational Science and Its Applications – ICCSA 2025 Workshops, pp. 181–196
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-031-97657-5_11
+- year: 2026
+  title: 'SUMMITS: A Correlation-Aware Architectural Framework for Urban Micro-Ecosystems'
+  authors: Jacopo Maltagliati, Daniela Micucci
+  venue: Italian Conference on ICT for Smart Cities and Communities (I-CiTies)
+  links: []
+- year: 2026
+  title: 'Continuous On-Commit Certification Testing of Railway Control Software: An Experience Report'
+  authors: Jacopo Maltagliati, Salvatore De Simone, Giovanni Denaro
+  venue: 41st IEEE/ACM International Conference on Automated Software Engineering (ASE), Industry Showcase, pp. 4456–4462
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3832783.3834532
+- year: 2026
+  title: 'Generation of Web Apps with Agentic IDEs: An Empirical Assessment'
+  authors: Manuel Marceca, Maria Teresa Rossi, Leonardo Mariani
+  venue: 41st IEEE/ACM International Conference on Automated Software Engineering (ASE), pp. 2665–2676
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3832783.3837506
+- year: 2026
+  title: 'E-Test: E’er-Improving Test Suites'
+  authors: Ketai Qiu, Luca Di Grazia, Leonardo Mariani, Mauro Pezzè
+  venue: 48th IEEE/ACM International Conference on Software Engineering (ICSE)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3744916.3773126
+  - label: arXiv
+    url: https://arxiv.org/abs/2510.19860
+- year: 2026
+  title: '“Where is My Troubleshooting Procedure?”: Studying the Potential of RAG in Assisting Failure Resolution of Large Cyber-Physical System'
+  authors: Maria Teresa Rossi, Leonardo Mariani, Oliviero Riganelli, Giuseppe Filomeno, Danilo Giannone, Paolo Gavazzo
+  venue: '48th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), pp. 486–496'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3786583.3786890
+  - label: arXiv
+    url: https://arxiv.org/abs/2601.08706
+- year: 2026
+  title: Multi-Level Testing of Conversational AI Systems
+  authors: Elena Masserini
+  venue: 48th IEEE/ACM International Conference on Software Engineering, Doctoral Symposium (ICSE-Companion)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3774748.3787627
+  - label: arXiv
+    url: https://arxiv.org/abs/2602.03311
+- year: 2026
+  title: An Evaluation of Role-Based Multiagent Code Generation on Repository-Scale Problems
+  authors: Benedetta Donato, Noah Hagar-Dent, Aaron Worsnop, Leonardo Mariani, Valerio Terragni
+  venue: IEEE Software, 43(5), pp. 56–64
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/MS.2026.3701516
+  - label: arXiv
+    url: https://arxiv.org/abs/2607.04212
+- year: 2026
+  title: 'What You Model Is What You Get: A Model-Driven Dashboard Generation Approach'
+  authors: Maria Teresa Rossi, Alessandro Tundo, Leonardo Mariani
+  venue: Information and Software Technology, 197, article 108166
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.infsof.2026.108166
+- year: 2026
+  title: Structural-Semantic Clustering for Architectural Models
+  authors: Thi Dinh Tran, Maria Teresa Rossi, Davide Soldati, Mauro Sonzogni, Amleto Di Salle, Ludovico Iovino, Leonardo Mariani
+  venue: Journal of Object Technology, 25(3), pp. 309–322 (presented at ECMFA 2026)
+  links:
+  - label: DOI
+    url: https://doi.org/10.5381/jot.2026.25.3.a24
+- year: 2026
+  title: Coverage-Guided Road Selection and Prioritization for Efficient Testing in Autonomous Driving Systems
+  authors: Qurban Ali, Andrea Stocco, Leonardo Mariani, Oliviero Riganelli
+  venue: IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), pp. 310–321
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/SANER67736.2026.00041
+- year: 2026
+  title: 'Assessing Task-based Chatbots: Snapshot and Curated Datasets for Dialogflow'
+  authors: Elena Masserini, Diego Clerissi, Daniela Micucci, Leonardo Mariani
+  venue: 23rd International Conference on Mining Software Repositories (MSR), pp. 682–686
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3793302.3793325
+  - label: arXiv
+    url: https://arxiv.org/abs/2601.19787
+- year: 2026
+  title: 'PR4Code: A Pull Requests Dataset for AI Code Generation'
+  authors: Benedetta Donato, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  venue: IEEE Access, 14, pp. 108479–108491
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ACCESS.2026.3713096
+- year: 2026
+  title: 'Automatic AI-Based Extraction of Processes from Administrative Texts: The Case of Waste Management'
+  authors: Alessia Membrini, Maria Teresa Rossi, Leonardo Mariani, Daniela Micucci
+  venue: Business Process Management Forum (BPM Forum), pp. 398–414
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-032-37877-4_23
+- year: 2026
+  title: 'Hylog: A Hybrid Approach to Logging Text Production in Non-Alphabetic Scripts'
+  authors: Roberto Crotti, Giovanni Denaro, Zhiqiang Du, Ricardo Muñoz Martín
+  venue: IEEE Access, 14, pp. 117046–117067
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ACCESS.2026.3718565
+  - label: arXiv
+    url: https://arxiv.org/abs/2601.17753
+- year: 2026
+  title: 'COmmunity-Based Organized Littering: Effectiveness and Obstacles for Adoption'
+  authors: Arianna Fedeli, Amleto Di Salle, Daniela Micucci, Luciana Rebelo Dos Santos, Maria Teresa Rossi, Leonardo Mariani, Ludovico Iovino
+  venue: Italian Conference on ICT for Smart Cities and Communities (I-CiTies)
+  links:
+  - label: BOA
+    url: https://boa.unimib.it/handle/10281/628058
+- year: 2025
+  title: Do LLMs Generate Useful Test Oracles? An Empirical Study with an Unbiased Dataset
+  authors: Davide Molinelli, Luca Di Grazia, Alberto Martin-Lopez, Michael D. Ernst, Mauro Pezzè
+  venue: 40th IEEE/ACM International Conference on Automated Software Engineering (ASE), pp. 278–290
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ASE63991.2025.00031
+- year: 2025
+  title: On the Possibility of Breaking Copyleft Licenses When Reusing Code Generated by ChatGPT
+  authors: Gaia Colombo, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  venue: 33rd IEEE/ACM International Conference on Program Comprehension (ICPC), pp. 500–511
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICPC66645.2025.00060
+  - label: arXiv
+    url: https://arxiv.org/abs/2502.05023
+- year: 2025
+  title: 'Studying How Configurations Impact Code Generation in LLMs: The Case of ChatGPT'
+  authors: Benedetta Donato, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  venue: 33rd IEEE/ACM International Conference on Program Comprehension (ICPC), pp. 442–453
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICPC66645.2025.00055
+- year: 2025
+  title: Rethinking Software Development Considering Collaboration with AI Assistants
+  authors: Benedetta Donato
+  venue: 47th IEEE/ACM International Conference on Software Engineering, Doctoral Symposium (ICSE-Companion), pp. 154–156
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSE-Companion66252.2025.00045
+- year: 2025
+  title: Software Engineering by and for Humans in an AI Era
+  authors: Silvia Abrahão, John Grundy, Mauro Pezzè, Margaret-Anne Storey, Damian A. Tamburri
+  venue: ACM Transactions on Software Engineering and Methodology, 34(5), article 129
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3715111
+- year: 2025
+  title: 'Artificial Intelligence for Software Engineering: The Journey So Far and the Road Ahead'
+  authors: Iftekhar Ahmed, Aldeida Aleti, Haipeng Cai, Alexander Chatzigeorgiou, Pinjia He, Xing Hu, Mauro Pezzè, Denys Poshyvanyk, Xin Xia
+  venue: ACM Transactions on Software Engineering and Methodology, 34(5), article 119
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3719006
+- year: 2025
+  title: A 2030 Roadmap for Software Engineering
+  authors: Mauro Pezzè, Silvia Abrahão, Birgit Penzenstadler, Denys Poshyvanyk, Abhik Roychoudhury, Tao Yue
+  venue: ACM Transactions on Software Engineering and Methodology, 34(5)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3731559
+- year: 2025
+  title: 'Get on the Train or be Left on the Station: Using LLMs for Software Engineering Research'
+  authors: Bianca Trinkenreich, Fabio Calefato, Geir Hanssen, Kelly Blincoe, Marcos Kalinowski, Mauro Pezzè, Paolo Tell, Margaret-Anne Storey
+  venue: 33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion), pp. 1503–1507
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3696630.3731666
+- year: 2025
+  title: Lessons Learned from Implementing a Language-Agnostic Dependency Graph Parser
+  authors: Francesco Refolli, Darius Sas, Francesca Arcelli Fontana
+  venue: 20th International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE), pp. 484–491
+  links:
+  - label: DOI
+    url: https://doi.org/10.5220/0013277600003928
+- year: 2025
+  title: 'WizRD: An Interactive Data Analysis Platform for Urban Environments'
+  authors: Jacopo Maltagliati, Alberto Leporati, Daniela Micucci
+  venue: Italian Conference on ICT for Smart Cities and Communities (I-CiTies)
+  links: []
+- year: 2025
+  title: 'Towards the Assessment of Task-based Chatbots: From the TOFU-R Snapshot to the BRASATO Curated Dataset'
+  authors: Elena Masserini, Diego Clerissi, Daniela Micucci, João R. Campos, Leonardo Mariani
+  venue: 36th IEEE International Symposium on Software Reliability Engineering (ISSRE), pp. 73–82
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ISSRE66568.2025.00060
+  - label: arXiv
+    url: https://arxiv.org/abs/2508.15496
+- year: 2025
+  title: Signal Feature Coverage and Testing for CPS Dataflow Models
+  authors: Ezio Bartocci, Leonardo Mariani, Dejan Nickovic, Drishti Yadav
+  venue: ACM Transactions on Software Engineering and Methodology, 34(7), article 199
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3714467
+- year: 2025
+  title: 'MultiMind: A Plug-in for the Implementation of Development Tasks Aided by AI Assistants'
+  authors: Benedetta Donato, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli, Marco Somaschini
+  venue: 33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion), pp. 1310–1317
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3696630.3730564
+- year: 2025
+  title: Automated Test Generation from Program Documentation Encoded in Code Comments
+  authors: Giovanni Denaro, Luca Guglielmo
+  venue: IEEE/ACM International Conference on Automation of Software Test (AST), pp. 46–57
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/AST66626.2025.00012
+- year: 2025
+  title: Automated Test Generation for Integration Testing
+  authors: Elson Kurian, Giovanni Denaro, Pietro Braione, Luca Guglielmo
+  venue: IEEE/ACM International Conference on Automation of Software Test (AST), pp. 41–45
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/AST66626.2025.00011
+- year: 2025
+  title: Test Case Generation for Dialogflow Task-Based Chatbots
+  authors: Rocco Gianni Rapisarda, Davide Ginelli, Diego Clerissi, Leonardo Mariani
+  venue: IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW), pp. 93–102
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSTW64639.2025.10962471
+  - label: arXiv
+    url: https://arxiv.org/abs/2503.05561
+- year: 2025
+  title: 'OpenCat: Improving Interoperability of ADS Testing'
+  authors: Qurban Ali, Andrea Stocco, Leonardo Mariani, Oliviero Riganelli
+  venue: IEEE/ACM International Workshop on Deep Learning for Testing and Testing for Deep Learning (DeepTest), pp. 53–60
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/DeepTest66595.2025.00013
+  - label: arXiv
+    url: https://arxiv.org/abs/2502.07719
+- year: 2025
+  title: 'From PREVENTion to REACTion: Enhancing Failure Resolution in Naval Systems'
+  authors: Maria Teresa Rossi, Leonardo Mariani, Oliviero Riganelli
+  venue: IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW), pp. 83–88
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ISSREW67781.2025.00050
+  - label: arXiv
+    url: https://arxiv.org/abs/2508.15584
+- year: 2025
+  title: Towards Multi-Platform Mutation Testing of Task-Based Chatbots
+  authors: Diego Clerissi, Elena Masserini, Daniela Micucci, Leonardo Mariani
+  venue: IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW), pp. 205–208
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ISSREW67781.2025.00073
+  - label: arXiv
+    url: https://arxiv.org/abs/2509.01389
+- year: 2025
+  title: 'Bug Whispering: Towards Audio Bug Reporting'
+  authors: Elena Masserini, Daniela Micucci, Leonardo Mariani
+  venue: IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW), pp. 107–108
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ISSREW67781.2025.00055
+- year: 2025
+  title: Decentralization or Favoritism? An Analysis of Ethereum Transactions and Maximal Extractable Value Strategies
+  authors: Davide Mancino, Alberto Leporati, Marco Viviani, Giovanni Denaro
+  venue: IEEE International Conference on Blockchain and Cryptocurrency (ICBC), pp. 330–338
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICBC64466.2025.11114553
+- year: 2025
+  title: A Role and Reward Analysis in Off-chain Mechanisms for Executing MEV Strategies in Ethereum Proof-of-Stake
+  authors: Davide Mancino, Alberto Leporati, Marco Viviani, Giovanni Denaro
+  venue: Distributed Ledger Technologies, 4(3), pp. 1–23
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3672405
+- year: 2025
+  title: How Low-Code Platforms Support Process Digital Twins
+  authors: Arianna Fedeli, Amleto Di Salle, Daniela Micucci, Luciana Brasil Rebelo dos Santos, Maria Teresa Rossi, Leonardo Mariani, Ludovico Iovino
+  venue: Italian Conference on ICT for Smart Cities and Communities (I-CiTies)
+  links:
+  - label: BOA
+    url: https://boa.unimib.it/handle/10281/562183
+- year: 2024
+  title: Predicting Failures of Autoscaling Distributed Applications
+  authors: Giovanni Denaro, Noura El Moussa, Rahim Heydarov, Francesco Lomio, Mauro Pezzè, Ketai Qiu
+  venue: Proceedings of the ACM on Software Engineering, 1 (FSE), pp. 1960–1981
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3660794
+- year: 2024
+  title: 'Guess the State: Exploiting Determinism to Improve GUI Exploration Efficiency'
+  authors: Diego Clerissi, Giovanni Denaro, Marco Mobilio, Leonardo Mariani
+  venue: IEEE Transactions on Software Engineering, 50(4), pp. 836–853
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TSE.2024.3366586
+- year: 2024
+  title: 'DBInputs: Exploiting Persistent Data to Improve Automated GUI Testing'
+  authors: Diego Clerissi, Giovanni Denaro, Marco Mobilio, Leonardo Mariani
+  venue: IEEE Transactions on Software Engineering, 50(9), pp. 2412–2436
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/TSE.2024.3439002
+- year: 2024
+  title: Semantic Matching in GUI Test Reuse
+  authors: Farideh Khalili, Leonardo Mariani, Ali Mohebbi, Mauro Pezzè, Valerio Terragni
+  venue: Empirical Software Engineering, 29(3), article 70
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/s10664-023-10406-8
+- year: 2024
+  title: Measuring Software Testability via Automatically Generated Test Cases
+  authors: Luca Guglielmo, Leonardo Mariani, Giovanni Denaro
+  venue: IEEE Access, 12, pp. 63904–63916
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ACCESS.2024.3396625
+- year: 2024
+  title: 'FILO: Automated FIx-LOcus Identification for Android Framework Compatibility Issues'
+  authors: Marco Mobilio, Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: Information, 15(8), article 423
+  links:
+  - label: DOI
+    url: https://doi.org/10.3390/info15080423
+- year: 2024
+  title: 'Anonymizing Test Data in Android: Does It Hurt?'
+  authors: Elena Masserini, Davide Ginelli, Daniela Micucci, Daniela Briola, Leonardo Mariani
+  venue: 5th ACM/IEEE International Conference on Automation of Software Test (AST), pp. 88–98
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3644032.3644463
+- year: 2024
+  title: 'Testing in the Evolving World of DL Systems: Insights from Python GitHub Projects'
+  authors: Qurban Ali, Oliviero Riganelli, Leonardo Mariani
+  venue: IEEE International Conference on Software Quality, Reliability and Security (QRS), pp. 25–35
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/QRS62785.2024.00013
+- year: 2024
+  title: 'ReProbe: An Architecture for Reconfigurable and Adaptive Probes'
+  authors: Federico Alessi, Alessandro Tundo, Marco Mobilio, Oliviero Riganelli, Leonardo Mariani
+  venue: 21st IEEE International Conference on Software Architecture Companion (ICSA-C), pp. 175–178
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSA-C63560.2024.00037
+  - label: arXiv
+    url: https://arxiv.org/abs/2403.12703
+- year: 2024
+  title: 'MutaBot: A Mutation Testing Approach for Chatbots'
+  authors: Michael Ferdinando Urrico, Diego Clerissi, Leonardo Mariani
+  venue: '46th IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion), pp. 79–83'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3639478.3640032
+  - label: arXiv
+    url: https://arxiv.org/abs/2401.10372
+- year: 2024
+  title: Assessing AI-Based Code Assistants in Method Generation Tasks
+  authors: Vincenzo Corso, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  venue: '46th IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion), pp. 380–381'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3639478.3643122
+  - label: arXiv
+    url: https://arxiv.org/abs/2402.09022
+- year: 2024
+  title: A Gaming Quest to Improve Web Locators Robustness
+  authors: Diego Clerissi, Maurizio Leotta, Filippo Ricca
+  venue: 3rd ACM International Workshop on Gamification in Software Development, Verification, and Validation (Gamify), pp. 10–17
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3678869.3685684
+- year: 2024
+  title: 'Generative AI in Software Engineering Must Be Human-Centered: The Copenhagen Manifesto'
+  authors: Daniel Russo, Sebastian Baltes, Niels van Berkel, Paris Avgeriou, Fabio Calefato, et al. (35 authors, including Mauro Pezzè)
+  venue: Journal of Systems and Software, 216, article 112115
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.jss.2024.112115
+- year: 2024
+  title: 'Editorial: Toward the Future with Eight Issues Per Year'
+  authors: Mauro Pezzè
+  venue: ACM Transactions on Software Engineering and Methodology, 33(1)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3637444
+- year: 2024
+  title: 'Editorial: ICSE and the Incredible Contradictions of Software Engineering'
+  authors: Mauro Pezzè
+  venue: ACM Transactions on Software Engineering and Methodology, 33(4), article 83
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3656301
+- year: 2024
+  title: 'Editorial: The End of the Journey'
+  authors: Mauro Pezzè
+  venue: ACM Transactions on Software Engineering and Methodology, 33(8), article 222
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3705711
+- year: 2024
+  title: 'Monitoring Probe Deployment Patterns for Cloud-Native Applications: Definition and Empirical Assessment'
+  authors: Alessandro Tundo, Marco Mobilio, Oliviero Riganelli, Leonardo Mariani
+  venue: IEEE Transactions on Services Computing
+  links:
+  - label: IEEE Xplore
+    url: https://ieeexplore.ieee.org/abstract/document/10380718
+- year: 2024
+  title: Automatic Testing of Runtime Enforcers with Test4Enforcers
+  authors: Oliviero Riganelli, Daniela Micucci, Leonardo Mariani
+  venue: Journal of Systems and Software, 210
+  links:
+  - label: ScienceDirect
+    url: https://www.sciencedirect.com/science/article/pii/S0164121223003448
+- year: 2024
+  title: 'Analyzing Prompt Influence on Automated Method Generation: An Empirical Study with Copilot'
+  authors: Ioana Daniela Fagadau, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  venue: 32nd IEEE/ACM International Conference on Program Comprehension (ICPC)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3643916.3644402
+  - label: arXiv
+    url: https://arxiv.org/abs/2402.08430
+- year: 2024
+  title: 'Generating Java Methods: An Empirical Assessment of Four AI-Based Code Assistants'
+  authors: Vincenzo Corso, Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  venue: 32nd IEEE/ACM International Conference on Program Comprehension (ICPC)
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3643916.3644409
+  - label: arXiv
+    url: https://arxiv.org/abs/2402.08431

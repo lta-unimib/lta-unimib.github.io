@@ -1,0 +1,217 @@
+"""Smoke tests for the generated LTA website.
+
+They check that the generation "more or less worked" before the site is
+published: all pages exist, the faculty are listed, every publication in the
+data shows up, internal links resolve, and nothing was silently lost.
+
+Usage:
+    python3 tests/smoke_test.py                       # checks _site/
+    python3 tests/smoke_test.py --site _site --baseline old_publications.yaml
+    python3 tests/smoke_test.py --check-external      # also probes external links
+
+Exit code 0 means all checks passed; 1 means at least one check failed.
+"""
+import argparse
+import datetime
+import re
+import sys
+import urllib.error
+import urllib.request
+from html import unescape
+from html.parser import HTMLParser
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+PAGES = ["index.html", "people.html", "projects.html", "tools.html", "publications.html"]
+FACULTY = ["Mauro Pezzè", "Leonardo Mariani", "Giovanni Denaro", "Oliviero Riganelli", "Pietro Braione"]
+LEFTOVERS = ["[:it]", "[:en]", 'href="#"', "TODO", "lorem ipsum"]
+MAX_PUBLICATION_DROP = 0.10
+
+failures = []
+warnings = []
+
+
+def check(condition, message):
+    if not condition:
+        failures.append(message)
+    return condition
+
+
+def load(name):
+    with open(ROOT / "data" / name, encoding="utf-8") as fh:
+        return yaml.safe_load(fh)
+
+
+class LinkParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links, self.title, self.h1, self.nav_links = [], "", 0, 0
+        self._in_title = self._in_nav = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        for key in ("href", "src"):
+            if attrs.get(key):
+                self.links.append(attrs[key])
+        if tag == "title":
+            self._in_title = True
+        if tag == "h1":
+            self.h1 += 1
+        if tag == "nav":
+            self._in_nav = True
+        if tag == "a" and self._in_nav:
+            self.nav_links += 1
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self._in_title = False
+        if tag == "nav":
+            self._in_nav = False
+
+    def handle_data(self, data):
+        if self._in_title:
+            self.title += data
+
+
+def text_of(html):
+    return unescape(re.sub(r"<[^>]+>", " ", html))
+
+
+def check_pages(site):
+    parsed = {}
+    for name in PAGES:
+        path = site / name
+        if not check(path.exists(), f"missing page: {name}"):
+            continue
+        html = path.read_text(encoding="utf-8")
+        p = LinkParser()
+        p.feed(html)
+        parsed[name] = (html, p)
+        check(p.title.strip() != "", f"{name}: empty <title>")
+        check(p.h1 == 1, f"{name}: expected one <h1>, found {p.h1}")
+        check(p.nav_links == len(PAGES), f"{name}: menu has {p.nav_links} links, expected {len(PAGES)}")
+        check(len(html) > 2000, f"{name}: suspiciously small ({len(html)} bytes)")
+        for bad in LEFTOVERS:
+            check(bad not in html, f"{name}: contains leftover text {bad!r}")
+    return parsed
+
+
+def check_internal_links(site, parsed):
+    for name, (_, p) in parsed.items():
+        for link in p.links:
+            if re.match(r"^(https?:|mailto:|#)", link):
+                continue
+            target = (site / link.split("#")[0]).resolve()
+            check(target.exists(), f"{name}: broken internal link {link}")
+
+
+def check_people(parsed):
+    if "people.html" not in parsed:
+        return
+    text = text_of(parsed["people.html"][0])
+    for name in FACULTY:
+        check(name in text, f"people.html: faculty member missing: {name}")
+    people = load("people.yaml")
+    for group in people["groups"]:
+        check(len(group["members"]) > 0, f"people.yaml: group {group['name']} is empty")
+        for m in group["members"]:
+            check(m["name"] in text, f"people.html: member missing: {m['name']}")
+            check(m["url"].startswith("https://"), f"people.yaml: {m['name']} has a non-https url {m['url']}")
+
+
+def check_publications(parsed, baseline):
+    data = load("publications.yaml")
+    pubs = data["publications"]
+    this_year = datetime.date.today().year
+    check(len(pubs) > 0, "publications.yaml: no publications")
+    seen = set()
+    for p in pubs:
+        label = p.get("title", "<no title>")[:60]
+        check(bool(p.get("title")), f"publication without title: {p}")
+        check(bool(p.get("authors")), f"publication without authors: {label}")
+        check(isinstance(p.get("year"), int) and 2000 <= p["year"] <= this_year + 1, f"bad year for: {label}")
+        if " et al" in p.get("authors", "") and "including" not in p["authors"]:
+            warnings.append(f"truncated author list: {label}")
+        if not p.get("links"):
+            warnings.append(f"publication without links: {label}")
+        key = (p.get("year"), p.get("title", "").lower())
+        check(key not in seen, f"duplicate publication: {label}")
+        seen.add(key)
+    if "publications.html" in parsed:
+        html = parsed["publications.html"][0]
+        text = text_of(html)
+        for p in pubs:
+            check(p["title"] in text, f"publications.html: publication not rendered: {p['title'][:60]}")
+        rendered = html.count('<li><span class="title">')
+        check(rendered == len(pubs), f"publications.html: {rendered} entries rendered, {len(pubs)} in data")
+    for author in FACULTY[1:4]:
+        check(any(author in p["authors"] for p in pubs), f"no publications at all by faculty member {author}")
+    if baseline:
+        with open(baseline, encoding="utf-8") as fh:
+            old = yaml.safe_load(fh)["publications"]
+        drop = (len(old) - len(pubs)) / len(old) if old else 0
+        check(drop <= MAX_PUBLICATION_DROP,
+              f"publications dropped from {len(old)} to {len(pubs)} (more than {MAX_PUBLICATION_DROP:.0%})")
+    return len(pubs)
+
+
+def check_projects_and_tools(parsed):
+    projects = load("projects.yaml")
+    check(any(p["ongoing"] for p in projects), "projects.yaml: no ongoing project")
+    if "projects.html" in parsed:
+        text = text_of(parsed["projects.html"][0])
+        for p in projects:
+            check(p["title"] in text, f"projects.html: project not rendered: {p['title'][:60]}")
+    tools = load("tools.yaml")
+    if "tools.html" in parsed:
+        text = text_of(parsed["tools.html"][0])
+        for section in tools["sections"]:
+            for t in section["items"]:
+                check(t["name"] in text, f"tools.html: tool not rendered: {t['name']}")
+
+
+def check_external(parsed):
+    urls = sorted({l for _, p in parsed.values() for l in p.links if l.startswith("http")})
+    for url in urls:
+        if "fonts.g" in url:
+            continue
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "lta-site-smoke-test"})
+        try:
+            urllib.request.urlopen(req, timeout=15)
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 405, 429):
+                continue  # many publishers refuse HEAD or bots; not a real failure
+            warnings.append(f"external link returned {e.code}: {url}")
+        except Exception as e:  # noqa: BLE001
+            warnings.append(f"external link unreachable ({type(e).__name__}): {url}")
+    return len(urls)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--site", default="_site", help="generated site directory (default: _site)")
+    parser.add_argument("--baseline", help="previous data/publications.yaml, to detect lost publications")
+    parser.add_argument("--check-external", action="store_true", help="also probe external links (warnings only)")
+    args = parser.parse_args()
+    site = ROOT / args.site
+
+    parsed = check_pages(site)
+    check_internal_links(site, parsed)
+    check_people(parsed)
+    n_pubs = check_publications(parsed, args.baseline)
+    check_projects_and_tools(parsed)
+    n_ext = check_external(parsed) if args.check_external else 0
+
+    print(f"Checked {len(parsed)} pages, {n_pubs} publications" + (f", {n_ext} external links" if n_ext else ""))
+    for w in warnings:
+        print(f"WARNING: {w}")
+    for f in failures:
+        print(f"FAIL: {f}")
+    print("Smoke tests " + ("FAILED" if failures else "passed"))
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()

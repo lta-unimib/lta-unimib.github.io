@@ -1,0 +1,85 @@
+# Tools and datasets.
+sections:
+- title: Recent tools and datasets
+  items:
+  - name: PR4Code
+    kind: Dataset
+    description: A dataset of 4,508 Java and 8,831 Python curated pull requests collected from GitHub, each enriched with metadata, commit histories, and detailed code changes, to evaluate AI code generation on realistic development tasks.
+    links:
+    - label: Paper (IEEE Access)
+      url: https://doi.org/10.1109/ACCESS.2026.3713096
+  - name: STORY2DIFF
+    kind: Dataset
+    description: A dataset of 7,785 English user stories linked to the merged pull requests that implemented them, mined from 982 public Java and Python repositories, with issue, user story, pull request and commit metadata, and file-level diffs.
+    links:
+    - label: Paper (arXiv)
+      url: https://arxiv.org/abs/2610.39872
+  - name: TOFU-R and BRASATO
+    kind: Dataset
+    description: TOFU-R is a snapshot of 5,271 Rasa task-based chatbots available on GitHub; BRASATO is a curated selection of 193 of them, chosen for dialogue complexity, functional complexity, and utility.
+    links:
+    - label: Paper (arXiv)
+      url: https://arxiv.org/abs/2508.15496
+  - name: TOFU-D and COD
+    kind: Dataset
+    description: TOFU-D is a snapshot of 1,788 Dialogflow task-based chatbots from GitHub; COD is a curated subset of 185 validated chatbots.
+    links:
+    - label: Paper (arXiv)
+      url: https://arxiv.org/abs/2601.19787
+  - name: OpenCat
+    kind: Tool
+    description: An open-source converter that transforms OpenDRIVE road scenarios into the Catmull-Rom spline format supported by many test generators for Autonomous Driving Systems.
+    links:
+    - label: Paper (arXiv)
+      url: https://arxiv.org/abs/2502.07719
+  - name: PREVENT and REACT
+    kind: Tool
+    description: PREVENT predicts and localizes failures in distributed applications from anomalies in runtime metrics; REACT extends it with Retrieval-Augmented Generation to link anomalies to troubleshooting procedures.
+    links:
+    - label: PREVENT paper
+      url: https://arxiv.org/abs/2208.11939
+    - label: Replication package
+      url: https://zenodo.org/record/6034286
+    - label: REACT paper
+      url: https://arxiv.org/abs/2508.15584
+- title: Test generation and symbolic execution
+  items:
+  - name: JBSE
+    kind: Tool
+    description: 'The Java Bytecode Symbolic Executor: a special-purpose Java Virtual Machine that symbolically executes programs following the JVM specification. It is the engine behind SUSHI, TARDIS, and GASP.'
+    links:
+    - label: Project page
+      url: https://pietrobraione.github.io/jbse/
+  - name: SUSHI
+    kind: Tool
+    description: 'Symbolic Unit testing via Search of Heap Inputs: an automatic test generator for Java that computes path constraints with JBSE and solves them with EvoSuite, effective for programs with complex structured inputs.'
+    links:
+    - label: GitHub
+      url: https://github.com/pietrobraione/sushi
+  - name: TARDIS
+    kind: Tool
+    description: 'meTAheuRistically-driven DynamIc Symbolic execution: an automatic test generator for Java that alternates concolic execution with JBSE and search-based generation with EvoSuite.'
+    links:
+    - label: GitHub
+      url: https://github.com/pietrobraione/tardis
+  - name: GASP
+    kind: Tool
+    description: 'Genetic And Symbolic Performance analyzer: a Worst-Case Execution Time analyzer for Java that combines symbolic execution and memetic search to generate a test case that maximizes execution time.'
+    links:
+    - label: GitHub
+      url: https://github.com/pietrobraione/gasp
+legacy:
+- name: AutoBlackTest
+  description: System-level test generation for GUI applications based on reinforcement learning.
+- name: LINK
+  description: Test generation for GUI applications using Linked Data to produce semantically valid inputs.
+- name: KLFA
+  description: Log file analysis that highlights anomalous event sequences in failing executions.
+- name: BCT
+  description: Detection of anomalous events that likely caused a failure, with cause-effect views.
+- name: AVA
+  description: User-understandable interpretations of software failures from detected anomalies.
+- name: RADAR
+  description: Debugging of regression failures combining monitoring, model inference, and anomaly detection.
+- name: MASH
+  description: An Eclipse plug-in to compose plug-in functionality by drawing workflows.

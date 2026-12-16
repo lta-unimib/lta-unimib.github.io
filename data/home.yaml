@@ -1,0 +1,23 @@
+# Home page: research areas and recent highlights.
+research_areas:
+- title: AI for software engineering
+  text: LLM-based code generation, multi-agent systems that implement requirements and refactor code, and the trustworthiness of AI-generated code.
+- title: Automated software testing
+  text: Unit and integration test generation with symbolic execution, search-based techniques, and LLMs; testability; test suite reduction and prioritization.
+- title: Testing AI-enabled systems
+  text: Testing, mutation testing, and fuzzing of conversational agents and chatbots, and simulation-based testing of autonomous driving systems.
+- title: Failure prediction and resolution
+  text: Anomaly detection and failure prediction for complex and cyber-physical systems, and RAG-based assistance for troubleshooting.
+highlights:
+- kind: Dataset
+  title: PR4Code and STORY2DIFF
+  text: Real-world pull requests and user stories linked to code changes, for evaluating AI code generation.
+  link: tools.html
+- kind: Dataset
+  title: TOFU-R, BRASATO, TOFU-D and COD
+  text: Snapshots and curated datasets of task-based chatbots for research on conversational AI quality.
+  link: tools.html
+- kind: Industry
+  title: ATOS with Fincantieri
+  text: AI-assisted troubleshooting of onboard ship systems, from failure prediction to resolution.
+  link: projects.html

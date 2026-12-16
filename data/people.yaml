@@ -1,0 +1,59 @@
+# People page. Each member links to a personal page (Unimib page if none).
+groups:
+- name: Faculty
+  members:
+  - name: Mauro Pezzè
+    url: https://www.inf.usi.ch/faculty/pezze/
+  - name: Leonardo Mariani
+    url: https://www.unimib.it/leonardo-mariani
+  - name: Giovanni Denaro
+    url: https://www.unimib.it/giovanni-denaro
+  - name: Oliviero Riganelli
+    url: https://oliviero.gitlab.io/
+  - name: Pietro Braione
+    url: https://www.unimib.it/pietro-braione
+- name: Researchers
+  members:
+  - name: Luca Guglielmo
+    url: https://www.unimib.it/luca-guglielmo
+- name: Postdocs
+  members:
+  - name: Diego Clerissi
+    url: https://www.unimib.it/diego-clerissi
+  - name: Elson Kurian
+    url: https://www.unimib.it/elson-kurian
+- name: PhD students
+  members:
+  - name: Benedetta Donato
+    url: https://www.unimib.it/benedetta-donato
+  - name: Jacopo Maltagliati
+    url: https://www.unimib.it/jacopo-maltagliati
+  - name: Elena Masserini
+    url: https://www.unimib.it/elena-masserini
+  - name: Francesco Morano
+    url: https://www.unimib.it/francesco-morano
+  - name: Enea Raffaele Ilario Papaleo
+    url: https://www.unimib.it/enea-raffaele-ilario-papaleo
+  - name: Francesco Refolli
+    url: https://www.unimib.it/francesco-refolli
+  - name: Bilal Hussain Shah
+    url: https://en.unimib.it/bilal-hussain-shah
+  - name: Luca Perfetti
+    url: https://en.unimib.it/luca-perfetti
+past:
+- Qurban Ali
+- Hervé Chang (2008–2009)
+- Oscar Eduardo Cornejo Olivares
+- Luca Gazzola
+- Davide Ginelli
+- Michell Guzman Cancimance
+- Davide Lorenzoli
+- Matteo Orrù
+- Fabrizio Pastore
+- Fabien Romeo (2008)
+- Maria Teresa Rossi
+- Saikat Saha
+- Mauro Santoro
+- Anas Shatnawi (2017–2018)
+- Davide Tosi
+- Alessandro Tundo

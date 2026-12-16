@@ -1,0 +1,187 @@
+# Research projects. Set ongoing: true for current projects.
+- title: Security Testing for Conversational Interfaces of IoT Systems
+  period: 2025–2027
+  description: The project studies security testing techniques, such as fuzzing, for the conversational interfaces that users increasingly rely on to interact with IoT systems.
+  facts:
+  - label: Funding
+    value: University of Milano-Bicocca (FAQC 2025)
+  - label: Local contact
+    value: Leonardo Mariani
+  links: []
+  ongoing: true
+- title: ReGAInS – (Re)ducing the (G)ap between (A)rtificial (In)telligence and (S)ociety
+  period: 2023–2027
+  description: The project of the DISCo Department of Excellence carries out research, dissemination, and training on the development of ethical, reliable, and open Artificial Intelligence.
+  facts:
+  - label: Funding
+    value: MUR, Departments of Excellence 2023-2027
+  links:
+  - label: Project website
+    url: https://regains.disco.unimib.it
+  ongoing: true
+- title: Spoke 9 – Digital Society & Smart Cities
+  period: 2023–2026
+  description: The spoke used digital twins, big data, artificial intelligence, and high-performance computing to model and predict the dynamics of cities.
+  facts:
+  - label: Funding
+    value: PNRR, National Centre for HPC, Big Data and Quantum Computing (ICSC, CN1)
+  links:
+  - label: Project website
+    url: https://www.supercomputing-icsc.it/spoke-9-digital-society-smart-cities/
+  ongoing: false
+- title: ATOS
+  period: 2024–2025
+  description: ATOS improved the reliability and operational efficiency of Onboard Ship Systems by combining human-in-the-loop fault localization with computer-assisted troubleshooting, defining semi-automatic workflows that exploit documented procedures and domain knowledge.
+  facts:
+  - label: Funding
+    value: PNRR, ICSC CN1
+  - label: Industrial partner
+    value: Fincantieri
+  - label: Local team
+    value: Leonardo Mariani, Oliviero Riganelli, Maria Teresa Rossi
+  links:
+  - label: Project website
+    url: https://sites.google.com/unimib.it/atos/home
+  ongoing: false
+- title: SOP – Securing sOftware Platforms
+  period: 2024–2025
+  description: Basic research on software and platform security within the SERICS extended partnership, Spoke 6 “Software and Platform Security”.
+  facts:
+  - label: Funding
+    value: PNRR, SERICS extended partnership (PE00000014)
+  - label: Local contact
+    value: Giovanni Denaro
+  links: []
+  ongoing: false
+- title: COBOL – COmmunity-Based Organized Littering
+  period: 2023–2025
+  description: COBOL defined a framework to manage illegal dumping and littering with the help of citizens, combining citizen reports, computer vision, executable business process models, digital twins, and gamification. Pilots with two municipalities assessed its effectiveness.
+  facts:
+  - label: Funding
+    value: PRIN 2022 PNRR (MUR, grant P20224K9EK)
+  - label: Coordinator
+    value: University of Milano-Bicocca
+  - label: Partners
+    value: Politecnico di Milano, Gran Sasso Science Institute
+  - label: Local contact
+    value: Leonardo Mariani
+  links:
+  - label: Project website
+    url: https://prin-cobol.github.io
+  ongoing: false
+- title: Big Sistah – Quantifying the Wellbeing of Multilingual Remote Workers in Real-Time
+  period: 2023–2025
+  description: The project studied how to measure, in real time, the wellbeing of remote workers who collaborate in multilingual environments.
+  facts:
+  - label: Funding
+    value: PRIN 2022 PNRR (MUR)
+  - label: Local contact
+    value: Giovanni Denaro
+  links: []
+  ongoing: false
+- title: EMELIOT – Engineered MachinE Learning-intensive IoT systems
+  period: 2022–2025
+  description: EMELIOT studied solutions for engineering highly dependable, machine learning-intensive IoT systems, in which sensors collect data from physical systems and actuators change their state.
+  facts:
+  - label: Funding
+    value: PRIN 2020 (MUR, grant 2020W3A5FY)
+  - label: Partners
+    value: Politecnico di Milano, University of Salerno, University of L'Aquila
+  - label: Local contact
+    value: Leonardo Mariani
+  links:
+  - label: Project website
+    url: https://swen.disim.univaq.it/projects/emeliot
+  ongoing: false
+- title: Practical Cloud-based Monitoring-as-a-Service
+  period: 2021–2023
+  description: The project investigated monitoring solutions offered as a service for cloud-based systems.
+  facts:
+  - label: Funding
+    value: University of Milano-Bicocca (FAQC 2021)
+  - label: Local contact
+    value: Leonardo Mariani
+  links: []
+  ongoing: false
+- title: AST – Automatic System Testing (ERC Proof of Concept)
+  period: 2019–2020
+  description: AST developed a pre-commercial tool that automatically generates semantically relevant system test cases equipped with functional oracles.
+  facts:
+  - label: Funding
+    value: European Commission, H2020 ERC Proof of Concept (grant 824939)
+  - label: Local contact
+    value: Leonardo Mariani
+  links:
+  - label: CORDIS
+    url: https://cordis.europa.eu/project/id/824939
+  ongoing: false
+- title: NGPaaS – Next Generation Platform as a Service
+  period: 2017–2019
+  description: NGPaaS designed a build-to-order Platform-as-a-Service for 5G, based on a Dev-for-Operations model that brought together operators, vendors, and vertical industries.
+  facts:
+  - label: Funding
+    value: European Commission, H2020-ICT-2016-2017 (grant 761557)
+  - label: Local team
+    value: Leonardo Mariani, Daniela Micucci, Oliviero Riganelli
+  links:
+  - label: Project website
+    url: http://ngpaas.eu
+  ongoing: false
+- title: GAUSS – Governing Adaptive and Unplanned Systems of Systems
+  period: 2017–2020
+  description: GAUSS delivered methodological enablers and runtime technologies to identify, integrate, and manage emergent Systems of Systems, enriching lightweight initial designs with concrete aspects obtained from the execution context.
+  facts:
+  - label: Funding
+    value: PRIN 2015 (MIUR, grant 2015KWREMX)
+  - label: Coordinator
+    value: University of Milano-Bicocca
+  - label: Partners
+    value: University of Naples Federico II, CNR, Free University of Bozen-Bolzano, University of Bologna, University of L'Aquila, University of Sannio, Politecnico di Milano, Fondazione Bruno Kessler
+  - label: Local contact
+    value: Leonardo Mariani
+  links:
+  - label: Project website
+    url: https://lta.disco.unimib.it/gauss/
+  ongoing: false
+- title: LEARN – Learning From Failing and Passing Executions At the Speed of Internet (ERC Consolidator Grant)
+  period: 2015–2019
+  description: LEARN developed solutions that let software work around the problems introduced when end users modify their applications, learning from field executions across user sites and automatically generating and applying temporary fixes at Internet scale.
+  facts:
+  - label: Funding
+    value: European Research Council, ERC-2014-CoG (grant 646867)
+  - label: Principal Investigator
+    value: Leonardo Mariani
+  links:
+  - label: CORDIS
+    url: https://cordis.europa.eu/project/id/646867
+  ongoing: false
+- title: IDEAS – Integrated Design and Evolution of Adaptive Systems
+  period: '2015'
+  description: IDEAS defined an integrated framework to design, test, and evolve self-adaptive systems across their whole lifecycle.
+  facts:
+  - label: Funding
+    value: PRIN 2012 (MIUR, grant 2012E47TM2)
+  links: []
+  ongoing: false
+- title: PINCETTE – Validating Changes and Upgrades in Networked Software
+  period: 2010–2013
+  description: PINCETTE developed techniques to automatically detect, localize, and repair the bugs introduced by changes and upgrades in networked software.
+  facts:
+  - label: Funding
+    value: European Commission, FP7-ICT (grant 257647)
+  links:
+  - label: CORDIS
+    url: https://cordis.europa.eu/project/id/257647
+  ongoing: false
+- title: SHADOWS – Self-Healing Approach to Designing Complex Software Systems
+  period: 2006–2009
+  description: SHADOWS introduced a model-based paradigm for developing self-healing software systems, improving reliability through the automatic detection, localization, and healing of faults.
+  facts:
+  - label: Funding
+    value: European Commission, FP6 STREP
+  - label: Coordinator
+    value: IBM Haifa Research Lab
+  - label: Local contact
+    value: Leonardo Mariani
+  links: []
+  ongoing: false

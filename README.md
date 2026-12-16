@@ -1,33 +1,38 @@
 # LTA website
 
 Website of the Laboratory of Software Testing and Analysis (LTA), DISCo, University of Milano-Bicocca.
+Published at https://lta-unimib.github.io/
 
-It is a static site (HTML and CSS, no framework), ready for GitHub Pages.
+## How it works
 
-## Publish on GitHub Pages
-
-1. Create a new repository on GitHub, for example `lta-website`.
-2. Upload all the files of this folder (or push them with git).
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-5. After a minute the site is online at `https://<user-or-organization>.github.io/lta-website/`.
-
-To use a custom domain, add it in **Settings → Pages → Custom domain** and configure the DNS record with your provider.
+- **Content** lives in `data/*.yaml`: people, projects, tools, publications, and the home page highlights.
+- **`build.py`** turns the data into the static site in `_site/`. The generation is deterministic.
+- **`tests/smoke_test.py`** checks the generated site: all pages exist, the faculty are listed,
+  every publication and project in the data is rendered, internal links resolve, no leftover text,
+  and the number of publications did not drop by more than 10% compared with the previous version.
+- **GitHub Actions** (`.github/workflows/site.yml`) builds and tests the site on every push and pull request,
+  and deploys it to GitHub Pages only when the tests pass on `main`. Once a month it also probes
+  the external links (DOIs, project pages) and reports broken ones as warnings.
 
 ## Update the content
 
-All the content (people, projects, tools, publications) is in `build.py`.
+1. Edit the YAML files in `data/` (for example, add a publication to `data/publications.yaml`).
+2. Optionally check locally:
+   ```
+   pip install pyyaml
+   python3 build.py
+   python3 tests/smoke_test.py
+   ```
+   and open `_site/index.html` in a browser.
+3. Open a pull request (or push to `main`). The workflow runs the smoke tests and, on `main`, publishes the site.
 
-1. Edit the lists in `build.py`.
-2. Run `python3 build.py` to regenerate the HTML pages.
-3. Commit and push the changed files.
-
-Small text fixes can also be made directly in the `.html` files, but they are overwritten the next time `build.py` runs.
+Automated updates (for example, a monthly agent that adds new publications from BOA) should only
+change `data/*.yaml` and go through a pull request, so the smoke tests run before anything is published.
 
 ## Files
 
-- `index.html`, `people.html`, `projects.html`, `tools.html`, `publications.html`: the pages
-- `assets/style.css`: the style of the site
-- `assets/logo-mark.svg`, `assets/logo-mark-white.svg`, `assets/favicon.svg`: logo and icon
-- `build.py`: generates the pages from the content
-- `.nojekyll`: tells GitHub Pages to serve the files as they are
+- `data/`: site content
+- `assets/`: style, logo, favicon
+- `build.py`: site generator
+- `tests/smoke_test.py`: smoke tests
+- `.github/workflows/site.yml`: CI and deployment
