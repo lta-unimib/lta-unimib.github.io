@@ -1,0 +1,52 @@
+# News & Awards, newest first. kind: Award or News. date: YYYY-MM-DD (or YYYY-MM-01 when only the month is known).
+items:
+- date: 2026-10-05
+  kind: Award
+  title: Mauro Pezzè founding member of the ACM SIGSOFT Software Engineering Academy
+  text: Mauro Pezzè has been invited as a founding member of the new ACM SIGSOFT Software Engineering Academy, which brings together researchers whose contributions have shaped software engineering.
+  link: https://www.disco.unimib.it/en/news/mauro-pezze-new-acm-sigsoft-software-engineering-academy
+- date: 2026-04-12
+  kind: News
+  title: Four LTA papers at ICSE 2026
+  text: 'LTA members present four papers at ICSE 2026 in Rio de Janeiro: "E-Test: E''er-Improving Test Suites" and "Predicting Failures in Smart Human-Centric Ecosystems" in the research track, "Where is My Troubleshooting Procedure?" in the SE in Practice track, and "Signal Feature Coverage and Testing for CPS Dataflow Models" as a journal-first paper.'
+  link: https://conf.researchr.org/home/icse-2026
+- date: 2025-10-17
+  kind: Award
+  title: Best Paper Award at UXM25@ICCSA 2025
+  text: 'Jacopo Maltagliati, Alberto Leporati, and Daniela Micucci received the Best Paper Award at the UX Mobility 25 workshop of ICCSA 2025 for "WizRD: A Personalized Wayfinding Platform for Enhanced Urban Navigation".'
+  link: https://www.disco.unimib.it/en/news/jacopo-maltagliati-alberto-leporati-and-daniela-micucci-received-best-paper-award-uxm25iccsa2025
+- date: 2025-10-08
+  kind: News
+  title: Leonardo Mariani General Co-Chair of ISSRE 2026
+  text: Leonardo Mariani has been appointed General Co-Chair of the 2026 International Symposium on Software Reliability Engineering (ISSRE), held in Limassol, Cyprus, on October 20–23, 2026.
+  link: https://www.disco.unimib.it/en/news/leonardo-mariani-appointed-general-co-chair-international-symposium-software-reliability-engineering
+- date: 2025-09-23
+  kind: News
+  title: Mauro Pezzè Editor-in-Chief of IEEE Transactions on Software Engineering
+  text: Mauro Pezzè is Editor-in-Chief of IEEE TSE from January 2026, after serving as Editor-in-Chief of ACM TOSEM from 2020 to 2025. He is the first person to lead both top journals of the field.
+  link: https://www.disco.unimib.it/en/news/professor-mauro-pezze-appointed-editor-chief-ieee-tse
+- date: 2025-02-11
+  kind: Award
+  title: ACM SIGSOFT Distinguished Service Award to Mauro Pezzè
+  text: Mauro Pezzè received the 2025 ACM SIGSOFT Distinguished Service Award "for service to the software engineering community for three decades, and specifically for his recent contributions to TOSEM as Editor-in-Chief".
+  link: https://www2.sigsoft.org/awards/distinguishedservice
+- date: 2024-04-15
+  kind: Award
+  title: Runner-up Paper Award at AST 2024
+  text: '"Anonymizing Test Data in Android: Does It Hurt?" by Elena Masserini, Davide Ginelli, Daniela Micucci, Daniela Briola, and Leonardo Mariani received a Runner-up Paper Award at the ACM/IEEE International Conference on Automation of Software Test (AST 2024).'
+  link: https://conf.researchr.org/home/ast-2024
+- date: 2023-04-10
+  kind: Award
+  title: Most Influential Paper Award at ICST 2023
+  text: 'Leonardo Mariani received the ICST 2023 Most Influential Paper award for "CrowdOracles: Can the Crowd Solve the Oracle Problem?", written with Fabrizio Pastore and Gordon Fraser and published at ICST 2013.'
+  link: https://www.disco.unimib.it/en/node/647
+- date: 2023-05-01
+  kind: Award
+  title: ICSE 2023 Distinguished Reviewer Award
+  text: Leonardo Mariani received the Distinguished Reviewer Award from the ICSE 2023 Program Committee.
+  link: https://en.unimib.it/leonardo-mariani
+- date: 2022-05-17
+  kind: News
+  title: Leonardo Mariani General Chair of MOBILESoft 2022
+  text: Leonardo Mariani served as General Chair of the 9th IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft 2022).
+  link: https://conf.researchr.org/home/mobilesoft-2022

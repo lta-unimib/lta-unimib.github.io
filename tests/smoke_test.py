@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = ["index.html", "people.html", "projects.html", "tools.html", "publications.html"]
+PAGES = ["index.html", "people.html", "projects.html", "tools.html", "publications.html", "news.html"]
 FACULTY = ["Mauro Pezzè", "Leonardo Mariani", "Giovanni Denaro", "Oliviero Riganelli", "Pietro Braione"]
 LEFTOVERS = ["[:it]", "[:en]", 'href="#"', "TODO", "lorem ipsum"]
 MAX_PUBLICATION_DROP = 0.10
@@ -158,6 +158,19 @@ def check_publications(parsed, baseline):
     return len(pubs)
 
 
+def check_news(parsed):
+    items = load("news.yaml")["items"]
+    check(len(items) > 0, "news.yaml: no items")
+    for n in items:
+        check(n.get("kind") in ("Award", "News"), f"news.yaml: bad kind for {n.get('title')}")
+        check(bool(n.get("title")) and bool(n.get("text")), f"news.yaml: item without title or text: {n}")
+        check(re.match(r"^\d{4}-\d{2}-\d{2}$", str(n.get("date"))) is not None, f"news.yaml: bad date for {n.get('title')}")
+    if "news.html" in parsed:
+        text = text_of(parsed["news.html"][0])
+        for n in items:
+            check(n["title"] in text, f"news.html: item not rendered: {n['title'][:60]}")
+
+
 def check_projects_and_tools(parsed):
     projects = load("projects.yaml")
     check(any(p["ongoing"] for p in projects), "projects.yaml: no ongoing project")
@@ -203,6 +216,7 @@ def main():
     check_people(parsed)
     n_pubs = check_publications(parsed, args.baseline)
     check_projects_and_tools(parsed)
+    check_news(parsed)
     n_ext = check_external(parsed) if args.check_external else 0
 
     print(f"Checked {len(parsed)} pages, {n_pubs} publications" + (f", {n_ext} external links" if n_ext else ""))

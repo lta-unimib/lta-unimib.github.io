@@ -25,7 +25,7 @@ def load(name):
 
 
 NAV = [("index.html", "Home"), ("people.html", "People"), ("projects.html", "Projects"),
-       ("tools.html", "Tools"), ("publications.html", "Publications")]
+       ("tools.html", "Tools"), ("publications.html", "Publications"), ("news.html", "News")]
 
 
 CUR = ' aria-current="page"'
@@ -126,6 +126,29 @@ def initials(name):
     return (parts[0][0] + parts[-1][0]).upper()
 
 
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def news_items():
+    items = load("news.yaml")["items"]
+    return sorted(items, key=lambda n: str(n["date"]), reverse=True)
+
+
+def news_item(n):
+    d = str(n["date"])
+    when = f'{MONTHS[int(d[5:7]) - 1]} {d[:4]}'
+    tag = '<span class="tag orange">Award</span>' if n["kind"] == "Award" else '<span class="tag">News</span>'
+    link = f'<p class="links"><a href="{escape(n["link"])}">Read more</a></p>' if n.get("link") else ""
+    return (f'<article class="item"><div class="item-meta"><span class="period">{when}</span>{tag}</div>'
+            f'<div><h3>{escape(n["title"])}</h3><p>{escape(n["text"])}</p>{link}</div></article>')
+
+
+def build_news(data):
+    body = page_hero("News & Awards", "Recent news, appointments, and awards of LTA members.")
+    body += '<section><div class="container">' + "".join(news_item(n) for n in news_items()) + "</div></section>"
+    return body
+
+
 def build_home(home):
     areas = "".join(
         f'<div class="card"><div class="icon">{i:02d}</div><h3>{escape(a["title"])}</h3><p>{escape(a["text"])}</p></div>'
@@ -134,6 +157,7 @@ def build_home(home):
         f'<a class="card" href="{escape(h["link"])}" style="text-decoration:none;color:inherit"><span class="tag orange">{escape(h["kind"])}</span>'
         f'<h3 style="margin-top:12px">{escape(h["title"])}</h3><p>{escape(h["text"])}</p></a>'
         for h in home["highlights"])
+    latest = "".join(news_item(n) for n in news_items()[:4])
     return f"""
 <section class="hero">
   <div class="container">
@@ -151,6 +175,13 @@ def build_home(home):
     <h2>Research areas</h2>
     <p class="section-intro">Founded by Mauro Pezzè in 2001, LTA studies the analysis, testing, and engineering of software systems. Today, a large part of our work explores how Large Language Models and AI agents are changing software development: how far we can trust the code they produce, how to test the systems that embed them, and how to use them to build, test, and maintain software.</p>
     <div class="grid grid-2">{areas}</div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <h2>News &amp; Awards</h2>
+    <p class="section-intro">The latest from the lab. <a href="news.html">All news and awards →</a></p>
+    {latest}
   </div>
 </section>
 <section>
@@ -266,6 +297,7 @@ PAGES = [
     ("projects.html", "Projects", "National and international research projects of the LTA lab.", "projects.yaml", build_projects),
     ("tools.html", "Tools", "Tools and datasets released by the LTA lab.", "tools.yaml", build_tools),
     ("publications.html", "Publications", "Publications of the LTA lab from the last five years.", "publications.yaml", build_publications),
+    ("news.html", "News", "News and awards of the LTA lab.", "news.yaml", build_news),
 ]
 
 
