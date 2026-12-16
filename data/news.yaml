@@ -25,6 +25,11 @@ items:
   title: Mauro Pezzè Editor-in-Chief of IEEE Transactions on Software Engineering
   text: Mauro Pezzè is Editor-in-Chief of IEEE TSE from January 2026, after serving as Editor-in-Chief of ACM TOSEM from 2020 to 2025. He is the first person to lead both top journals of the field.
   link: https://www.disco.unimib.it/en/news/professor-mauro-pezze-appointed-editor-chief-ieee-tse
+- date: 2025-06-25
+  kind: Award
+  title: ACM SIGSOFT Distinguished Reviewer Award at ISSTA 2025
+  text: Oliviero Riganelli received the ACM SIGSOFT Distinguished Reviewer Award from the Program Committee of the ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2025).
+  link: https://conf.researchr.org/home/issta-2025
 - date: 2025-02-11
   kind: Award
   title: ACM SIGSOFT Distinguished Service Award to Mauro Pezzè
