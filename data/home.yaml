@@ -4,8 +4,8 @@ research_areas:
   text: LLM-based code generation, multi-agent systems that implement requirements and refactor code, and the trustworthiness of AI-generated code.
 - title: Automated software testing
   text: Unit and integration test generation with symbolic execution, search-based techniques, and LLMs; testability; test suite reduction and prioritization.
-- title: Testing AI-enabled systems
-  text: Testing, mutation testing, and fuzzing of conversational agents and chatbots, and simulation-based testing of autonomous driving systems.
+- title: Software engineering for AI
+  text: Engineering and testing of AI-enabled systems, including testing, mutation testing, and fuzzing of conversational agents and chatbots, and simulation-based testing of autonomous driving systems.
 - title: Failure prediction and resolution
   text: Anomaly detection and failure prediction for complex and cyber-physical systems, and RAG-based assistance for troubleshooting.
 highlights:
