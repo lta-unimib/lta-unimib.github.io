@@ -222,6 +222,8 @@ def build_people(people):
                 links.append(f'<a href="{escape(m["url"])}" target="_blank" rel="noopener">Personal page</a>')
             if m.get("orcid"):
                 links.append(f'<a href="https://orcid.org/{escape(m["orcid"])}" target="_blank" rel="noopener">ORCID</a>')
+            if m.get("email"):
+                links.append(f'<a href="mailto:{escape(m["email"])}">Email</a>')
             body += (f'<div class="person">{avatar(m["name"])}<span><strong>{escape(m["name"])}</strong>'
                      f'<span class="person-link">{" · ".join(links)}</span></span></div>')
         body += "</div></div>"
