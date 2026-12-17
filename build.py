@@ -316,7 +316,7 @@ def build_project_site(site, out):
     """A small archive website for a research project, served at /<slug>/."""
     slug, short = site["slug"], site["short"]
     nav_items = [(p["file"], p["label"]) for p in site["pages"]] + [("../projects.html", "LTA ↗")]
-    brand = (short, "")
+    brand = (short, site.get("subtitle", ""))
     d = out / slug
     d.mkdir(parents=True, exist_ok=True)
 
