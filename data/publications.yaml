@@ -21,12 +21,12 @@ boa_profiles:
   id: 261587
 - name: Elena Masserini
   id: 287691
-- name: Francesco Morano
-  id: 249625
 - name: Enea Raffaele Ilario Papaleo
   id: 285208
 - name: Francesco Refolli
   id: 302132
+- name: Roberto Crotti
+  id: 242929
 publications:
 - year: 2026
   title: Predicting Failures in Smart Human-Centric Ecosystems
