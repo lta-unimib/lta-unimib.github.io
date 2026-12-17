@@ -58,8 +58,6 @@ groups:
     email: elena.masserini@unimib.it
     url: https://www.unimib.it/elena-masserini
     orcid: 0009-0002-6969-1500
-  - name: Francesco Morano
-    orcid: 0009-0008-4593-4778
   - name: Enea Raffaele Ilario Papaleo
     email: enearaffaele.papaleo@unimib.it
     url: https://www.unimib.it/enea-raffaele-ilario-papaleo
@@ -83,6 +81,7 @@ past:
 - Davide Ginelli
 - Michell Guzman Cancimance
 - Davide Lorenzoli
+- Francesco Morano
 - Matteo Orrù
 - Fabrizio Pastore
 - Fabien Romeo
