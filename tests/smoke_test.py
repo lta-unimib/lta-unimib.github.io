@@ -187,13 +187,13 @@ def check_news(parsed):
         check(re.match(r"^\d{4}-\d{2}-\d{2}$", str(n.get("date"))) is not None, f"news.yaml: bad date for {n.get('title')}")
     if "news.html" in parsed:
         text = text_of(parsed["news.html"][0])
-        first_year = datetime.date.today().year - 2  # the page shows the last three years
+        first_year = datetime.date.today().year - 4  # the page shows the last five years
         for n in items:
             shown = int(str(n["date"])[:4]) >= first_year
             if shown:
                 check(n["title"] in text, f"news.html: item not rendered: {n['title'][:60]}")
             else:
-                check(n["title"] not in text, f"news.html: item older than three years still shown: {n['title'][:60]}")
+                check(n["title"] not in text, f"news.html: item older than five years still shown: {n['title'][:60]}")
 
 
 PROJECT_SITES = {"learn": ["index.html", "people.html", "publications.html"],

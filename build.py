@@ -135,7 +135,7 @@ def initials(name):
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
-NEWS_YEARS = 3  # the News page shows the current year and the two before it
+NEWS_YEARS = 5  # the News page shows the current year and the four before it
 
 
 def news_items():
@@ -153,7 +153,7 @@ def news_item(n):
 
 
 def build_news(data):
-    body = page_hero("News & Awards", "News, appointments, and awards of LTA members from the last three years.")
+    body = page_hero("News & Awards", "News, appointments, and awards of LTA members from the last five years.")
     body += '<section><div class="container">' + "".join(news_item(n) for n in news_items()) + "</div></section>"
     return body
 
