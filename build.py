@@ -303,8 +303,12 @@ def build_publications(data):
             body += (f'<li><span class="title">{escape(p["title"])}</span><span class="authors">{escape(p["authors"])}</span>'
                      f'{venue}<span class="links">{links_html(p["links"])}</span></li>')
         body += "</ul></div>"
+    profiles = " · ".join(
+        f'<a href="https://boa.unimib.it/cris/rp/details.htm?lt=ugovIDAB&amp;lv={b["id"]}">{escape(b["name"])}</a>'
+        for b in data["boa_profiles"])
     body += (f'<p class="section-intro" id="boa"><a href="{escape(boa_search_url(data["boa_profiles"]))}">'
-             f'All publications of LTA members on BOA</a>, newest first.</p></div></section>{FILTER_JS}')
+             f'All publications of LTA members on BOA</a>, newest first.</p>'
+             f'<p class="section-intro">Publication lists on BOA of each member: {profiles}</p></div></section>{FILTER_JS}')
     return body
 
 

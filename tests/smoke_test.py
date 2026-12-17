@@ -147,6 +147,7 @@ def check_people(parsed):
         in_search = set(re.findall(r"author_authority:(rp\d+)", query))
         for b in boa:
             check(b.get("rp") in in_search, f"publications.html: BOA search does not include {b.get('name')}")
+            check(any(f"lv={b.get('id')}" in l for l in ptext), f"publications.html: BOA link missing for {b.get('name')}")
 
 
 def check_publications(parsed, baseline):
