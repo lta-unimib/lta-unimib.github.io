@@ -227,7 +227,7 @@ def build_people(people):
             body += (f'<div class="person">{avatar(m["name"])}<span><strong>{escape(m["name"])}</strong>'
                      f'<span class="person-link">{" · ".join(links)}</span></span></div>')
         body += "</div></div>"
-    body += '<div class="people-group"><h2>Past members and collaborators</h2><ul class="past-list">'
+    body += '<div class="people-group"><h2>Past members</h2><ul class="past-list">'
     body += "".join(f"<li>{escape(n)}</li>" for n in people["past"])
     body += "</ul></div></div></section>"
     return body
