@@ -10,10 +10,10 @@ Published at https://lta-unimib.github.io/
 - **`tests/smoke_test.py`** checks the generated site: all pages exist, the faculty are listed,
   every publication and project in the data is rendered, internal links resolve, no leftover text,
   the number of publications did not drop by more than 10% compared with the previous version,
-  every DOI resolves, and every current member (and only current members) has a BOA profile in
-  `data/publications.yaml`, so that their publications are collected. When someone joins the lab,
-  add them to both `data/people.yaml` and `boa_profiles`; when they leave, move them to `past` and
-  remove their BOA profile.
+  every DOI resolves, and the BOA profiles in `data/publications.yaml` belong only to current members.
+  A current member without a BOA profile (for example someone who has just joined) gives a warning,
+  not a failure: add their profile as soon as it exists, so that their publications are collected.
+  When someone leaves, move them to `past` and remove their BOA profile.
 - **GitHub Actions** (`.github/workflows/site.yml`) builds and tests the site on every push and pull request,
   and deploys it to GitHub Pages only when the tests pass on `main`. Once a month it also probes
   the external links (DOIs, project pages) and reports broken ones as warnings.

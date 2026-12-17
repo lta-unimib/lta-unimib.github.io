@@ -122,13 +122,15 @@ def check_people(parsed):
                 check(re.match(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$", m["orcid"]) is not None, f"people.yaml: bad ORCID for {m['name']}")
             if m.get("url"):
                 check(m["url"].startswith("https://"), f"people.yaml: {m['name']} has a non-https url {m['url']}")
-    # Every current member needs a BOA profile, so that their publications are collected;
+    # Every current member should have a BOA profile, so that their publications are collected;
     # past members are no longer listed there.
     boa = load("publications.yaml").get("boa_profiles", [])
     boa_names = [b.get("name") for b in boa]
     members = [m["name"] for g in people["groups"] for m in g["members"]]
     for name in members:
-        check(name in boa_names, f"publications.yaml: no BOA profile for member {name}")
+        # New members may not have a BOA profile yet: warn, do not fail.
+        if name not in boa_names:
+            warnings.append(f"no BOA profile for member {name}: their publications are not collected")
     for b in boa:
         check(b.get("name") in members, f"publications.yaml: BOA profile for {b.get('name')}, who is not a current member")
         check(str(b.get("id", "")).isdigit(), f"publications.yaml: bad BOA id for {b.get('name')}")
