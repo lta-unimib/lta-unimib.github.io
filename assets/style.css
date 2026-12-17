@@ -101,6 +101,7 @@ h3 { font-size: 20px; color: var(--navy); margin: 0 0 8px; font-weight: 650; }
 .grid { display: grid; gap: 20px; }
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 720px) { .grid-2 { grid-template-columns: 1fr; } }
+.areas > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 
 .card {

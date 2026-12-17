@@ -1,13 +1,15 @@
 # Home page: research areas and recent highlights.
 research_areas:
-- title: AI for software engineering
+- title: Testing and Analysis
+  text: Automated unit and integration test generation with symbolic execution, search-based techniques, and LLMs; program analysis; testability; test suite reduction and prioritization.
+- title: AI for Software Engineering
   text: LLM-based code generation, multi-agent systems that implement requirements and refactor code, and the trustworthiness of AI-generated code.
-- title: Automated software testing
-  text: Unit and integration test generation with symbolic execution, search-based techniques, and LLMs; testability; test suite reduction and prioritization.
-- title: Software engineering for AI
-  text: Engineering and testing of AI-enabled systems, including testing, mutation testing, and fuzzing of conversational agents and chatbots, and simulation-based testing of autonomous driving systems.
-- title: Failure prediction and resolution
-  text: Anomaly detection and failure prediction for complex and cyber-physical systems, and RAG-based assistance for troubleshooting.
+- title: Software Engineering for AI
+  text: Engineering and testing of AI-enabled systems, including mutation testing and fuzzing of conversational agents and chatbots, and simulation-based testing of autonomous driving systems.
+- title: Dependability and Security
+  text: Anomaly detection and failure prediction for complex and cyber-physical systems, RAG-based assistance for failure resolution, security testing of IoT conversational interfaces, and software platform security.
+- title: Software Analytics
+  text: 'Mining software repositories and execution data: datasets of pull requests and user stories, empirical studies of development and testing practices, and log analysis.'
 highlights:
 - kind: Dataset
   title: PR4Code and STORY2DIFF

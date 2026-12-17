@@ -183,7 +183,7 @@ def build_home(home):
   <div class="container" style="padding-top:72px">
     <h2>Research areas</h2>
     <p class="section-intro">Founded in 2001, LTA studies the analysis, testing, and engineering of software systems. Today, a large part of our work explores how Large Language Models and AI agents are changing software development: how far we can trust the code they produce, how to test the systems that embed them, and how to use them to build, test, and maintain software.</p>
-    <div class="grid grid-2">{areas}</div>
+    <div class="grid grid-2 areas">{areas}</div>
   </div>
 </section>
 <section>
