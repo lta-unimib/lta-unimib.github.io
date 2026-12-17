@@ -62,7 +62,7 @@ def page(filename, title, description, body, nav_items=None, prefix="", brand=No
   <div class="container">
     <a class="brand" href="index.html">
       <img src="assets/logo-mark.svg" alt="">
-      <span class="brand-text"><strong>{escape(brand_strong)}</strong><span>{escape(brand_sub)}</span></span>
+      <span class="brand-text"><strong>{escape(brand_strong)}</strong>{f"<span>{escape(brand_sub)}</span>" if brand_sub else ""}</span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle">
     <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
@@ -316,7 +316,7 @@ def build_project_site(site, out):
     """A small archive website for a research project, served at /<slug>/."""
     slug, short = site["slug"], site["short"]
     nav_items = [(p["file"], p["label"]) for p in site["pages"]] + [("../projects.html", "LTA ↗")]
-    brand = (short, "A project of LTA, University of Milano-Bicocca")
+    brand = (short, "")
     d = out / slug
     d.mkdir(parents=True, exist_ok=True)
 
