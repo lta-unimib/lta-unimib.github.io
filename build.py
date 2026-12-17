@@ -285,6 +285,13 @@ f.addEventListener('input', () => {
 </script>"""
 
 
+def boa_search_url(profiles):
+    """One BOA search over all current members, newest first."""
+    from urllib.parse import quote
+    query = " OR ".join(f"author_authority:{b['rp']}" for b in profiles)
+    return f"https://boa.unimib.it/simple-search?query={quote(query)}&sort_by=dc.date.issued_dt&order=desc"
+
+
 def build_publications(data):
     body = page_hero("Publications", 'Publications of LTA members from the last five years. Complete lists are available on <a href="#boa">BOA</a>, the institutional repository of the University of Milano-Bicocca.')
     body += '<section><div class="container"><div class="filter"><input type="search" id="pub-filter" placeholder="Filter by author, title, or venue" aria-label="Filter publications"></div>'
@@ -296,10 +303,8 @@ def build_publications(data):
             body += (f'<li><span class="title">{escape(p["title"])}</span><span class="authors">{escape(p["authors"])}</span>'
                      f'{venue}<span class="links">{links_html(p["links"])}</span></li>')
         body += "</ul></div>"
-    profiles = " · ".join(
-        f'<a href="https://boa.unimib.it/cris/rp/details.htm?lt=ugovIDAB&amp;lv={b["id"]}">{escape(b["name"])}</a>'
-        for b in data["boa_profiles"])
-    body += f'<p class="section-intro" id="boa">Publication lists on BOA: {profiles}</p></div></section>{FILTER_JS}'
+    body += (f'<p class="section-intro" id="boa"><a href="{escape(boa_search_url(data["boa_profiles"]))}">'
+             f'All publications of LTA members on BOA</a>, newest first.</p></div></section>{FILTER_JS}')
     return body
 
 

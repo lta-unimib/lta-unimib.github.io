@@ -16,6 +16,8 @@ import datetime
 import re
 import sys
 import urllib.error
+import urllib.parse
+from html import unescape as html_unescape
 import urllib.request
 from html import unescape
 from html.parser import HTMLParser
@@ -134,12 +136,17 @@ def check_people(parsed):
     for b in boa:
         check(b.get("name") in members, f"publications.yaml: BOA profile for {b.get('name')}, who is not a current member")
         check(str(b.get("id", "")).isdigit(), f"publications.yaml: bad BOA id for {b.get('name')}")
+        check(re.match(r"^rp\d+$", str(b.get("rp", ""))) is not None, f"publications.yaml: bad BOA rp id for {b.get('name')}")
     check(len(boa_names) == len(set(boa_names)), "publications.yaml: duplicate BOA profiles")
     pub_html = parsed.get("publications.html")
     if pub_html:
         ptext = pub_html[1].links if hasattr(pub_html[1], "links") else []
+        search = [l for l in ptext if l.startswith("https://boa.unimib.it/simple-search")]
+        check(len(search) == 1, "publications.html: the combined BOA search link is missing")
+        query = urllib.parse.parse_qs(urllib.parse.urlsplit(html_unescape(search[0])).query).get("query", [""])[0] if search else ""
+        in_search = set(re.findall(r"author_authority:(rp\d+)", query))
         for b in boa:
-            check(any(f"lv={b.get('id')}" in l for l in ptext), f"publications.html: BOA link missing for {b.get('name')}")
+            check(b.get("rp") in in_search, f"publications.html: BOA search does not include {b.get('name')}")
 
 
 def check_publications(parsed, baseline):

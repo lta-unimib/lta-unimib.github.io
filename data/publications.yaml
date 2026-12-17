@@ -1,36 +1,54 @@
+# BOA (IRIS) profiles of current members. id: U-GOV person id; rp: BOA researcher id (rpNNNN),
+# used for the combined BOA search of all members on the Publications page.
 boa_profiles:
 - name: Mauro Pezzè
   id: 105134
+  rp: rp04913
 - name: Leonardo Mariani
   id: 105348
+  rp: rp01611
 - name: Giovanni Denaro
   id: 105399
+  rp: rp01420
 - name: Oliviero Riganelli
   id: 107656
+  rp: rp05726
 - name: Pietro Braione
   id: 106530
+  rp: rp02974
 - name: Luca Guglielmo
   id: 121445
+  rp: rp12546
 - name: Diego Clerissi
   id: 262325
+  rp: rp20627
 - name: Elson Kurian
   id: 270919
+  rp: rp21700
 - name: Benedetta Donato
   id: 347597
+  rp: rp188218
 - name: Jacopo Maltagliati
   id: 261587
+  rp: rp59053
 - name: Elena Masserini
   id: 287691
+  rp: rp75127
 - name: Enea Raffaele Ilario Papaleo
   id: 285208
+  rp: rp72311
 - name: Francesco Refolli
   id: 302132
+  rp: rp134825
 - name: Roberto Crotti
   id: 242929
+  rp: rp48415
 - name: Bilal Hussain Shah
   id: 364326
+  rp: rp214480
 - name: Luca Perfetti
   id: 368992
+  rp: rp219696
 publications:
 - year: 2026
   title: Predicting Failures in Smart Human-Centric Ecosystems

@@ -10,7 +10,9 @@ Published at https://lta-unimib.github.io/
 - **`tests/smoke_test.py`** checks the generated site: all pages exist, the faculty are listed,
   every publication and project in the data is rendered, internal links resolve, no leftover text,
   the number of publications did not drop by more than 10% compared with the previous version,
-  every DOI resolves, and the BOA profiles in `data/publications.yaml` belong only to current members.
+  every DOI resolves, and the BOA profiles in `data/publications.yaml` belong only to current members
+  (each profile has `id`, the U-GOV person id, and `rp`, the BOA researcher id used by the combined
+  "All publications of LTA members on BOA" search on the Publications page).
   A current member without a BOA profile (for example someone who has just joined) gives a warning,
   not a failure: add their profile as soon as it exists, so that their publications are collected.
   When someone leaves, move them to `past` and remove their BOA profile.
