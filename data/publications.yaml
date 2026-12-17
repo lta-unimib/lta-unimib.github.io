@@ -27,6 +27,10 @@ boa_profiles:
   id: 302132
 - name: Roberto Crotti
   id: 242929
+- name: Bilal Hussain Shah
+  id: 364326
+- name: Luca Perfetti
+  id: 368992
 publications:
 - year: 2026
   title: Predicting Failures in Smart Human-Centric Ecosystems

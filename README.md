@@ -9,7 +9,11 @@ Published at https://lta-unimib.github.io/
 - **`build.py`** turns the data into the static site in `_site/`. The generation is deterministic.
 - **`tests/smoke_test.py`** checks the generated site: all pages exist, the faculty are listed,
   every publication and project in the data is rendered, internal links resolve, no leftover text,
-  and the number of publications did not drop by more than 10% compared with the previous version.
+  the number of publications did not drop by more than 10% compared with the previous version,
+  every DOI resolves, and every current member (and only current members) has a BOA profile in
+  `data/publications.yaml`, so that their publications are collected. When someone joins the lab,
+  add them to both `data/people.yaml` and `boa_profiles`; when they leave, move them to `past` and
+  remove their BOA profile.
 - **GitHub Actions** (`.github/workflows/site.yml`) builds and tests the site on every push and pull request,
   and deploys it to GitHub Pages only when the tests pass on `main`. Once a month it also probes
   the external links (DOIs, project pages) and reports broken ones as warnings.
