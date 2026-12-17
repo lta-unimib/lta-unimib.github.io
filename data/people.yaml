@@ -38,6 +38,12 @@ groups:
     email: elson.kurian@unimib.it
     url: https://www.unimib.it/elson-kurian
     orcid: 0000-0002-6392-0870
+- name: Research fellows
+  members:
+  - name: Roberto Crotti
+    email: roberto.crotti@unimib.it
+    url: https://www.unimib.it/roberto-crotti
+    orcid: 0009-0009-5634-5765
 - name: PhD students
   members:
   - name: Benedetta Donato
