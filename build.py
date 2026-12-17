@@ -135,8 +135,11 @@ def initials(name):
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
+NEWS_YEARS = 3  # the News page shows the current year and the two before it
+
+
 def news_items():
-    items = load("news.yaml")["items"]
+    items = [n for n in load("news.yaml")["items"] if int(str(n["date"])[:4]) > YEAR - NEWS_YEARS]
     return sorted(items, key=lambda n: str(n["date"]), reverse=True)
 
 
@@ -150,7 +153,7 @@ def news_item(n):
 
 
 def build_news(data):
-    body = page_hero("News & Awards", "Recent news, appointments, and awards of LTA members.")
+    body = page_hero("News & Awards", "News, appointments, and awards of LTA members from the last three years.")
     body += '<section><div class="container">' + "".join(news_item(n) for n in news_items()) + "</div></section>"
     return body
 
