@@ -170,7 +170,7 @@ def build_home(home):
     return f"""
 <section class="hero">
   <div class="container">
-    <p class="eyebrow">DISCo · University of Milano-Bicocca · since 2001</p>
+    <p class="eyebrow">University of Milano-Bicocca · since 2001</p>
     <h1>Laboratory of Software Testing and Analysis</h1>
     <p class="lead">We make software reliable, from automated testing and program analysis to the engineering of AI-based systems and the use of LLM agents in software development.</p>
     <div class="btn-row">
