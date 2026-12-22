@@ -1,5 +1,613 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
-<meta http-equiv="refresh" content="0; url=https://oliviero.gitlab.io/"><link rel="canonical" href="https://oliviero.gitlab.io/">
-<meta name="robots" content="noindex"></head>
-<body><p>This page has moved: <a href="https://oliviero.gitlab.io/">continue</a>.</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oliviero Riganelli · Software Engineering · University of Milano-Bicocca</title>
+<meta name="claude:search" content="Personal academic website of a software engineering professor at the University of Milano-Bicocca. It presents research areas, a searchable and filterable publication list, research projects, courses, career and contact details. Navy and warm orange design with a large serif name and a round portrait, in light and dark themes. Also: academic homepage, faculty profile, researcher portfolio.">
+<meta name="description" content="Oliviero Riganelli, Professor of Software Engineering at the University of Milano-Bicocca. Software testing and analysis, dependability, and AI for software engineering.">
+<meta name="author" content="Oliviero Riganelli">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Oliviero Riganelli · Software Engineering">
+<meta property="og:description" content="Automated testing, analysis and repair of software, and trustworthy AI-generated code. University of Milano-Bicocca.">
+<meta property="og:image" content="https://lta.disco.unimib.it/oliviero.riganelli/img/portrait.jpg">
+<link rel="canonical" href="https://lta.disco.unimib.it/oliviero.riganelli/">
+<meta name="theme-color" content="#1B2B6B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Oliviero Riganelli", "jobTitle": "Professor of Software Engineering", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Milano-Bicocca"}, "email": "mailto:oliviero.riganelli@unimib.it", "url": "https://lta.disco.unimib.it/oliviero.riganelli/", "image": "https://lta.disco.unimib.it/oliviero.riganelli/img/portrait.jpg", "sameAs": ["https://scholar.google.com/citations?user=JMqtXrkAAAAJ", "https://dblp.org/pid/67/4174.html", "https://orcid.org/0000-0003-2120-2894", "https://www.scopus.com/authid/detail.uri?authorId=14020561200", "https://it.linkedin.com/in/origanelli", "https://www.unimib.it/oliviero-riganelli"], "knowsAbout": ["Software Engineering", "Software Testing", "Program Analysis", "AI for Software Engineering", "Software Reliability"]}</script>
+<style>
+:root{
+  --bg:#F7F6F2; --bg2:#EFEDE6; --card:#FFFFFF; --ink:#14171F; --muted:#565C6B; --line:#E2DFD6;
+  --navy:#1B2B6B; --blue:#3050C8; --accent:#D9792B; --accent-soft:#FBEBDD; --blue-soft:#E7ECFB;
+  --hero1:#121C48; --hero2:#24399C; --shadow:0 14px 40px rgba(20,28,72,.08);
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+[data-theme="dark"]{
+  --bg:#0D1016; --bg2:#121620; --card:#161B26; --ink:#ECEAE4; --muted:#A3A8B6; --line:#262C3A;
+  --navy:#AFC0FF; --blue:#8FA6FF; --accent:#F0A25E; --accent-soft:#3A2A1C; --blue-soft:#1D2540;
+  --hero1:#0A0F26; --hero2:#18276E; --shadow:0 14px 40px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{scroll-margin-top:76px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600;white-space:nowrap}
+.brand-mark{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--bg);display:grid;place-items:center;font:600 13px var(--sans)}
+[data-theme="dark"] .brand-mark{color:#0D1016}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;padding:8px 12px;border-radius:999px;white-space:nowrap}
+.links a:hover{color:var(--ink);background:var(--bg2)}
+.links a.active{color:var(--ink);background:var(--bg2)}
+.theme{border:1px solid var(--line);background:var(--card);color:var(--ink);width:40px;height:40px;border-radius:50%;cursor:pointer;display:grid;place-items:center;flex:none}
+.theme svg{width:18px;height:18px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,var(--hero1) 0%,var(--hero2) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center;padding-top:88px;padding-bottom:104px}
+.kicker{font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#F6B577;margin:0 0 18px}
+.hero h1{font:400 clamp(54px,7vw,96px)/.95 var(--serif);letter-spacing:-.01em;margin:0 0 18px}
+.hero h1 em{color:#F6B577}
+.role{font-size:20px;font-weight:600;margin:0 0 14px;color:#E8ECFF}
+.lead{font-size:18px;color:#CFD7FA;max-width:600px;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.btn-light{background:#fff;color:#121C48}.btn-light:hover{background:#F6B577;color:#121C48}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}.btn-ghost:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+.ids{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}
+.ids a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+.ids a:hover{border-color:#F6B577;color:#F6B577}
+.portrait{position:relative;justify-self:center;width:min(360px,80vw);aspect-ratio:1}
+.ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(255,255,255,.16);transform:translate(-50%,-50%);pointer-events:none}
+.r1{width:132%;height:132%}.r2{width:178%;height:178%;border-color:rgba(255,255,255,.11)}.r3{width:232%;height:232%;border-color:rgba(255,255,255,.07)}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid rgba(255,255,255,.92);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+
+/* stats */
+.stats{position:relative;margin-top:-44px;z-index:2}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.stat{padding:22px 24px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:400 40px/1 var(--serif);color:var(--navy)}
+.stat span{font-size:14px;color:var(--muted)}
+
+/* sections */
+.sec{padding:96px 0 0}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h2{font:400 clamp(38px,4.4vw,54px)/1.05 var(--serif);margin:0 0 14px;letter-spacing:-.01em}
+.intro{color:var(--muted);max-width:760px;margin:0 0 36px;font-size:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px}
+.lift{transition:transform .25s ease,box-shadow .25s ease}
+.lift:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+
+/* news */
+.news{display:grid;gap:12px}
+.news li{list-style:none;display:grid;grid-template-columns:110px 1fr;gap:20px;padding:20px 24px}
+.news .when{font:400 26px/1 var(--serif);color:var(--navy)}
+.news h3{font-size:17px;margin:0 0 4px}
+.news p{margin:0;color:var(--muted);font-size:15px}
+.pill{display:inline-block;font:500 11.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:2px}
+.p-award{background:var(--accent-soft);color:var(--accent)}
+.p-paper{background:var(--blue-soft);color:var(--blue)}
+ul.news{margin:0;padding:0}
+
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.about p{margin:0 0 16px}
+.group{padding:28px;background:linear-gradient(135deg,var(--blue-soft),var(--card))}
+.group h3{font:400 30px/1.1 var(--serif);margin:6px 0 10px}
+
+/* research */
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.area{padding:28px}
+.area .num{font:500 12px var(--mono);color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:4px 9px;display:inline-block;margin-bottom:14px}
+.area h3{font:400 30px/1.1 var(--serif);margin:0 0 10px}
+.area p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--bg2);color:var(--ink)}
+.area.wide{grid-column:1/-1}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tool{padding:22px;text-decoration:none;color:var(--ink);display:block}
+.tool small{font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.tool h3{font-size:18px;margin:6px 0}
+.tool p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* publications */
+.pub-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px}
+.search{flex:1 1 280px;min-height:46px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:0 16px;font:15px var(--sans)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:38px;padding:0 14px;border-radius:999px;font:500 13.5px var(--sans);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--bg)}
+[data-theme="dark"] .chip[aria-pressed="true"]{color:#0D1016}
+.count{font-size:14px;color:var(--muted);margin:0 0 14px}
+.publist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pub{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 4px;border-bottom:1px solid var(--line)}
+.pub[hidden]{display:none}
+.pub-year{font:400 26px/1.1 var(--serif);color:var(--navy)}
+.pub h3{font-size:16.5px;line-height:1.4;margin:0 0 4px}
+.pub p{margin:0}
+.pub-au{color:var(--muted);font-size:14.5px}
+.pub-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px!important;font-size:14px}
+.venue{font-weight:600}
+.tag{font-size:12px;font-weight:500;padding:2px 9px;border-radius:999px;background:var(--bg2);color:var(--muted)}
+.t-ai{background:var(--blue-soft);color:var(--blue)}.t-dep{background:var(--accent-soft);color:var(--accent)}
+.pub-links{margin-top:6px!important;display:flex;gap:14px;font-size:14px;font-weight:500}
+.more-pubs{margin-top:18px;color:var(--muted);font-size:15px}
+
+/* projects */
+.feature{display:grid;grid-template-columns:1fr 1.6fr;gap:32px;padding:36px;border-radius:22px;background:linear-gradient(125deg,var(--hero1),var(--hero2));color:#fff;margin-bottom:18px}
+.feature .badge{display:inline-block;font:500 12px var(--mono);letter-spacing:.06em;background:#F6B577;color:#121C48;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.feature h3{font:400 56px/1 var(--serif);margin:0 0 8px}
+.feature p{color:#DDE3FF;margin:0 0 14px}
+.feature dl{display:flex;flex-wrap:wrap;gap:12px 36px;margin:0;font-size:14px}
+.feature dt{font-weight:600;color:#fff}.feature dd{margin:0;color:#CFD7FA}
+.feature a{color:#fff}
+.projs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.proj summary{list-style:none;cursor:pointer;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
+.proj summary::-webkit-details-marker{display:none}
+.proj-top{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.proj-years{font-weight:600;color:var(--blue)}.proj-fund{color:var(--muted)}
+.proj-name{font:400 26px/1.1 var(--serif)}
+.proj-title{color:var(--muted);font-size:14.5px}
+.proj-more{font-size:13px;font-weight:600;color:var(--accent);margin-top:4px}
+.proj-more::after{content:" +"}
+.proj[open]{border-color:var(--accent)}
+.proj[open] .proj-more::after{content:" –"}
+.proj-body{padding:0 22px 20px;font-size:14.5px;color:var(--muted)}
+.proj-body p{margin:0 0 8px}.proj-extra{font-size:13px}
+
+/* teaching */
+.courses{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.course{padding:22px}
+.course small{font-size:13px;font-weight:600;color:var(--blue)}
+.course h3{font:400 24px/1.12 var(--serif);margin:6px 0 8px}
+.course p{margin:0 0 10px;font-size:14.5px;color:var(--muted)}
+.course a{font-size:14px;font-weight:600}
+.past{margin-top:18px;font-size:15px;color:var(--muted)}
+
+/* students */
+.join{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.join .card{padding:24px}
+.join h3{font:400 26px/1.1 var(--serif);margin:0 0 8px}
+.join p{margin:0;color:var(--muted);font-size:15px}
+
+/* cv */
+.cv{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.cv .card{padding:28px}
+.cv h3{font-size:15px;font-weight:600;letter-spacing:.02em;margin:0 0 16px;color:var(--navy)}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 4px}
+.tl li::before{content:"";position:absolute;left:-26px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--blue);border:3px solid var(--card)}
+.tl li.now::before{background:var(--accent)}
+.tl b{display:block}.tl span{font-size:14px;color:var(--muted)}
+.plain{margin:0;padding-left:18px}.plain li{margin-bottom:8px}
+.cv .stack{display:grid;gap:20px}
+
+/* contact */
+.contact{margin:96px 0 0;padding:48px;border-radius:24px;background:linear-gradient(125deg,var(--hero1),var(--hero2));color:#fff;display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.contact h2{color:#fff}
+.contact p{color:#D5DCFB}
+.contact a{color:#fff}
+.mail{font:italic 400 clamp(26px,3.2vw,38px)/1.1 var(--serif);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);word-break:break-word}
+.mail:hover{color:#F6B577}
+.cinfo{display:grid;gap:16px;font-size:15px}
+.cinfo b{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#F6B577;margin-bottom:2px}
+
+footer{padding:40px 0 48px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.lift,.lift:hover{transition:none;transform:none}}
+
+/* responsive */
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:56px}
+  .portrait{order:-1;width:min(240px,60vw)}
+  .stats .grid{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .about,.cv,.contact,.feature{grid-template-columns:1fr}
+  .tools,.courses{grid-template-columns:repeat(2,1fr)}
+  .projs,.join{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .brand-name{display:none}
+  .areas,.tools,.courses,.projs,.join{grid-template-columns:1fr}
+  .news li,.pub{grid-template-columns:1fr;gap:4px}
+  .contact,.feature{padding:28px}
+  .sec{padding-top:72px}
+}
+</style>
+<script>
+(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}
+var d=t?t==='dark':(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);
+if(d)document.documentElement.setAttribute('data-theme','dark');})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Oliviero Riganelli, home"><span class="brand-mark" aria-hidden="true">OR</span><span class="brand-name">Oliviero Riganelli</span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Software Engineering · University of Milano-Bicocca</p>
+      <h1>Oliviero <em>Riganelli</em></h1>
+      <p class="role">Professor of Software Engineering</p>
+      <p class="lead">I build automated techniques to test, analyze and repair software, and I design LLM-based agents that develop and verify code, studying when what they produce can be trusted.</p>
+      <div class="cta">
+        <a class="btn btn-light" href="mailto:oliviero.riganelli@unimib.it">Get in touch</a>
+        <a class="btn btn-ghost" href="#publications">Publications</a>
+      </div>
+      <div class="ids">
+        <a href="https://scholar.google.com/citations?user=JMqtXrkAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://dblp.org/pid/67/4174.html">DBLP</a>
+        <a href="https://orcid.org/0000-0003-2120-2894">ORCID</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <span class="ring r3" aria-hidden="true"></span><span class="ring r2" aria-hidden="true"></span><span class="ring r1" aria-hidden="true"></span>
+      <img src="img/portrait.jpg" alt="Portrait of Oliviero Riganelli" width="720" height="720">
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <div class="wrap">
+    <p class="eyebrow">Latest</p>
+    <h2>News &amp; awards</h2>
+    <ul class="news">
+      <li class="card rv"><span class="when">2026</span><div><h3>PR4Code published in IEEE Access <span class="pill p-paper">Paper</span></h3><p>A dataset of real pull requests to evaluate AI code generation at repository scale.</p></div></li>
+      <li class="card rv"><span class="when">2026</span><div><h3>Troubleshooting with RAG at ICSE 2026 <span class="pill p-paper">Paper</span></h3><p>How retrieval-augmented generation can help operators resolve failures in large cyber-physical systems, in the SE in Practice track.</p></div></li>
+      <li class="card rv"><span class="when">2026</span><div><h3>Testing autonomous driving systems at SANER 2026 <span class="pill p-paper">Paper</span></h3><p>Coverage-guided selection and prioritization of road scenarios to make simulation-based testing efficient.</p></div></li>
+      <li class="card rv"><span class="when">2025</span><div><h3>ACM SIGSOFT Distinguished Reviewer Award <span class="pill p-award">Award</span></h3><p>Received at ISSTA 2025, the International Symposium on Software Testing and Analysis.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <p class="eyebrow">About</p>
+      <h2>Making software you can rely on</h2>
+      <p>I am a Professor of Software Engineering at the Department of Informatics, Systems and Communication (DISCo) of the University of Milano-Bicocca, where I joined the faculty in 2015.</p>
+      <p>My research aims to make software systems correct, reliable and trustworthy, from the moment code is written to the moment it runs in the field. I design automated techniques to test, analyze, monitor and repair software, and I evaluate them through rigorous empirical studies, often on industrial systems and with industrial partners. Today much of my work focuses on agentic systems built on large language models that automate the development, verification and maintenance of complex software.</p>
+      <p>Before Milano-Bicocca I did research at USI Lugano (Switzerland), Stony Brook University (United States) and the University of Camerino (Italy), where I received my Ph.D. in Computer Science and Complex Systems. I co-founded the e-Lios university spin-off and have led and contributed to national, European and industrial research projects.</p>
+    </div>
+    <aside class="card group rv">
+      <p class="eyebrow">My research group</p>
+      <h3>LTA – Laboratory of Software Testing and Analysis</h3>
+      <p style="color:var(--muted);margin:0 0 16px">Founded in 2001 at Milano-Bicocca, LTA studies the analysis, testing and engineering of software systems, and how LLMs and AI agents are changing software development.</p>
+      <a href="https://lta-unimib.github.io">Visit the lab →</a>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="research">
+  <div class="wrap">
+    <p class="eyebrow">Research</p>
+    <h2>Research areas</h2>
+    <p class="intro">Automated techniques backed by empirical evidence, across five areas of software engineering.</p>
+    <div class="areas">
+      <article class="card area lift rv"><span class="num">01</span><h3>Testing and Analysis</h3><p>Automatic system testing of GUI-based applications, realistic test input generation, test generation for upgrades and runtime enforcers, bug detectors and benchmarks for Android apps, and fault localization for automated program repair.</p><div class="chips"><span>AutoBlackTest</span><span>Link</span><span>Test4Enforcers</span><span>Data Loss Detector</span></div></article>
+      <article class="card area lift rv"><span class="num">02</span><h3>Dependability and Security</h3><p>Runtime enforcement that keeps apps from misusing their libraries, failure prediction and fault localization in distributed and cloud systems, monitoring and anomaly detection as a service, and support for failure resolution in large cyber-physical systems.</p><div class="chips"><span>Proactive libraries</span><span>Failure prediction</span><span>Monitoring-as-a-Service</span><span>ReProbe</span></div></article>
+      <article class="card area lift rv"><span class="num">03</span><h3>AI for Software Engineering</h3><p>Empirical studies of AI code assistants such as Copilot and ChatGPT: how prompts and configurations shape generated code, and the licensing risks of reusing it. Tools and multi-agent approaches that bring AI into the development workflow, and RAG for troubleshooting.</p><div class="chips"><span>Copilot &amp; ChatGPT studies</span><span>MultiMind</span><span>Multi-agent refactoring</span><span>RAG</span></div></article>
+      <article class="card area lift rv"><span class="num">04</span><h3>Software Engineering for AI</h3><p>How developers test deep learning systems in practice, and simulation-based testing of autonomous driving systems: interoperable testing tools and selection and prioritization of the road scenarios that matter most.</p><div class="chips"><span>OpenCat</span><span>Autonomous driving</span><span>DL testing</span></div></article>
+      <article class="card area lift rv wide"><span class="num">05</span><h3>Evolution and Analytics</h3><p>Change is a major source of failures. I locate the code to fix when an app breaks after a platform upgrade, validate software upgrades, and mine software repositories to build datasets that link pull requests and real user stories to code changes, to evaluate AI code generation in realistic settings.</p><div class="chips"><span>FILO</span><span>PR4Code</span><span>STORY2DIFF</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tools">
+  <div class="wrap">
+    <p class="eyebrow">Artifacts</p>
+    <h2>Tools &amp; datasets</h2>
+    <p class="intro">Research artifacts are shared through the <a href="https://lta-unimib.github.io/tools.html">LTA tools page</a>.</p>
+    <div class="tools">
+      <a class="card tool lift rv" href="https://lta-unimib.github.io/tools.html"><small>Dataset</small><h3>PR4Code &amp; STORY2DIFF</h3><p>Real pull requests and user stories linked to code changes, to evaluate AI code generation.</p></a>
+      <a class="card tool lift rv" href="https://lta-unimib.github.io/tools.html"><small>Tool</small><h3>MultiMind</h3><p>An IDE plug-in to implement development tasks with the help of AI assistants.</p></a>
+      <a class="card tool lift rv" href="https://lta-unimib.github.io/tools.html"><small>Tool</small><h3>OpenCat</h3><p>Interoperability for simulation-based testing of autonomous driving systems.</p></a>
+      <a class="card tool lift rv" href="https://lta-unimib.github.io/tools.html"><small>Tool</small><h3>Test4Enforcers</h3><p>Automatic test generation for runtime enforcers in Android apps.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="publications">
+  <div class="wrap">
+    <p class="eyebrow">Publications</p>
+    <h2>Papers</h2>
+    <p class="intro">Selected publications since 2010. The complete list is on <a href="https://scholar.google.com/citations?user=JMqtXrkAAAAJ&amp;hl=en">Google Scholar</a>, <a href="https://dblp.org/pid/67/4174.html">DBLP</a> and <a href="https://boa.unimib.it/simple-search?query=Riganelli">BOA</a>, the university's open archive.</p>
+    <div class="pub-tools">
+      <label for="q" class="skip">Search publications</label>
+      <input id="q" class="search" type="search" placeholder="Search by title, author or venue">
+    </div>
+    <div class="filters" role="group" aria-label="Filter by type">
+      <button class="chip" data-f="type" data-v="all" aria-pressed="true">All types</button>
+      <button class="chip" data-f="type" data-v="Journal" aria-pressed="false">Journal</button>
+      <button class="chip" data-f="type" data-v="Conference" aria-pressed="false">Conference</button>
+      <button class="chip" data-f="type" data-v="Workshop" aria-pressed="false">Workshop</button>
+      <button class="chip" data-f="type" data-v="Chapter" aria-pressed="false">Chapter</button>
+      <button class="chip" data-f="type" data-v="Preprint" aria-pressed="false">Preprint</button>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by area">
+      <button class="chip" data-f="topic" data-v="all" aria-pressed="true">All areas</button>
+      <button class="chip" data-f="topic" data-v="test" aria-pressed="false">Testing &amp; Analysis</button>
+      <button class="chip" data-f="topic" data-v="dep" aria-pressed="false">Dependability</button>
+      <button class="chip" data-f="topic" data-v="ai" aria-pressed="false">AI for SE</button>
+      <button class="chip" data-f="topic" data-v="se4ai" aria-pressed="false">SE for AI</button>
+      <button class="chip" data-f="topic" data-v="evo" aria-pressed="false">Evolution</button>
+    </div>
+    <p class="count" id="count" aria-live="polite">Showing 54 publications</p>
+    <ol class="publist" id="publist" reversed>
+<li class="pub" data-type="Preprint" data-topic="ai" data-year="2026"><div class="pub-year">2026</div><div class="pub-body"><h3>STORY2DIFF: A Dataset Linking Real-World User Stories to Code Changes</h3><p class="pub-au">B. Donato, D. Franchini, A. Greco, <strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">arXiv preprint</span><span class="tag t-ai">AI for SE</span><span class="tag">Preprint</span></p><p class="pub-links"><a href="https://arxiv.org/abs/2610.39872">arXiv</a><a href="https://scholar.google.com/scholar?q=%22STORY2DIFF%3A%20A%20Dataset%20Linking%20Real-World%20User%20Stories%20to%20Code%20Changes%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="ai" data-year="2026"><div class="pub-year">2026</div><div class="pub-body"><h3>PR4Code: A Pull Requests Dataset for AI Code Generation</h3><p class="pub-au">B. Donato, L. Mariani, D. Micucci, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">IEEE Access, vol. 14</span><span class="tag t-ai">AI for SE</span><span class="tag">Journal</span></p><p class="pub-links"><a href="https://doi.org/10.1109/ACCESS.2026.3713096">DOI</a><a href="https://scholar.google.com/scholar?q=%22PR4Code%3A%20A%20Pull%20Requests%20Dataset%20for%20AI%20Code%20Generation%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="se4ai" data-year="2026"><div class="pub-year">2026</div><div class="pub-body"><h3>Coverage-Guided Road Selection and Prioritization for Efficient Testing in Autonomous Driving Systems</h3><p class="pub-au">Q. Ali, A. Stocco, L. Mariani, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">SANER 2026</span><span class="tag t-se4ai">SE for AI</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://arxiv.org/abs/2601.08609">arXiv</a><a href="https://scholar.google.com/scholar?q=%22Coverage-Guided%20Road%20Selection%20and%20Prioritization%20for%20Efficient%20Testing%20in%20Autonomous%20Driving%20Systems%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2026"><div class="pub-year">2026</div><div class="pub-body"><h3>“Where is My Troubleshooting Procedure?”: Studying the Potential of RAG in Assisting Failure Resolution of Large Cyber-Physical System</h3><p class="pub-au">M. T. Rossi, L. Mariani, <strong>O. Riganelli</strong>, G. Filomeno, D. Giannone, P. Gavazzo</p><p class="pub-meta"><span class="venue">ICSE 2026 – SE in Practice</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://arxiv.org/abs/2601.08706">arXiv</a><a href="https://scholar.google.com/scholar?q=%22%E2%80%9CWhere%20is%20My%20Troubleshooting%20Procedure%3F%E2%80%9D%3A%20Studying%20the%20Potential%20of%20RAG%20in%20Assisting%20Failure%20Resolution%20of%20Large%20Cyber-Physical%20System%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="dep" data-year="2025"><div class="pub-year">2025</div><div class="pub-body"><h3>From PREVENTion to REACTion: Enhancing Failure Resolution in Naval Systems</h3><p class="pub-au">M. T. Rossi, L. Mariani, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ISSRE 2025 Workshops</span><span class="tag t-dep">Dependability</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://arxiv.org/abs/2508.15584">arXiv</a><a href="https://scholar.google.com/scholar?q=%22From%20PREVENTion%20to%20REACTion%3A%20Enhancing%20Failure%20Resolution%20in%20Naval%20Systems%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="ai" data-year="2025"><div class="pub-year">2025</div><div class="pub-body"><h3>MultiMind: A Plug-in for the Implementation of Development Tasks Aided by AI Assistants</h3><p class="pub-au">B. Donato, L. Mariani, D. Micucci, <strong>O. Riganelli</strong>, M. Somaschini</p><p class="pub-meta"><span class="venue">FSE 2025 Companion</span><span class="tag t-ai">AI for SE</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22MultiMind%3A%20A%20Plug-in%20for%20the%20Implementation%20of%20Development%20Tasks%20Aided%20by%20AI%20Assistants%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="se4ai" data-year="2025"><div class="pub-year">2025</div><div class="pub-body"><h3>OpenCat: Improving Interoperability of ADS Testing</h3><p class="pub-au">Q. Ali, A. Stocco, L. Mariani, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">DeepTest 2025</span><span class="tag t-se4ai">SE for AI</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22OpenCat%3A%20Improving%20Interoperability%20of%20ADS%20Testing%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="ai" data-year="2025"><div class="pub-year">2025</div><div class="pub-body"><h3>Studying How Configurations Impact Code Generation in LLMs: The Case of ChatGPT</h3><p class="pub-au">B. Donato, L. Mariani, D. Micucci, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICPC 2025</span><span class="tag t-ai">AI for SE</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Studying%20How%20Configurations%20Impact%20Code%20Generation%20in%20LLMs%3A%20The%20Case%20of%20ChatGPT%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="ai" data-year="2025"><div class="pub-year">2025</div><div class="pub-body"><h3>On the Possibility of Breaking Copyleft Licenses When Reusing Code Generated by ChatGPT</h3><p class="pub-au">G. Colombo, L. Mariani, D. Micucci, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICPC 2025</span><span class="tag t-ai">AI for SE</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://arxiv.org/abs/2502.05023">arXiv</a><a href="https://scholar.google.com/scholar?q=%22On%20the%20Possibility%20of%20Breaking%20Copyleft%20Licenses%20When%20Reusing%20Code%20Generated%20by%20ChatGPT%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="evo" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>FILO: Automated FIx-LOcus Identification for Android Framework Compatibility Issues</h3><p class="pub-au">M. Mobilio, <strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">Information, 15(8)</span><span class="tag t-evo">Evolution</span><span class="tag">Journal</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22FILO%3A%20Automated%20FIx-LOcus%20Identification%20for%20Android%20Framework%20Compatibility%20Issues%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="se4ai" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>Testing in the Evolving World of DL Systems: Insights from Python GitHub Projects</h3><p class="pub-au">Q. Ali, <strong>O. Riganelli</strong>, L. Mariani</p><p class="pub-meta"><span class="venue">QRS 2024</span><span class="tag t-se4ai">SE for AI</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Testing%20in%20the%20Evolving%20World%20of%20DL%20Systems%3A%20Insights%20from%20Python%20GitHub%20Projects%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>ReProbe: An Architecture for Reconfigurable and Adaptive Probes</h3><p class="pub-au">F. Alessi, A. Tundo, M. Mobilio, <strong>O. Riganelli</strong>, L. Mariani</p><p class="pub-meta"><span class="venue">ICSA 2024 Companion</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22ReProbe%3A%20An%20Architecture%20for%20Reconfigurable%20and%20Adaptive%20Probes%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="test" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>Automatic Testing of Runtime Enforcers with Test4Enforcers</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">Journal of Systems and Software, 210</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Journal</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Automatic%20Testing%20of%20Runtime%20Enforcers%20with%20Test4Enforcers%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="ai" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>Assessing AI-Based Code Assistants in Method Generation Tasks</h3><p class="pub-au">V. Corso, L. Mariani, D. Micucci, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICSE 2024 Companion</span><span class="tag t-ai">AI for SE</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Assessing%20AI-Based%20Code%20Assistants%20in%20Method%20Generation%20Tasks%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="ai" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>Generating Java Methods: An Empirical Assessment of Four AI-Based Code Assistants</h3><p class="pub-au">V. Corso, L. Mariani, D. Micucci, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICPC 2024</span><span class="tag t-ai">AI for SE</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Generating%20Java%20Methods%3A%20An%20Empirical%20Assessment%20of%20Four%20AI-Based%20Code%20Assistants%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="ai" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>Analyzing Prompt Influence on Automated Method Generation: An Empirical Study with Copilot</h3><p class="pub-au">I. D. Fagadau, L. Mariani, D. Micucci, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICPC 2024</span><span class="tag t-ai">AI for SE</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Analyzing%20Prompt%20Influence%20on%20Automated%20Method%20Generation%3A%20An%20Empirical%20Study%20with%20Copilot%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="dep" data-year="2024"><div class="pub-year">2024</div><div class="pub-body"><h3>Monitoring Probe Deployment Patterns for Cloud-Native Applications: Definition and Empirical Assessment</h3><p class="pub-au">A. Tundo, M. Mobilio, <strong>O. Riganelli</strong>, L. Mariani</p><p class="pub-meta"><span class="venue">IEEE Transactions on Services Computing, 17(4)</span><span class="tag t-dep">Dependability</span><span class="tag">Journal</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Monitoring%20Probe%20Deployment%20Patterns%20for%20Cloud-Native%20Applications%3A%20Definition%20and%20Empirical%20Assessment%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="dep" data-year="2023"><div class="pub-year">2023</div><div class="pub-body"><h3>Automated Probe Life-Cycle Management for Monitoring-as-a-Service</h3><p class="pub-au">A. Tundo, M. Mobilio, <strong>O. Riganelli</strong>, L. Mariani</p><p class="pub-meta"><span class="venue">IEEE Transactions on Services Computing, 16(2)</span><span class="tag t-dep">Dependability</span><span class="tag">Journal</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Automated%20Probe%20Life-Cycle%20Management%20for%20Monitoring-as-a-Service%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2022"><div class="pub-year">2022</div><div class="pub-body"><h3>Non-functional Testing of Runtime Enforcers in Android</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ISoLA 2022</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Non-functional%20Testing%20of%20Runtime%20Enforcers%20in%20Android%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2022"><div class="pub-year">2022</div><div class="pub-body"><h3>Proactive Libraries: Enforcing Correct Behaviors in Android Apps</h3><p class="pub-au"><strong>O. Riganelli</strong>, I. D. Fagadau, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ICSE 2022 Companion</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Proactive%20Libraries%3A%20Enforcing%20Correct%20Behaviors%20in%20Android%20Apps%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2021"><div class="pub-year">2021</div><div class="pub-body"><h3>Cloud Failure Prediction with Hierarchical Temporal Memory: An Empirical Assessment</h3><p class="pub-au"><strong>O. Riganelli</strong>, P. Saltarel, A. Tundo, M. Mobilio, L. Mariani</p><p class="pub-meta"><span class="venue">ICMLA 2021</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Cloud%20Failure%20Prediction%20with%20Hierarchical%20Temporal%20Memory%3A%20An%20Empirical%20Assessment%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2021"><div class="pub-year">2021</div><div class="pub-body"><h3>Exception-Driven Fault Localization for Automated Program Repair</h3><p class="pub-au">D. Ginelli, <strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">QRS 2021</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Exception-Driven%20Fault%20Localization%20for%20Automated%20Program%20Repair%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="evo" data-year="2020"><div class="pub-year">2020</div><div class="pub-body"><h3>FILO: FIx-LOcus Localization for Backward Incompatibilities Caused by Android Framework Upgrades</h3><p class="pub-au">M. Mobilio, <strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ASE 2020</span><span class="tag t-evo">Evolution</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22FILO%3A%20FIx-LOcus%20Localization%20for%20Backward%20Incompatibilities%20Caused%20by%20Android%20Framework%20Upgrades%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2020"><div class="pub-year">2020</div><div class="pub-body"><h3>Declarative Dashboard Generation</h3><p class="pub-au">A. Tundo, C. Castelnovo, M. Mobilio, <strong>O. Riganelli</strong>, L. Mariani</p><p class="pub-meta"><span class="venue">ISSRE 2020 Workshops</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Declarative%20Dashboard%20Generation%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2020"><div class="pub-year">2020</div><div class="pub-body"><h3>Test4Enforcers: Test Case Generation for Software Enforcers</h3><p class="pub-au">M. Guzman, <strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">RV 2020</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Test4Enforcers%3A%20Test%20Case%20Generation%20for%20Software%20Enforcers%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2020"><div class="pub-year">2020</div><div class="pub-body"><h3>Data Loss Detector: Automatically Revealing Data Loss Bugs in Android Apps</h3><p class="pub-au"><strong>O. Riganelli</strong>, S. P. Mottadelli, C. Rota, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ISSTA 2020</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/RiganelliISSTA2020.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Data%20Loss%20Detector%3A%20Automatically%20Revealing%20Data%20Loss%20Bugs%20in%20Android%20Apps%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="dep" data-year="2020"><div class="pub-year">2020</div><div class="pub-body"><h3>Predicting Failures in Multi-Tier Distributed Systems</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, R. Xin</p><p class="pub-meta"><span class="venue">Journal of Systems and Software, 161</span><span class="tag t-dep">Dependability</span><span class="tag">Journal</span></p><p class="pub-links"><a href="pub/JSS2020.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Predicting%20Failures%20in%20Multi-Tier%20Distributed%20Systems%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="dep" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>Controlling Interactions with Libraries in Android Apps Through Runtime Enforcement</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ACM Transactions on Autonomous and Adaptive Systems, 14(2)</span><span class="tag t-dep">Dependability</span><span class="tag">Journal</span></p><p class="pub-links"><a href="pub/TAAS2019.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Controlling%20Interactions%20with%20Libraries%20in%20Android%20Apps%20Through%20Runtime%20Enforcement%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="evo" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>FILO: FIx-LOcus Recommendation for Problems Caused by Android Framework Upgrade</h3><p class="pub-au">M. Mobilio, <strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ISSRE 2019</span><span class="tag t-evo">Evolution</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/ISSRE2019.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22FILO%3A%20FIx-LOcus%20Recommendation%20for%20Problems%20Caused%20by%20Android%20Framework%20Upgrade%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>Anomaly Detection as-a-Service</h3><p class="pub-au">M. Mobilio, M. Orrù, <strong>O. Riganelli</strong>, A. Tundo, L. Mariani</p><p class="pub-meta"><span class="venue">ISSRE 2019 Workshops</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Anomaly%20Detection%20as-a-Service%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>VARYS: An Agnostic Model-Driven Monitoring-as-a-Service Framework for the Cloud</h3><p class="pub-au">A. Tundo, M. Mobilio, M. Orrù, <strong>O. Riganelli</strong>, M. Guzmán, L. Mariani</p><p class="pub-meta"><span class="venue">ESEC/FSE 2019</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22VARYS%3A%20An%20Agnostic%20Model-Driven%20Monitoring-as-a-Service%20Framework%20for%20the%20Cloud%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>A Benchmark of Data Loss Bugs for Android Apps</h3><p class="pub-au"><strong>O. Riganelli</strong>, M. Mobilio, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">MSR 2019</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/MSR2019.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22A%20Benchmark%20of%20Data%20Loss%20Bugs%20for%20Android%20Apps%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="dep" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>The Next Generation Platform as a Service: Composition and Deployment of Platforms and Services</h3><p class="pub-au">A. Mimidis-Kentis et al., incl. <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">Future Internet, 11(5)</span><span class="tag t-dep">Dependability</span><span class="tag">Journal</span></p><p class="pub-links"><a href="pub/FI2019.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22The%20Next%20Generation%20Platform%20as%20a%20Service%3A%20Composition%20and%20Deployment%20of%20Platforms%20and%20Services%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="test" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>GUI Testing in Production: Challenges and Opportunities</h3><p class="pub-au">G. Denaro, L. Guglielmo, L. Mariani, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">‹Programming› 2019 Companion</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22GUI%20Testing%20in%20Production%3A%20Challenges%20and%20Opportunities%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="test" data-year="2019"><div class="pub-year">2019</div><div class="pub-body"><h3>From Source Code to Test Cases: A Comprehensive Benchmark for Resource Leak Detection in Android Apps</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">Software: Practice and Experience, 49(3)</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Journal</span></p><p class="pub-links"><a href="pub/RiganelliSPE2019.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22From%20Source%20Code%20to%20Test%20Cases%3A%20A%20Comprehensive%20Benchmark%20for%20Resource%20Leak%20Detection%20in%20Android%20Apps%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2018"><div class="pub-year">2018</div><div class="pub-body"><h3>Increasing the Reusability of Enforcers with Lifecycle Events</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ISoLA 2018</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Increasing%20the%20Reusability%20of%20Enforcers%20with%20Lifecycle%20Events%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2018"><div class="pub-year">2018</div><div class="pub-body"><h3>The Next Generation Platform as a Service: Cloudifying Service Deployments in Telco-Operators Infrastructure</h3><p class="pub-au">A. Mimidis-Kentis et al., incl. <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICT 2018</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22The%20Next%20Generation%20Platform%20as%20a%20Service%3A%20Cloudifying%20Service%20Deployments%20in%20Telco-Operators%20Infrastructure%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2018"><div class="pub-year">2018</div><div class="pub-body"><h3>Re-Factored Operational Support Systems for the Next Generation Platform-as-a-Service (NGPaaS)</h3><p class="pub-au">P. Veitch, A. Broadbent, S. Van Rossem, B. Sayadi et al., incl. <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">IEEE 5G World Forum 2018</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Re-Factored%20Operational%20Support%20Systems%20for%20the%20Next%20Generation%20Platform-as-a-Service%20%28NGPaaS%29%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="dep" data-year="2018"><div class="pub-year">2018</div><div class="pub-body"><h3>CloudHealth: A Model-Driven Approach to Watch the Health of Cloud Services</h3><p class="pub-au">A. Shatnawi, M. Orrù, M. Mobilio, <strong>O. Riganelli</strong>, L. Mariani</p><p class="pub-meta"><span class="venue">SoHeal 2018</span><span class="tag t-dep">Dependability</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22CloudHealth%3A%20A%20Model-Driven%20Approach%20to%20Watch%20the%20Health%20of%20Cloud%20Services%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2018"><div class="pub-year">2018</div><div class="pub-body"><h3>Localizing Faults in Cloud Systems</h3><p class="pub-au">L. Mariani, C. Monni, M. Pezzè, <strong>O. Riganelli</strong>, R. Xin</p><p class="pub-meta"><span class="venue">ICST 2018</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/ICST2018.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Localizing%20Faults%20in%20Cloud%20Systems%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2017"><div class="pub-year">2017</div><div class="pub-body"><h3>Verifying Policy Enforcers</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani, Y. Falcone</p><p class="pub-meta"><span class="venue">RV 2017</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Verifying%20Policy%20Enforcers%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2017"><div class="pub-year">2017</div><div class="pub-body"><h3>Policy Enforcement with Proactive Libraries</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">SEAMS 2017</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Policy%20Enforcement%20with%20Proactive%20Libraries%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2016"><div class="pub-year">2016</div><div class="pub-body"><h3>Healing Data Loss Problems in Android Apps</h3><p class="pub-au"><strong>O. Riganelli</strong>, D. Micucci, L. Mariani</p><p class="pub-meta"><span class="venue">ISSRE 2016 Workshops</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Healing%20Data%20Loss%20Problems%20in%20Android%20Apps%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Chapter" data-topic="evo" data-year="2015"><div class="pub-year">2015</div><div class="pub-body"><h3>Static/Dynamic Test Case Generation for Software Upgrades via ARC-B and DeltaTest</h3><p class="pub-au">P. Braione, G. Denaro, <strong>O. Riganelli</strong>, M. Baluda, A. Muhammad</p><p class="pub-meta"><span class="venue">Validation of Evolving Software, Springer</span><span class="tag t-evo">Evolution</span><span class="tag">Chapter</span></p><p class="pub-links"><a href="pub/chp9ValidationofEvolvingSoftware.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Static/Dynamic%20Test%20Case%20Generation%20for%20Software%20Upgrades%20via%20ARC-B%20and%20DeltaTest%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Chapter" data-topic="evo" data-year="2015"><div class="pub-year">2015</div><div class="pub-body"><h3>G-RankTest: Dynamic Analysis and Testing of Upgrades in LabVIEW Software</h3><p class="pub-au">L. Mariani, <strong>O. Riganelli</strong>, M. Santoro, A. Muhammad</p><p class="pub-meta"><span class="venue">Validation of Evolving Software, Springer</span><span class="tag t-evo">Evolution</span><span class="tag">Chapter</span></p><p class="pub-links"><a href="pub/chp11ValidationofEvolvingSoftware.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22G-RankTest%3A%20Dynamic%20Analysis%20and%20Testing%20of%20Upgrades%20in%20LabVIEW%20Software%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Journal" data-topic="test" data-year="2014"><div class="pub-year">2014</div><div class="pub-body"><h3>Automatic Testing of GUI-Based Applications</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">Software Testing, Verification and Reliability, 24(5)</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Journal</span></p><p class="pub-links"><a href="pub/STVR2014.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Automatic%20Testing%20of%20GUI-Based%20Applications%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2014"><div class="pub-year">2014</div><div class="pub-body"><h3>Link: Exploiting the Web of Data to Generate Test Inputs</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">ISSTA 2014</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/ISSTA2014.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Link%3A%20Exploiting%20the%20Web%20of%20Data%20to%20Generate%20Test%20Inputs%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="evo" data-year="2012"><div class="pub-year">2012</div><div class="pub-body"><h3>G-RankTest: Regression Testing of Controller Applications</h3><p class="pub-au">L. Mariani, <strong>O. Riganelli</strong>, M. Santoro, M. Ali</p><p class="pub-meta"><span class="venue">AST 2012</span><span class="tag t-evo">Evolution</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22G-RankTest%3A%20Regression%20Testing%20of%20Controller%20Applications%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2012"><div class="pub-year">2012</div><div class="pub-body"><h3>AutoBlackTest: Automatic Black-Box Testing of Interactive Applications</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">ICST 2012</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/ICST2012.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22AutoBlackTest%3A%20Automatic%20Black-Box%20Testing%20of%20Interactive%20Applications%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2012"><div class="pub-year">2012</div><div class="pub-body"><h3>Extracting Widget Descriptions from GUIs</h3><p class="pub-au">G. Becce, L. Mariani, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">FASE 2012</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="pub/FASE2012.pdf">PDF</a><a href="https://scholar.google.com/scholar?q=%22Extracting%20Widget%20Descriptions%20from%20GUIs%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="test" data-year="2011"><div class="pub-year">2011</div><div class="pub-body"><h3>AutoBlackTest: A Tool for Automatic Black-Box Testing</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">ICSE 2011 – Demonstrations</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22AutoBlackTest%3A%20A%20Tool%20for%20Automatic%20Black-Box%20Testing%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="test" data-year="2011"><div class="pub-year">2011</div><div class="pub-body"><h3>The AutoBlackTest Tool: Automating System Testing of GUI-based Applications</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">Eclipse-IT 2011</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22The%20AutoBlackTest%20Tool%3A%20Automating%20System%20Testing%20of%20GUI-based%20Applications%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Workshop" data-topic="test" data-year="2010"><div class="pub-year">2010</div><div class="pub-body"><h3>SEIM: Static Extraction of Interaction Models</h3><p class="pub-au">L. Mariani, M. Pezzè, <strong>O. Riganelli</strong>, M. Santoro</p><p class="pub-meta"><span class="venue">PESOS 2010</span><span class="tag t-test">Testing & Analysis</span><span class="tag">Workshop</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22SEIM%3A%20Static%20Extraction%20of%20Interaction%20Models%22">Scholar</a></p></div></li>
+<li class="pub" data-type="Conference" data-topic="dep" data-year="2010"><div class="pub-year">2010</div><div class="pub-body"><h3>Optimization and Evaluation of an Energy-Efficient MAC Protocol for WASNs</h3><p class="pub-au">F. Corradini, M. Papalini, A. Polzonetti, <strong>O. Riganelli</strong></p><p class="pub-meta"><span class="venue">ICNS 2010</span><span class="tag t-dep">Dependability</span><span class="tag">Conference</span></p><p class="pub-links"><a href="https://scholar.google.com/scholar?q=%22Optimization%20and%20Evaluation%20of%20an%20Energy-Efficient%20MAC%20Protocol%20for%20WASNs%22">Scholar</a></p></div></li>
+    </ol>
+    <p class="more-pubs">Earlier work (2005–2010) on fault-tolerant mobile networks, formal modeling and e-government is listed on <a href="https://scholar.google.com/citations?user=JMqtXrkAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>. Papers are provided for personal use; copyright is held by the publishers.</p>
+  </div>
+</section>
+
+<section class="sec" id="projects">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2>Research projects</h2>
+    <p class="intro">National, European and industrial projects I have led or contributed to. Open a project to read more.</p>
+    <article class="feature rv">
+      <div><span class="badge">ONGOING · SINCE 2023</span><h3>ReGAInS</h3><p>Reducing the Gap between Artificial Intelligence and Society</p></div>
+      <div>
+        <p>Advancing AI systems that are ethical, reliable, safe and sustainable, following open-science principles, combining foundational and applied research with dissemination and the training of new AI experts.</p>
+        <dl><div><dt>Funding</dt><dd>MUR · Dipartimenti di Eccellenza 2023–2027</dd></div><div><dt>Host</dt><dd>DISCo, University of Milano-Bicocca</dd></div><div><dt>My role</dt><dd>Coordinator of Action 3 (Objective 1): verification, analysis and testing of AI systems</dd></div><div><dt>Website</dt><dd><a href="https://regains.disco.unimib.it">regains.disco.unimib.it</a></dd></div></dl>
+      </div>
+    </article>
+    <div class="projs">
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2024–2025</span><span class="proj-fund">PNRR · ICSC CN1</span></span><span class="proj-name">ATOS</span><span class="proj-title">Reliability and operational efficiency of onboard ship systems</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>Human-in-the-loop fault localization combined with computer-assisted troubleshooting: semi-automatic workflows that exploit documented troubleshooting procedures and domain knowledge.</p><p class="proj-extra">Industrial partner: Fincantieri</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2023–2025</span><span class="proj-fund">PNRR · ICSC CN1</span></span><span class="proj-name">Digital Society &amp; Smart Cities</span><span class="proj-title">ICSC Spoke 9 – National Centre for HPC, Big Data and Quantum Computing</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>Digital twins of the social, organizational and physical structures of cities, built with big-data analytics, AI and HPC simulation to understand, predict and influence city dynamics.</p><p class="proj-extra">Domains: health, mobility, socio-economics, infrastructure, environment</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2019–2020</span><span class="proj-fund">ERC PoC</span></span><span class="proj-name">AST</span><span class="proj-title">Automatic System Testing</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>A pre-commercial tool that automatically generates semantically relevant system test cases equipped with functional oracles.</p><p class="proj-extra">ERC Proof of Concept 2018 · GA n. 824939 · I led the Assessment unit</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2017–2020</span><span class="proj-fund">MIUR PRIN 2015</span></span><span class="proj-name">GAUSS</span><span class="proj-title">Governing Adaptive and Unplanned Systems of Systems</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>Methods and runtime technologies to identify, integrate and manage emergent systems of systems, enriching lightweight designs with knowledge obtained at runtime.</p><p class="proj-extra">Grant n. 2015KWREMX</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2015–2019</span><span class="proj-fund">ERC CoG</span></span><span class="proj-name">LEARN</span><span class="proj-title">Learning from Failing and Passing Executions at the Speed of Internet</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>Learning from executions collected in the field across many users to automatically generate and deploy temporary fixes for failures introduced by end-user changes.</p><p class="proj-extra">ERC Consolidator Grant 2014 · GA n. 646867 · I led the Self-healing and Runtime Enforcement unit</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2017–2019</span><span class="proj-fund">EU H2020-ICT</span></span><span class="proj-name">NGPaaS</span><span class="proj-title">Next Generation Platform as a Service</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>A build-to-order 5G platform developed through a Dev-for-Operations model that brings the DevOps approach to telco operators, vendors and verticals.</p><p class="proj-extra">Grant agreement n. 761557</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2015</span><span class="proj-fund">MIUR PRIN 2012</span></span><span class="proj-name">IDEAS</span><span class="proj-title">Integrated Design and Evolution of Adaptive Systems</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>An integrated framework for designing, verifying and evolving self-adaptive software across design time and runtime.</p><p class="proj-extra">Grant n. 2012E47TM2</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2014–2015</span><span class="proj-fund">Huawei</span></span><span class="proj-name">STARTEL</span><span class="proj-title">Self-healing Technical Research on COTS-based Telecom Cloud</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>Failure prediction and self-healing for virtualized telecom systems that must reach 99.999% availability.</p><p class="proj-extra">Conducted at USI Lugano, funded by Huawei Technologies</p></div></details>
+<details class="proj"><summary><span class="proj-top"><span class="proj-years">2010–2013</span><span class="proj-fund">EU FP7-ICT</span></span><span class="proj-name">PINCETTE</span><span class="proj-title">Validating Changes and Upgrades in Networked Software</span><span class="proj-more" aria-hidden="true">Details</span></summary><div class="proj-body"><p>Techniques to re-validate highly reliable networked systems after every change or upgrade, reducing the cost of testing, fault localization and fixing.</p><p class="proj-extra">Grant agreement n. 257647</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="teaching">
+  <div class="wrap">
+    <p class="eyebrow">Teaching</p>
+    <h2>Courses</h2>
+    <p class="intro">Bachelor's and master's courses in Computer Science at the University of Milano-Bicocca.</p>
+    <div class="courses">
+      <article class="card course lift rv"><small>B.Sc. · since 2012</small><h3>Software Specification and Design</h3><p>Object-oriented analysis and design, from requirements to a consistent implementation.</p></article>
+      <article class="card course lift rv"><small>B.Sc. · since 2021</small><h3>Software Engineering</h3><p>Architectural patterns, code quality, DevOps and continuous integration.</p><a href="https://elearning.unimib.it/course/view.php?id=67334">Course page →</a></article>
+      <article class="card course lift rv"><small>M.Sc. · since 2021</small><h3>Design Laboratory</h3><p>Hands-on software development with agile methods.</p><a href="https://elearning.unimib.it/course/view.php?id=61035">Course page →</a></article>
+      <article class="card course lift rv"><small>M.Sc. · since 2021</small><h3>Information Systems</h3><p>Business process design and information system life-cycle assessment.</p></article>
+    </div>
+    <p class="past"><strong>Previously:</strong> Programming 1, Software Quality, Concurrent and Distributed Paradigms, Algorithms and Programming (Milano-Bicocca); Complex System Design, Software Engineering, Elements of Computer Science (Camerino).</p>
+  </div>
+</section>
+
+<section class="sec" id="students">
+  <div class="wrap">
+    <p class="eyebrow">Work with me</p>
+    <h2>Students &amp; collaborations</h2>
+    <div class="join">
+      <div class="card rv"><h3>Theses</h3><p>Bachelor's and master's theses on software testing, program analysis and AI for software engineering, often building tools evaluated on real projects.</p></div>
+      <div class="card rv"><h3>Ph.D.</h3><p>Candidates interested in a Ph.D. in Computer Science at Milano-Bicocca on these topics are welcome to get in touch.</p></div>
+      <div class="card rv"><h3>Industry</h3><p>Collaborations with companies on testing, reliability, failure resolution and the adoption of AI in software development.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cv">
+  <div class="wrap">
+    <p class="eyebrow">Curriculum</p>
+    <h2>Career &amp; service</h2>
+    <div class="cv">
+      <div class="card rv">
+        <h3>Positions</h3>
+        <ol class="tl">
+          <li class="now"><b>Professor</b><span>University of Milano-Bicocca, Italy · 2015 – present</span></li>
+          <li><b>Postdoctoral Researcher</b><span>USI Lugano, Faculty of Informatics, Switzerland · 2014 – 2015</span></li>
+          <li><b>Postdoctoral Researcher</b><span>University of Milano-Bicocca, Italy · 2011 – 2014</span></li>
+          <li><b>Postdoctoral Researcher</b><span>University of Camerino, Italy · 2009 – 2010</span></li>
+          <li><b>Co-founder, e-Lios university spin-off</b><span>University of Camerino, Italy · 2007 – 2021</span></li>
+          <li><b>Visiting Researcher (9 months)</b><span>Stony Brook University, United States · 2006 – 2008</span></li>
+        </ol>
+        <h3 style="margin-top:12px">Education</h3>
+        <ol class="tl">
+          <li><b>Ph.D. in Computer Science and Complex Systems</b><span>University of Camerino · 2009</span></li>
+          <li><b>M.Sc. in Computer Science</b><span>University of Camerino · 2005</span></li>
+          <li><b>B.Sc. in Computer Science</b><span>University of Camerino · 2003</span></li>
+        </ol>
+      </div>
+      <div class="stack">
+        <div class="card rv">
+          <h3>Service</h3>
+          <ul class="plain">
+            <li>Faculty Board, Ph.D. Program in Computer Science</li>
+            <li>Research Quality Assurance Committee, DISCo</li>
+            <li>Guidance Committee, B.Sc. and M.Sc. in Computer Science</li>
+            <li>Program committees: ISSTA 2024 and 2025, IEEE BigData (since 2022), MOBILESoft 2023 (NIER), AREA 2020</li>
+            <li>Topic Editor, Applied Sciences (MDPI), since 2021</li>
+            <li>Reviewer for IEEE TSE, IEEE TSC, JSS, JSEP and Software Quality Journal</li>
+          </ul>
+        </div>
+        <div class="card rv">
+          <h3>Awards</h3>
+          <ul class="plain"><li>ACM SIGSOFT Distinguished Reviewer Award, ISSTA 2025</li><li>ACM SIGSOFT Distinguished Artifact Award, ISSTA 2020 (Data Loss Detector)</li><li>Most downloaded article of Software: Practice and Experience, 2018–2019</li><li>Most downloaded article of Software: Practice and Experience, 2017–2018</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow" style="color:#F6B577">Contact</p>
+        <h2>Let's talk</h2>
+        <p>Research collaborations, theses and industrial projects are all welcome.</p>
+        <a class="mail" href="mailto:oliviero.riganelli@unimib.it">oliviero.riganelli@unimib.it</a>
+      </div>
+      <div class="cinfo">
+        <div><b>Office</b>Building U14, 2nd floor, room 2015<br>Viale Sarca 336, 20126 Milano · <a href="https://goo.gl/maps/indrD5pKSZu">Map</a></div>
+        <div><b>Lab</b>LTA, ground floor, rooms T033–T034</div>
+        <div><b>Phone</b>Office +39 02 6448 7821 · Lab +39 02 6448 7853</div>
+        <div><b>Profiles</b><a href="https://scholar.google.com/citations?user=JMqtXrkAAAAJ&amp;hl=en">Scholar</a> · <a href="https://dblp.org/pid/67/4174.html">DBLP</a> · <a href="https://orcid.org/0000-0003-2120-2894">ORCID</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=14020561200">Scopus</a> · <a href="https://it.linkedin.com/in/origanelli">LinkedIn</a> · <a href="https://www.unimib.it/oliviero-riganelli">University page</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Oliviero Riganelli · DISCo, University of Milano-Bicocca</span>
+    <span><a href="https://lta-unimib.github.io">LTA</a> · <a href="https://www.disco.unimib.it/">DISCo</a> · <a href="#top">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  function get(){try{return localStorage.getItem('theme')}catch(e){return null}}
+  function set(v){try{localStorage.setItem('theme',v)}catch(e){}}
+  var mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+  function sysDark(){return !!(mq&&mq.matches)}
+  function setTheme(d){if(d)root.setAttribute('data-theme','dark');else root.removeAttribute('data-theme')}
+  var saved=get();
+  setTheme(saved?saved==='dark':sysDark());
+  // follow the browser/OS theme live, unless the visitor picked one with the button
+  if(mq){var onChange=function(){if(!get())setTheme(sysDark())};
+    if(mq.addEventListener)mq.addEventListener('change',onChange);else if(mq.addListener)mq.addListener(onChange);}
+  btn.addEventListener('click',function(){
+    var d=root.getAttribute('data-theme')!=='dark';
+    setTheme(d);
+    // choosing the same theme as the system goes back to automatic mode
+    if(d===sysDark()){try{localStorage.removeItem('theme')}catch(e){}}else set(d?'dark':'light');
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // reveal on scroll
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('in')});
+
+  // active nav link
+  var links=[].slice.call(document.querySelectorAll('.links a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){if(s)so.observe(s)});
+  }
+
+  // publications filter
+  var state={type:'all',topic:'all',q:''};
+  var items=[].slice.call(document.querySelectorAll('.pub'));
+  var count=document.getElementById('count');
+  function apply(){
+    var n=0,q=state.q.toLowerCase();
+    items.forEach(function(li){
+      var ok=(state.type==='all'||li.dataset.type===state.type)&&(state.topic==='all'||li.dataset.topic===state.topic)&&(!q||li.textContent.toLowerCase().indexOf(q)>-1);
+      li.hidden=!ok;if(ok)n++;
+    });
+    count.textContent=n===items.length?'Showing all '+n+' publications':'Showing '+n+' of '+items.length+' publications';
+  }
+  document.querySelectorAll('.chip').forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=b.dataset.f;state[f]=b.dataset.v;
+      document.querySelectorAll('.chip[data-f="'+f+'"]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      apply();
+    });
+  });
+  document.getElementById('q').addEventListener('input',function(e){state.q=e.target.value;apply()});
+  apply();
+})();
+</script>
+</body>
+</html>
