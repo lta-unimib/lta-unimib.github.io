@@ -7,7 +7,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "17 6 3 * *"   # monthly: rebuild and probe all external links
-    - cron: "41 4 * * *"   # daily: rebuild to pick up changes to mirrored personal sites
 
 permissions:
   contents: read
@@ -47,7 +46,7 @@ jobs:
         run: |
           ARGS="--site _site --check-dois"
           [ -f baseline.yaml ] && ARGS="$ARGS --baseline baseline.yaml"
-          [ "${{ github.event.schedule }}" = "17 6 3 * *" ] && ARGS="$ARGS --check-external"
+          [ "${{ github.event_name }}" = "schedule" ] && ARGS="$ARGS --check-external"
           python3 tests/smoke_test.py $ARGS
 
       - name: Upload the site
