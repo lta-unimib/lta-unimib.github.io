@@ -207,7 +207,8 @@ def check_news(parsed):
 PROJECT_SITES = {"learn": ["index.html", "people.html", "publications.html"],
                  "gauss": ["index.html", "partners.html", "publications.html", "meetings.html", "software.html"]}
 OLD_URLS = ["learn/index.html", "Learn/index.html", "gauss/index.html", "gauss/publications/index.html",
-            "people/index.html", "projects/index.html", "tools/index.html", "publications/index.html"]
+            "people/index.html", "projects/index.html", "tools/index.html", "publications/index.html",
+            "oliviero.riganelli/index.html"]
 
 
 def check_project_sites_and_old_urls(site):

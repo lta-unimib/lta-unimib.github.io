@@ -424,6 +424,8 @@ REDIRECTS = {
     "projects/index.html": "../projects.html",
     "tools/index.html": "../tools.html",
     "publications/index.html": "../publications.html",
+    # personal pages of members on the old site
+    "oliviero.riganelli/index.html": "https://oliviero.gitlab.io/",
 }
 
 
