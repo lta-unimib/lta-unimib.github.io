@@ -9,7 +9,10 @@ The generation is deterministic: the same data always produces the same site.
 """
 import argparse
 import datetime
+import re
 import shutil
+import urllib.parse
+import urllib.request
 from html import escape
 from pathlib import Path
 
@@ -424,12 +427,53 @@ REDIRECTS = {
     "projects/index.html": "../projects.html",
     "tools/index.html": "../tools.html",
     "publications/index.html": "../publications.html",
-    # personal pages of members on the old site
+    # personal pages of members on the old site (replaced by a copy of the site, see MIRRORS)
     "oliviero.riganelli/index.html": "https://oliviero.gitlab.io/",
 }
 
 
 STATIC_DIRS = ["gauss/files"]
+
+# Personal sites of members served under this domain with their own address kept in the browser:
+# path on this site -> address of the original site. The pages are copied at build time, so they
+# follow the original site at every deploy (the workflow also rebuilds daily). If the original
+# site cannot be reached, the redirect written by write_redirects stays in place.
+MIRRORS = {
+    "oliviero.riganelli": "https://oliviero.gitlab.io/",
+}
+SITE_URL = "https://lta.disco.unimib.it/"
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "lta-site-builder"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def mirror_sites(out, fetch=fetch):
+    for path, source in MIRRORS.items():
+        try:
+            html = fetch(source).decode("utf-8")
+            files = {}
+            # local assets referenced by the page (images, styles, scripts), e.g. img/portrait.jpg
+            for ref in sorted(set(re.findall(r'(?:src|href)="([^"#?]+)"', html))):
+                if re.match(r"^([a-z]+:|//|#|/)", ref) or ref.endswith((".html", "/")):
+                    continue
+                files[ref] = fetch(urllib.parse.urljoin(source, ref))
+        except Exception as e:  # keep the redirect
+            print(f"warning: could not mirror {source} ({e}); keeping the redirect for {path}/")
+            continue
+        here = f"{SITE_URL}{path}/"
+        html = re.sub(r'<link rel="canonical"[^>]*>', "", html)
+        html = html.replace("</head>", f'<link rel="canonical" href="{here}">\n</head>', 1)
+        d = out / path
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(html, encoding="utf-8")
+        for ref, data in files.items():
+            f = d / ref
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(data)
+        print("mirrored", source, "->", f"{out.name}/{path}/", f"({len(files)} assets)")
 
 
 def write_redirects(out):
@@ -469,6 +513,7 @@ def main():
     for f in sorted((ROOT / "data" / "sites").glob("*.yaml")):
         build_project_site(load("sites/" + f.name), out)
     write_redirects(out)
+    mirror_sites(out)
     for d in STATIC_DIRS:  # files kept in the repository and served as they are
         shutil.copytree(ROOT / d, out / d, dirs_exist_ok=True)
 
