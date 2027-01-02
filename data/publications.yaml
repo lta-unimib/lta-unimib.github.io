@@ -200,6 +200,13 @@ publications:
   links:
   - label: BOA
     url: https://boa.unimib.it/handle/10281/628058
+- year: 2026
+  title: 'Mining Architectural Models in the Wild: A Curated Dataset of AADL Models'
+  authors: Thi Dinh Tran, Maria Teresa Rossi, Ludovico Iovino, Leonardo Mariani
+  venue: 42nd IEEE International Conference on Software Maintenance and Evolution (ICSME), pp. 721–725
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICSME67971.2026.00074
 - year: 2025
   title: Do LLMs Generate Useful Test Oracles? An Empirical Study with an Unbiased Dataset
   authors: Davide Molinelli, Luca Di Grazia, Alberto Martin-Lopez, Michael D. Ernst, Mauro Pezzè
